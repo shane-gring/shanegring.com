@@ -2,7 +2,7 @@ The Seat
 
 # The Seat: a fractional COO, a few days a month.
 
-A fractional COO is a part-time operations executive who builds the systems a growing business has outgrown, without a full-time hire. What one does, how it compares to interim and outsourced COOs, who it's for, and what a fractional COO costs. Mine is from $6,000 a month, six-month minimum.
+A fractional COO is a part-time operations executive who builds the systems a growing business has outgrown, without a full-time hire. What one does, how it compares to interim and outsourced COOs, and who it's for. Mine is from $6,000 a month, six-month minimum.
 
 You've outgrown running operations in your head, but a
 full-time COO is a $300K decision you're not ready to make.
@@ -158,49 +158,14 @@ about the moment the founder becomes the bottleneck.
 ## What does a fractional COO cost?
 
 **Fractional COO rates typically run $3,000 to $15,000
-per month on a retainer, or roughly $150 to $350 per hour,**
-depending on scope and time. That compares to $200,000 to
-$400,000-plus in total annual compensation for a full-time COO
-once you count salary, bonus, benefits, and equity.
-
-The spread is wide because "fractional COO" covers everything
-from a few advisory hours a month to a near-full operating
-engagement. The honest way to read the pricing:
-
-**Monthly retainer — $3,000–$15,000/mo.** The
-most common structure. You buy a defined block of executive
-time and system-building each month. Most $500K–$10M
-businesses land in the $3,000–$8,000 range.
-
-**Hourly — $150–$350/hr.** Used for lighter or
-advisory engagements. Straightforward, but it
-rewards spending more hours, which is the opposite of what you
-want from an operations hire.
-
-**Project or productized — a fixed price.** A
-scoped piece of work — an operations audit, a systems build —
-priced as a deliverable, not a timesheet. This is how I
-prefer to work, because it ties the fee to the outcome
-instead of the clock.
-
-**Versus a full-time COO — $200K–$400K+ all-in.**
-Salary is only the visible part. Add bonus, benefits, payroll
-taxes, equity, and the cost of a bad hire in a senior seat,
-and the full-time number is several times the fractional one
-for a business that doesn't yet need forty COO-hours a week.
-
-A note on the **"fractional COO salary"** framing:
-there isn't one, and that's the point. A fractional COO is
-engaged, not employed — no salary, no benefits load, no
-severance, no long ramp. You pay for the operating result and
-you can scale the arrangement up or down as the business
-changes. My own pricing is public and productized rather than
-hourly — the full breakdown, including what actually moves
-your number, is on [fractional COO rates](https://shanegring.com/fractional-coo-rates). In short: the [Map](https://shanegring.com/map) is a
-fixed $1,999 to extract and document how your business runs, and
-the [Autopilot](https://shanegring.com/autopilot) starts at $899
-a month for the ongoing operating rhythm — no discovery call
-required to learn a number.
+a month on a retainer,** against $200,000 to
+$400,000-plus a year for a full-time COO once salary, bonus,
+benefits, and equity are counted. My own pricing is public and
+productized: the Seat is $6,000 a month, the
+[Map](https://shanegring.com/map) is a fixed $1,999, and the
+[Autopilot](https://shanegring.com/autopilot) starts at $899 a month. The
+full breakdown, including what moves your number, is on
+[fractional COO rates](https://shanegring.com/fractional-coo-rates).
 
 ## My angle: operations built for the AI era.
 
@@ -290,6 +255,11 @@ $350 an hour, depending on scope and hours — versus $200,000
 to $400,000-plus in total annual compensation for a full-time
 COO. Some, including me, price by productized engagement
 rather than by the hour.
+
+**What is a fractional COO salary?** There isn't
+one: a fractional COO is engaged, not employed. What you pay
+instead is covered in
+[there is no fractional COO salary](https://shanegring.com/fractional-coo-rates#salary).
 
 **What's the difference between a fractional and an
 interim COO?** Fractional is part-time and ongoing — a
