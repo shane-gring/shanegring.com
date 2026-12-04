@@ -123,12 +123,11 @@ The monthly operating rhythm on the website itself. $899 a
 month on the site you have, $3,000 on a site we built. Cancel
 any time. [About the Autopilot →](https://shanegring.com/autopilot)
 
-### The Seat — From $6,000/mo
+### The Fix — $8,000/mo
 
-The ongoing seat itself, six-month minimum. This is the line
-item that compares directly to a fractional COO retainer, and it
-sits in the middle of the market range.
-[About the Seat →](https://shanegring.com/seat)
+I work inside your business and fix what's broken, month to
+month. This is the line item that compares to a fractional COO
+retainer. [About the Fix →](https://shanegring.com/fix)
 
 The build itself — [the Site](https://shanegring.com/site) — is fixed-price and scoped from your Map, because
 quoting a build before knowing what the business needs is how
@@ -139,7 +138,7 @@ your Operating Memo, and you're free to take it elsewhere.
 
 Because the alternative wastes both our time. Gating a number
 behind a call means the call is a qualification exercise, and
-you already know that walking into it. If $6,000 a month is
+you already know that walking into it. If $8,000 a month is
 wrong for you, you should be able to find that out in eight
 seconds on a page rather than forty minutes on a video call.
 

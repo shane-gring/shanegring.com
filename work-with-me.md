@@ -19,7 +19,7 @@ own plate, and for how long.
 [getting started The Session You have been circling the same decision for weeks. Bring it, and leave knowing what to do about it.](https://shanegring.com/session)
 [building your system The Install You stop waiting on someone else to change anything. By the end of one day you can ship it yourself.](https://shanegring.com/install)
 [maintaining your site The Autopilot The site stops going stale. Someone tends it every month whether or not it is on your mind.](https://shanegring.com/autopilot)
-[enhancing your operations The Seat The way the business runs gets better every month, instead of just staying upright.](https://shanegring.com/seat)
+[fixing what's broken The Fix The things nobody got around to fixing get fixed, whether or not you can name them.](https://shanegring.com/fix)
 
 Here because you want help with AI? It runs through the offers
 on this page. [What I would automate first, and which one to start with](https://shanegring.com/ai-operations).

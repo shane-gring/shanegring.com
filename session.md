@@ -101,7 +101,7 @@ spend an hour with someone who's done it than a week reading
 conflicting advice. You do the work; I help you make the call.
 
 It's **not** for someone who wants the work done for
-them — that's a build, or the [fractional COO](https://shanegring.com/seat) seat. And it's not open-ended life coaching. A session
+them — that's a build, or [the Fix](https://shanegring.com/fix). And it's not open-ended life coaching. A session
 has an operational thing at the center of it, or it isn't a
 session.
 
@@ -123,10 +123,11 @@ on, it fits.
 or $800 for a block of four used within three months. No
 retainer either way.
 
-**How is this different from the fractional COO?**
+**How is this different from the Fix?**
 A session is the lowest-commitment way to get my thinking — one
-call, one problem, no build. The [COO engagement](https://shanegring.com/seat) is the other end: an operator in the seat a few
-days a month, actually building and running the systems.
+call, one problem, no build. [The Fix](https://shanegring.com/fix) is
+the other end: I work inside your business and fix what's
+broken.
 
 **What if my thing is bigger than a call?** I'll
 say so, and point you at the right step of

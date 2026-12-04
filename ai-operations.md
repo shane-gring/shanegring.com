@@ -197,11 +197,10 @@ GitHub, and an agent doing real work.
 Someone keeps your site running and changing every month, if
 you would rather not do it yourself. [About the Autopilot →](https://shanegring.com/autopilot)
 
-### The Seat — from $6,000/mo
+### The Fix — $8,000/mo
 
-Ongoing custom work across the whole operation, a few days a
-month, six-month minimum.
-[About the Seat →](https://shanegring.com/seat)
+I work inside your business and fix what's broken. Month to
+month. [About the Fix →](https://shanegring.com/fix)
 
 Not sure which? [All eight offers are side by side here](https://shanegring.com/work-with-me).
 
@@ -222,7 +221,7 @@ fits, [tell me what you have in mind](https://shanegring.com/contact).
 **What if I just want it done for me?** Then the
 Install is the wrong place to start. Take the
 [Autopilot](https://shanegring.com/autopilot) for the website, or the
-[Seat](https://shanegring.com/seat) for the wider operation.
+[Fix](https://shanegring.com/fix) for the wider operation.
 
 ## Start with what you can see.
 

@@ -1,8 +1,8 @@
-The Seat
+Fractional COO
 
-# The Seat: a fractional COO, a few days a month.
+# Fractional COO services: what they are and how they work.
 
-A fractional COO is a part-time operations executive who builds the systems a growing business has outgrown, without a full-time hire. What one does, how it compares to interim and outsourced COOs, and who it's for. Mine is from $6,000 a month, six-month minimum.
+A fractional COO is a part-time operations executive who builds the systems a growing business has outgrown, without a full-time hire. What one does, how it compares to interim and outsourced COOs, and who it's for. Mine is the Fix, $8,000 a month.
 
 You've outgrown running operations in your head, but a
 full-time COO is a $300K decision you're not ready to make.
@@ -161,7 +161,7 @@ about the moment the founder becomes the bottleneck.
 a month on a retainer,** against $200,000 to
 $400,000-plus a year for a full-time COO once salary, bonus,
 benefits, and equity are counted. My own pricing is public and
-productized: the Seat is $6,000 a month, the
+productized: the [Fix](https://shanegring.com/fix) is $8,000 a month, the
 [Map](https://shanegring.com/map) is a fixed $1,999, and the
 [Autopilot](https://shanegring.com/autopilot) starts at $899 a month. The
 full breakdown, including what moves your number, is on
@@ -199,19 +199,18 @@ difference.
 
 ## How I deliver it
 
-Two ways. Take the seat directly, or take the defined steps that
+Two ways. Hire me directly through the Fix, or take the defined steps that
 lead to it — each priced on its page, each crediting into the
 next: [the Modern Operations Path™](https://shanegring.com/work-with-me).
 If what you need is the process and systems mapped and built,
 without the ongoing seat, that's
 [operations consulting](https://shanegring.com/operations-consulting).
 
-### The Seat
+### The Fix
 
-Hire me directly. An operator in the seat a few days a
-month, running operations the plain old way. **From
-$6,000 a month, six-month minimum.** No scoping step
-first.
+Hire me directly. I work inside your business, find what's
+broken, and fix it. **$8,000 a month, month to
+month.** [About the Fix →](https://shanegring.com/fix)
 
 ### The Map
 

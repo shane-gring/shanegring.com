@@ -49,8 +49,8 @@ Your business extracted and put on paper
 [The Site](https://shanegring.com/site)
 Your website rebuilt as an operating surface
 
-[The Seat](https://shanegring.com/seat)
-An operator in the seat a few days a month
+[The Fix](https://shanegring.com/fix)
+I join your business and fix what's broken
 
 [Handled](https://shanegring.com/handled)
 Your site built and kept running, $300 then $200 a month
