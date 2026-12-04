@@ -103,7 +103,7 @@ is premature. If every decision still routes through you and
 the knowledge that runs the business lives in a few people's
 heads, that is the gap this work fills.
 
-## How this differs from the Seat and from AI operations
+## How this differs from the Fix and from AI operations
 
 Three pages on this site answer three related but different
 questions, and it is worth being plain about which is which.
@@ -114,12 +114,10 @@ Maps a process or system and builds it. A scoped piece
 of work with a defined end: the Map, the Site, or a Session
 on one problem.
 
-### [The Seat](https://shanegring.com/seat)
+### [The Fix](https://shanegring.com/fix)
 
-A fractional COO takes an ongoing seat on the leadership
-team to run what gets built, a few days a month, indefinitely.
-Many engagements start as consulting and grow into the Seat
-once there is a system worth running day to day.
+I work inside your business, find what's broken, and fix
+it, month to month. No map first and no spec needed.
 
 ### [AI operations](https://shanegring.com/ai-operations)
 
@@ -165,11 +163,10 @@ The monthly rhythm that keeps the process and systems
 true as the business changes.
 [About the Autopilot →](https://shanegring.com/autopilot)
 
-### The Seat — from $6,000/mo
+### The Fix — $8,000/mo
 
-Ongoing custom work across the whole operation, a few
-days a month, six-month minimum.
-[About the Seat →](https://shanegring.com/seat)
+I work inside your business and fix what's broken. Month
+to month. [About the Fix →](https://shanegring.com/fix)
 
 Not sure which? [All eight offers are side by side here](https://shanegring.com/work-with-me).
 
@@ -200,9 +197,9 @@ founder-led business roughly $500K to $10M in revenue.
 
 **How is this different from hiring a fractional
 COO?** This work maps and builds the process and
-systems. [The Seat](https://shanegring.com/seat) also takes an ongoing
-seat on the leadership team to run them. Many engagements
-start here and grow into the Seat.
+systems. A [fractional COO](https://shanegring.com/seat) also runs them.
+If you'd rather hand the problems over without mapping them
+first, that's [the Fix](https://shanegring.com/fix).
 
 ## Start with what you can see.
 

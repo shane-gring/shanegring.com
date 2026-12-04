@@ -81,7 +81,7 @@ years ago. It falls to you, and then it stops getting done.
 [getting started The Session](https://shanegring.com/session)
 [building your system The Install](https://shanegring.com/install)
 [maintaining your site The Autopilot](https://shanegring.com/autopilot)
-[enhancing your operations The Seat](https://shanegring.com/seat)
+[fixing what's broken The Fix](https://shanegring.com/fix)
 
 ### What do you want to walk away with?
 
