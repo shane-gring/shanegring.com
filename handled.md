@@ -1,7 +1,7 @@
 #
 Handled.
 
-A clean single-page site to start, built for you, scanned every week and reported on every month. Each month one prompt adds the next piece: an About page, a place to publish, a services page. $300 to build, $200 a month. Month to month, everything in your name.
+Handled is a single-page website built for you for $300, then $200 a month: scanned weekly, reported on monthly, a new piece added each month. Month to month.
 Your small business website, built and kept running by
 [Shane](https://shanegring.com/) and his bots.
 

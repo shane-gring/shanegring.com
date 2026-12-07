@@ -2,7 +2,7 @@ Fractional COO · rates
 
 # Fractional COO rates: what it costs, and what mine are.
 
-Fractional COO rates run $3,000-# Fractional COO rates: what it costs, and what mine are.5,000 a month on retainer, or # Fractional COO rates: what it costs, and what mine are.50-$350 an hour. What drives your number, how it compares to a full-time COO, why there is no fractional COO salary - and my own prices, published.
+Fractional COO rates run $3,000-# Fractional COO rates: what it costs, and what mine are.5,000 a month on retainer, or # Fractional COO rates: what it costs, and what mine are.50-$350 an hour. What drives the number, how it compares to a full-time COO, and my prices.
 
 Most pages on this subject quote a range and then ask you to book
 a call to find out what *you'd* pay. Here's the range, what
