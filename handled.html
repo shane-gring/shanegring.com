@@ -130,13 +130,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
      The headline price ($300/$200) additionally appears in the hero
      .hd-pricetag, the .hd-figure pair in the dark band, the close, and the
      .vsl-sticky-price label.
-  4. AD ATTRIBUTION. The script at the bottom copies utm_source /
-     utm_campaign / utm_content (falling back to gclid or fbclid) onto every
-     Stripe link as client_reference_id, the same way /get-the-read does, so
-     a sale that came from an ad is still identifiable in Stripe after the
-     buyer leaves the site. Any new checkout link added to this page picks
-     that up for free as long as it points at checkout.shanegring.com or
-     buy.stripe.com.
+  4. ATTRIBUTION. /track.js (on every page) keeps the visitor's first-touch
+     source for 30 days -- utm_source / utm_medium / utm_campaign /
+     utm_content from the landing URL (gclid, fbclid or li_fat_id as the
+     content fallback), otherwise the referring site's hostname -- and puts
+     it on every Stripe link as client_reference_id (source__campaign__content,
+     a referral reads ref-example-com) plus the utm_* params, and on the
+     begin_checkout event. So a sale is identifiable in Stripe after the
+     buyer leaves the site, even when they landed on another page first. Any
+     new checkout link picks that up for free as long as it points at
+     checkout.shanegring.com or buy.stripe.com.
   ════════════════════════════════════════════════════════════════════════════
 -->
 
@@ -904,37 +907,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   }, { passive: true });
 
   /* ── 4. ATTRIBUTION THROUGH TO STRIPE ────────────────────────────────────
-     Stripe Payment Links accept client_reference_id, and it comes back on
-     the checkout.session.completed event. Without it a sale from an ad is
-     indistinguishable from a sale from the newsletter once the buyer leaves
-     the site. Stripe restricts the value to letters, numbers, hyphen and
-     underscore, max 200 characters, so everything gets scrubbed.
-
-     track.js already fires begin_checkout on these same links, so nothing
-     here needs to touch analytics — this only rewrites the href. */
-  function param(name) {
-    var m = new RegExp('[?&]' + name + '=([^&]*)').exec(window.location.search);
-    return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : '';
-  }
-
-  function clean(s) {
-    return String(s).replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40);
-  }
-
-  var ref = [
-    clean(param('utm_source') || 'direct'),
-    clean(param('utm_campaign') || 'none'),
-    clean(param('utm_content') || param('gclid') || param('fbclid') || 'x')
-  ].join('__').slice(0, 200);
-
-  var links = document.querySelectorAll('a[href*="buy.stripe.com"], a[href*="checkout.shanegring.com"]');
-  for (var j = 0; j < links.length; j++) {
-    var href = links[j].getAttribute('href');
-    links[j].setAttribute(
-      'href',
-      href + (href.indexOf('?') > -1 ? '&' : '?') + 'client_reference_id=' + encodeURIComponent(ref)
-    );
-  }
+     Done site-wide by /track.js: the visitor's first-touch source (utm_* or
+     the referring site, kept 30 days) goes onto every Stripe link as
+     client_reference_id and utm_*, and onto begin_checkout. */
 
   /* ── 5. THE SECTION RAIL ─────────────────────────────────────────────────
      Hidden over the hero, where it would sit on the art, and over the

@@ -10,9 +10,10 @@
  * cannot be blocked by an ad blocker.
  *
  * The cost is session attribution: GA4 sees this purchase as its own client,
- * not stitched to the visit that clicked the link. The UTM trail that /handled
- * packs into client_reference_id (source__campaign__content) is sent along as
- * event parameters, so the source of a sale is still readable.
+ * not stitched to the visit that clicked the link. The first-touch source that
+ * /track.js packs into client_reference_id (source__campaign__content; a
+ * referral reads ref-example-com) is sent along as event parameters, so the
+ * source of a sale is still readable.
  *
  * Bindings (both absent = silently off):
  *   GA4_MEASUREMENT_ID   var     G-…
