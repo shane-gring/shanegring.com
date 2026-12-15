@@ -442,6 +442,7 @@
     "/tests/html-to-markdown.test.mjs",
     "/tests/negotiation.test.mjs",
     "/tests/stripe-handled.test.mjs",
+    "/tests/track-attribution.test.mjs",
     "/tests/track-lead-events.test.mjs",
     "/tools/build-blog.mjs",
     "/tools/build-first-pass.mjs",
