@@ -68,3 +68,8 @@
 /2-handled.html       /handled                301
 /2-handled.md         /handled                301
 /3-handled.md         /handled                301
+
+# Billing: Stripe customer portal login. Customers sign in with an emailed
+# code to see invoices, update their card, or cancel. 302 so the target can
+# change without browsers caching it.
+/billing              https://checkout.shanegring.com/p/login/6oU14m0z93ZS0R85Mffbq00   302
