@@ -400,32 +400,12 @@ import '../components/ported/products/offers/get-the-read.css';
     }, { rootMargin: '0px 0px -20% 0px' }).observe(final);
   }
 
-  /* ── 4. ATTRIBUTION THROUGH TO STRIPE ────────────────────────────────────
-     Stripe Payment Links accept client_reference_id, and it comes back on
-     the checkout.session.completed event. Without it a sale from an ad is
-     indistinguishable from a sale from a newsletter once the buyer leaves
-     the site. Stripe restricts the value to letters, numbers, hyphen and
-     underscore, max 200 characters, so everything gets scrubbed. */
-  function param(name) {
-    var m = new RegExp('[?&]' + name + '=([^&]*)').exec(window.location.search);
-    return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : '';
-  }
-
-  function clean(s) {
-    return String(s).replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40);
-  }
-
-  var ref = [
-    clean(param('utm_source') || 'direct'),
-    clean(param('utm_campaign') || 'none'),
-    clean(param('utm_content') || param('gclid') || param('fbclid') || 'x')
-  ].join('__').slice(0, 200);
-
+  /* ── 4. CTA CLICKS ──────────────────────────────────────────────────────
+     Attribution onto the Stripe link (client_reference_id, utm_*) is done
+     site-wide by /track.js; this only reports which CTA was clicked. */
   var links = document.querySelectorAll('a[href*="buy.stripe.com"], a[href*="checkout.shanegring.com"]');
   for (var j = 0; j < links.length; j++) {
     var a = links[j];
-    var href = a.getAttribute('href');
-    a.setAttribute('href', href + (href.indexOf('?') > -1 ? '&' : '?') + 'client_reference_id=' + encodeURIComponent(ref));
     a.addEventListener('click', function (e) {
       if (window.sgTrack) {
         window.sgTrack('vsl_cta_click', {

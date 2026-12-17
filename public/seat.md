@@ -2,7 +2,7 @@ Fractional COO
 
 # Fractional COO services: what they are and how they work.
 
-A fractional COO is a part-time operations executive who builds the systems a growing business has outgrown, without a full-time hire. What one does, how it compares to interim and outsourced COOs, and who it's for. Mine is the Fix, $8,000 a month.
+A fractional COO is a part-time operations executive who builds the systems your business has outgrown. How the role compares to interim and outsourced COOs.
 
 You've outgrown running operations in your head, but a
 full-time COO is a $300K decision you're not ready to make.

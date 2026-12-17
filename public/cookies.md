@@ -6,7 +6,7 @@ Which cookies shanegring.com sets, why, and how to turn them off. The site uses 
 
 Short version: shanegring.com uses analytics cookies to count visits and identification cookies to
 recognise business visitors, and no advertising cookies at all. Nothing here shows you ads or follows you
-around the web. This page explains what is set and how to switch it off. Last updated 7 October 2026.
+around the web. This page explains what is set and how to switch it off. Last updated 14 December 2026.
 
 ## What a cookie is
 
@@ -33,6 +33,11 @@ identifier so LinkedIn can report how many people arrived from a post or an ad a
 read. Unlike the two above, this one does feed advertising: LinkedIn can use it to build an audience
 of past visitors and show them ads on LinkedIn itself. It does not show ads on this site, and the
 reporting Shane sees is counts, never a list of names. Like the rest, it loads on shanegring.com only.
+
+The site itself keeps one entry in local storage, `sg_src`: where your first visit came from
+(the campaign tags or ad click ID on the link you followed, or the name of the site that linked here), for
+30 days. If you click through to checkout, that source goes to Stripe with the order so Shane can see which
+link led to a sale.
 
 ## Third parties
 

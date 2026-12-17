@@ -1,7 +1,7 @@
 #
 Handled.
 
-A clean single-page site to start, built for you, scanned every week and reported on every month. Each month one prompt adds the next piece: an About page, a place to publish, a services page. $300 to build, $200 a month. Month to month, everything in your name.
+Handled is a single-page website built for you for $300, then $200 a month: scanned weekly, reported on monthly, a new piece added each month. Month to month.
 Your small business website, built and kept running by
 [Shane](https://shanegring.com/) and his bots.
 
@@ -147,6 +147,12 @@ on this list? Email me and we'll talk it through.
 
 Real sites, live right now. Click any of them.
 
+[Imagine That TherapyABA therapy for kids in Alexandria, VA · imaginethattherapy.com](https://www.imaginethattherapy.com)
+[Wingspan ScoutingBasketball scouting in Europe and Africa · wingspanscouting.com](https://www.wingspanscouting.com)
+[Main Street Running CollectiveRunning store in Hamilton, OH · mainstreetrunning.com](https://www.mainstreetrunning.com)
+[Dream RentalsShort-term rental management · dreamrentalmanagement.com](https://dreamrentalmanagement.com)
+[The PlymouthApartment suites near the Chicago Loop · theplymouthchicago.com](https://www.theplymouthchicago.com)
+[Erik Larsen ArchitectsDallas architecture practice · eriklarsenarchitects.com](https://www.eriklarsenarchitects.com)
 [Ted GonderPrivate strategic advisory · tedgonder.co](https://tedgonder.co)
 [Skyler GringTravel agent, Dreamers Do Travels · skylergring.com](https://skylergring.com)
 [EarthlightCircadian lighting ROI · earthlight.app](https://earthlight.app)

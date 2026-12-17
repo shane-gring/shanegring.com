@@ -452,34 +452,8 @@ import '../../components/ported/products/handled/conversion.css';
   }, { passive: true });
 
   /* ── 3. ATTRIBUTION THROUGH TO STRIPE ────────────────────────────────────
-     Same as /handled: utm_source / utm_campaign / utm_content become the
-     Payment Link's client_reference_id, so a sale from this ad is still
-     identifiable in Stripe after the buyer leaves the site. LinkedIn's own
-     click id (li_fat_id) is the fallback when the ad URL carries no
-     utm_content. */
-  function param(name) {
-    var m = new RegExp('[?&]' + name + '=([^&]*)').exec(window.location.search);
-    return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : '';
-  }
-
-  function clean(s) {
-    return String(s).replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40);
-  }
-
-  var ref = [
-    clean(param('utm_source') || 'direct'),
-    clean(param('utm_campaign') || 'none'),
-    clean(param('utm_content') || param('li_fat_id') || 'x')
-  ].join('__').slice(0, 200);
-
-  var links = document.querySelectorAll('a[href*="buy.stripe.com"], a[href*="checkout.shanegring.com"]');
-  for (var j = 0; j < links.length; j++) {
-    var href = links[j].getAttribute('href');
-    links[j].setAttribute(
-      'href',
-      href + (href.indexOf('?') > -1 ? '&' : '?') + 'client_reference_id=' + encodeURIComponent(ref)
-    );
-  }
+     Done site-wide by /track.js, same as /handled: the first-touch source
+     goes onto the Payment Link as client_reference_id and utm_*. */
 })();
 </script>
   </div>

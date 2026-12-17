@@ -6,7 +6,7 @@ import ld from '../data/jsonld-handled.json';
 ---
 <BaseLayout
   title="Handled: I build your site and keep it running | $300 + $200/month"
-  description="A clean single-page site to start, built for you, scanned every week and reported on every month. Each month one prompt adds the next piece: an About page, a place to publish, a services page. $300 to build, $200 a month. Month to month, everything in your name."
+  description="Handled is a single-page website built for you for $300, then $200 a month: scanned weekly, reported on monthly, a new piece added each month. Month to month."
   canonical="https://shanegring.com/handled"
   canvas="approach"
   ogTitle={"Handled: I build your site and keep it running"}
@@ -233,6 +233,30 @@ import ld from '../data/jsonld-handled.json';
       <p class="hd-sub">Real sites, live right now. Click any of them.</p>
 
       <div class="hd-shots">
+        <a class="hd-shot" href="https://www.imaginethattherapy.com" target="_blank" rel="noopener">
+          <img src="/images/handled/imaginethat.webp" alt="Homepage of imaginethattherapy.com" width="1200" height="750" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">Imagine That Therapy</span><span class="hd-shot-what">ABA therapy for kids in Alexandria, VA &middot; imaginethattherapy.com</span></span>
+        </a>
+        <a class="hd-shot" href="https://www.wingspanscouting.com" target="_blank" rel="noopener">
+          <img src="/images/handled/wingspan.webp" alt="Homepage of wingspanscouting.com" width="1200" height="750" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">Wingspan Scouting</span><span class="hd-shot-what">Basketball scouting in Europe and Africa &middot; wingspanscouting.com</span></span>
+        </a>
+        <a class="hd-shot" href="https://www.mainstreetrunning.com" target="_blank" rel="noopener">
+          <img src="/images/handled/mainstreetrunning.webp" alt="Homepage of mainstreetrunning.com" width="1200" height="750" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">Main Street Running Collective</span><span class="hd-shot-what">Running store in Hamilton, OH &middot; mainstreetrunning.com</span></span>
+        </a>
+        <a class="hd-shot" href="https://dreamrentalmanagement.com" target="_blank" rel="noopener">
+          <img src="/images/handled/dreamrentals.webp" alt="Homepage of dreamrentalmanagement.com" width="1200" height="750" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">Dream Rentals</span><span class="hd-shot-what">Short-term rental management &middot; dreamrentalmanagement.com</span></span>
+        </a>
+        <a class="hd-shot" href="https://www.theplymouthchicago.com" target="_blank" rel="noopener">
+          <img src="/images/handled/plymouth.webp" alt="Homepage of theplymouthchicago.com" width="1200" height="750" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">The Plymouth</span><span class="hd-shot-what">Apartment suites near the Chicago Loop &middot; theplymouthchicago.com</span></span>
+        </a>
+        <a class="hd-shot" href="https://www.eriklarsenarchitects.com" target="_blank" rel="noopener">
+          <img src="/images/handled/eriklarsen.webp" alt="Homepage of eriklarsenarchitects.com" width="1200" height="750" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">Erik Larsen Architects</span><span class="hd-shot-what">Dallas architecture practice &middot; eriklarsenarchitects.com</span></span>
+        </a>
         <a class="hd-shot" href="https://tedgonder.co" target="_blank" rel="noopener">
           <img src="/images/handled/tedgonder.webp" alt="Homepage of tedgonder.co" width="1200" height="750" loading="lazy">
           <span class="hd-shot-meta"><span class="hd-shot-name">Ted Gonder</span><span class="hd-shot-what">Private strategic advisory &middot; tedgonder.co</span></span>
@@ -657,37 +681,9 @@ import ld from '../data/jsonld-handled.json';
   }, { passive: true });
 
   /* ── 4. ATTRIBUTION THROUGH TO STRIPE ────────────────────────────────────
-     Stripe Payment Links accept client_reference_id, and it comes back on
-     the checkout.session.completed event. Without it a sale from an ad is
-     indistinguishable from a sale from the newsletter once the buyer leaves
-     the site. Stripe restricts the value to letters, numbers, hyphen and
-     underscore, max 200 characters, so everything gets scrubbed.
-
-     track.js already fires begin_checkout on these same links, so nothing
-     here needs to touch analytics — this only rewrites the href. */
-  function param(name) {
-    var m = new RegExp('[?&]' + name + '=([^&]*)').exec(window.location.search);
-    return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : '';
-  }
-
-  function clean(s) {
-    return String(s).replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40);
-  }
-
-  var ref = [
-    clean(param('utm_source') || 'direct'),
-    clean(param('utm_campaign') || 'none'),
-    clean(param('utm_content') || param('gclid') || param('fbclid') || 'x')
-  ].join('__').slice(0, 200);
-
-  var links = document.querySelectorAll('a[href*="buy.stripe.com"], a[href*="checkout.shanegring.com"]');
-  for (var j = 0; j < links.length; j++) {
-    var href = links[j].getAttribute('href');
-    links[j].setAttribute(
-      'href',
-      href + (href.indexOf('?') > -1 ? '&' : '?') + 'client_reference_id=' + encodeURIComponent(ref)
-    );
-  }
+     Done site-wide by /track.js: the visitor's first-touch source (utm_* or
+     the referring site, kept 30 days) goes onto every Stripe link as
+     client_reference_id and utm_*, and onto begin_checkout. */
 
   /* ── 5. THE SECTION RAIL ─────────────────────────────────────────────────
      Hidden over the hero, where it would sit on the art, and over the
