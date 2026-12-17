@@ -45,6 +45,28 @@ for (let i = 0; i < 60; i++) {
   r(x, 212 + snap(rand() * 16), w, 8, rand() > 0.5 ? '#26332F' : '#2F3F3A');
 }
 
+// A flat rock near the middle, raised off the bed so it shows on a short pull. The pierogi sits on it.
+const ROCK = C - 84;
+r(ROCK + 12, 178, 64, 4, '#3A4C46');
+r(ROCK + 4, 182, 80, 4, '#2F3F3A');
+r(ROCK, 186, 88, 22, '#26332F');
+r(ROCK + 8, 194, 12, 4, '#2F3F3A');
+r(ROCK + 52, 198, 16, 4, '#1E2A27');
+
+// Pierogi: a half-moon with a crimped edge, on the rock.
+const PX = C - 60;
+const PY = 164;
+type P = [number, number, number, number, string];
+const pierogi: P[] = [
+  [-2, 13, 36, 2, '#0E1A17'],                                  // contact shadow
+  [8, 2, 16, 2, '#D8C99A'], [4, 4, 24, 2, '#D8C99A'], [2, 6, 28, 2, '#D8C99A'],
+  [0, 8, 32, 2, '#D8C99A'], [0, 10, 32, 2, '#B5A574'], [2, 12, 28, 2, '#A3925F'],
+  [10, 0, 2, 2, '#EADDB4'], [15, 0, 2, 2, '#EADDB4'], [20, 0, 2, 2, '#EADDB4'],
+  [6, 2, 2, 2, '#EADDB4'], [24, 2, 2, 2, '#EADDB4'], [2, 4, 2, 2, '#EADDB4'],
+  [28, 4, 2, 2, '#EADDB4'], [0, 6, 2, 2, '#EADDB4'], [30, 6, 2, 2, '#EADDB4'],
+  [12, 6, 2, 2, '#9C7A45'], [21, 8, 3, 2, '#9C7A45'], [7, 9, 2, 1, '#9C7A45'],
+];
+
 // Outfall: the city main comes out of the bank on the left, ends in a flanged mouth.
 const OUT_Y = 112;
 const MOUTH = C - 40;
@@ -87,6 +109,9 @@ const BY = OUT_Y + 4;
       {rects.map(([x, y, w, h, f, op]) => <rect x={x} y={y} width={w} height={h} fill={f} opacity={op} />)}
       <g class="uw__weed-a">{weeds.flatMap((w) => weedFrame(w, 0)).map(([x, y, w, h, f]) => <rect x={x} y={y} width={w} height={h} fill={f} />)}</g>
       <g class="uw__weed-b">{weeds.flatMap((w) => weedFrame(w, 1)).map(([x, y, w, h, f]) => <rect x={x} y={y} width={w} height={h} fill={f} />)}</g>
+      <g transform={`translate(${PX} ${PY})`}>
+        <g class="uw__pierogi">{pierogi.map(([x, y, w, h, f]) => <rect x={x} y={y} width={w} height={h} fill={f} />)}</g>
+      </g>
       <g transform={`translate(${BX} ${BY})`}>
         <rect class="uw__bubble uw__b1" x="0" y="0" width="6" height="6" fill="#8FC3D0" />
         <rect class="uw__bubble uw__b2" x="8" y="4" width="4" height="4" fill="#8FC3D0" />
@@ -137,17 +162,28 @@ const BY = OUT_Y + 4;
     100% { opacity: 0; transform: translate(0, -112px); }
   }
 
-  /* The fish crosses right to left once per pull. */
+  /* The fish crosses right to left once per pull, diving to nose the pierogi on the way. */
   .uw__fish { position: absolute; top: 56px; left: 0; transform: translateX(100vw); }
-  .uw.is-swimming .uw__fish { animation: uw-swim 1.6s linear forwards; }
+  .uw.is-swimming .uw__fish { animation: uw-swim 2s linear forwards; }
   .uw__tail-b { display: none; }
   .uw.is-swimming .uw__tail-a { animation: uw-a .18s steps(1) infinite; }
   .uw.is-swimming .uw__tail-b { display: inline; animation: uw-b .18s steps(1) infinite; }
   @keyframes uw-swim {
     0% { transform: translate(calc(100vw + 20px), 0); }
-    25% { transform: translate(calc(75vw), -6px); }
-    50% { transform: translate(calc(50vw - 30px), 2px); }
-    75% { transform: translate(calc(25vw - 60px), -4px); }
-    100% { transform: translate(-100px, 0); }
+    30% { transform: translate(calc(50vw + 24px), 88px); }
+    40% { transform: translate(calc(50vw - 32px), 98px); }
+    46% { transform: translate(calc(50vw - 24px), 96px); }
+    52% { transform: translate(calc(50vw - 32px), 98px); }
+    62% { transform: translate(calc(50vw - 90px), 70px); }
+    100% { transform: translate(-100px, -6px); }
+  }
+  /* The pierogi rocks when the fish noses it. */
+  .uw.is-swimming .uw__pierogi { animation: uw-nudge 2s steps(1) forwards; }
+  @keyframes uw-nudge {
+    0%, 40% { transform: translate(0, 0); }
+    41% { transform: translate(-2px, 0); }
+    46% { transform: translate(0, 0); }
+    53% { transform: translate(-2px, 0); }
+    58%, 100% { transform: translate(0, 0); }
   }
 </style>
