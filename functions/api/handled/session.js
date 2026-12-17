@@ -18,8 +18,8 @@
  *   HANDLED_BUCKET   R2   drafts, submissions, and uploads
  */
 
-import { SECTIONS, questionById } from '../../../assets/handled/questions.js';
-import { templateById } from '../../../assets/handled/templates.js';
+import { SECTIONS, questionById } from '../../../public/assets/handled/questions.js';
+import { templateById } from '../../../public/assets/handled/templates.js';
 import { authenticate, updateRecord, json } from '../../lib/handled-store.js';
 import { signDownload } from '../../lib/handled-uploads.js';
 

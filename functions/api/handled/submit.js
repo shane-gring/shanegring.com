@@ -17,7 +17,7 @@
  *   ATTIO_API_KEY       secret (shared with the rest of the site); absent = skipped
  */
 
-import { allQuestions, requiredIds, questionById } from '../../../assets/handled/questions.js';
+import { allQuestions, requiredIds, questionById } from '../../../public/assets/handled/questions.js';
 import { updateRecord, json } from '../../lib/handled-store.js';
 import { buildSummary, buildNote } from '../../lib/handled-summary.js';
 import { signDownload } from '../../lib/handled-uploads.js';

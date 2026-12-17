@@ -12,7 +12,7 @@
  * and can be told if it didn't work.
  */
 
-import { questionById, RECORDING_FIELD, sectionById } from '../../../assets/handled/questions.js';
+import { questionById, RECORDING_FIELD, sectionById } from '../../../public/assets/handled/questions.js';
 import { authenticate, updateRecord, json } from '../../lib/handled-store.js';
 import { signDownload } from '../../lib/handled-uploads.js';
 import { transcribe, STATUS_COPY } from '../../lib/handled-transcribe.js';

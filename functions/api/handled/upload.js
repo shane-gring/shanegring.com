@@ -18,8 +18,8 @@
  * we do not control.
  */
 
-import { GROUPS, validateUpload } from '../../../assets/handled/uploads.js';
-import { questionById, RECORDING_FIELD } from '../../../assets/handled/questions.js';
+import { GROUPS, validateUpload } from '../../../public/assets/handled/uploads.js';
+import { questionById, RECORDING_FIELD } from '../../../public/assets/handled/questions.js';
 import { authenticate, json } from '../../lib/handled-store.js';
 import { canPresign, presignPut, makeKey } from '../../lib/handled-uploads.js';
 

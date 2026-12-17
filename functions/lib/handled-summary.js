@@ -12,8 +12,8 @@
  * page being built.
  */
 
-import { SECTIONS, RECORDING_FIELD } from '../../assets/handled/questions.js';
-import { templateById } from '../../assets/handled/templates.js';
+import { SECTIONS, RECORDING_FIELD } from '../../public/assets/handled/questions.js';
+import { templateById } from '../../public/assets/handled/templates.js';
 
 const RULE = '─'.repeat(34);
 

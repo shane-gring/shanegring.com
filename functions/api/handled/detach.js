@@ -9,7 +9,7 @@
  * against the records, which is a safe job to run offline.
  */
 
-import { questionById, RECORDING_FIELD } from '../../../assets/handled/questions.js';
+import { questionById, RECORDING_FIELD } from '../../../public/assets/handled/questions.js';
 import { updateRecord, json } from '../../lib/handled-store.js';
 
 export async function onRequestPost(context) {
