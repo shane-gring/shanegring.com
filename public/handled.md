@@ -207,7 +207,7 @@ Starts 30 days after you sign up. Hosting, the weekly scan, the monthly report, 
 No tiers to decode, no upsells buried in a
 dashboard, no surprise renewal. **Month to month, cancel any
 time** — no minimum, no notice period, no exit fee. One
-email ends it. If I'm worth keeping, that should show up in the work and
+email ends it, or cancel it yourself at [shanegring.com/billing](https://shanegring.com/billing). If I'm worth keeping, that should show up in the work and
 not in a contract you can't get out of.
 
 [Get started →](https://checkout.shanegring.com/b/4gM14ma9J3ZSarIcaDfbq08)

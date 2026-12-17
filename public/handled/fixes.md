@@ -130,7 +130,7 @@ $300
 Charged today, to build the site. Live in days.
 
 That's the whole price. **Month to month, cancel any time.**
-No minimum, no notice period, no exit fee. One email ends it. If I'm worth
+No minimum, no notice period, no exit fee. One email ends it, or cancel it yourself at [shanegring.com/billing](https://shanegring.com/billing). If I'm worth
 keeping, that should show up in the work and not in a contract you can't
 get out of.
 
