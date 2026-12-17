@@ -69,6 +69,11 @@ const reach = [
   .site-footer { position: relative; background: var(--color-night); color: #fff; padding-bottom: 40px; overflow: hidden; }
   .site-footer__art { height: 240px; background: linear-gradient(to bottom, rgba(19,35,47,0) 61%, rgba(19,35,47,.6) 85%, #13232f 100%), url('/images/site/footer-skyline.webp') center / auto 100% no-repeat; margin-bottom: 40px; }
   @media (min-width: 1024px) { .site-footer__art { height: 360px; background: linear-gradient(to bottom, rgba(19,35,47,0) 61%, rgba(19,35,47,.6) 85%, #13232f 100%), url('/images/site/footer-skyline.webp') center / 100% 100% no-repeat; } }
+  /* Warm city glow along the horizon, screened over the skyline. */
+  .site-footer__art { position: relative; }
+  .site-footer__art::after { content: ''; position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen;
+    background: radial-gradient(70% 34% at 50% 50%, rgba(255,150,70,.30), rgba(255,150,70,.10) 55%, rgba(255,150,70,0) 80%),
+                radial-gradient(30% 22% at 50% 44%, rgba(255,205,140,.18), rgba(255,205,140,0) 100%); }
   .site-footer__fade-top { position: absolute; left: 0; right: 0; top: -2px; height: 140px; background: linear-gradient(to bottom, #1d2c41 0%, rgba(29,44,65,.6) 40%, rgba(29,44,65,0) 100%); pointer-events: none; }
   .site-footer__main { display: flex; justify-content: space-between; align-items: flex-start; gap: 40px; position: relative; }
   .site-footer__about { flex: 0 0 380px; max-width: 380px; display: flex; flex-direction: column; gap: 10px; }

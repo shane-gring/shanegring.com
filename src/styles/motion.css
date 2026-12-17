@@ -108,11 +108,11 @@ html.mo .ft-fx { display: block; position: absolute; top: 0; height: 100%; aspec
   -webkit-mask-image: linear-gradient(to bottom, #000 61%, rgba(0,0,0,.4) 85%, rgba(0,0,0,0) 100%); mask-image: linear-gradient(to bottom, #000 61%, rgba(0,0,0,.4) 85%, rgba(0,0,0,0) 100%); }
 @media (min-width: 1024px) { html.mo .ft-fx { left: 0; width: 100%; translate: none; --pw: .3157%; --ph: .744%; } }
 .ft-l { position: absolute; width: var(--pw); height: var(--ph); translate: -50% -50%; background: var(--c); opacity: 0; }
-html.mo .ft-l--d { animation: ft-off var(--dur) steps(1, end) var(--dl) infinite; }
-html.mo .ft-l--g { box-shadow: 0 0 3px var(--c); animation: ft-glow var(--dur) steps(1, end) var(--dl) infinite; }
+html.mo .ft-l--d { box-shadow: 0 0 4px var(--c); animation: ft-off var(--dur) steps(1, end) var(--dl) infinite; }
+html.mo .ft-l--g { box-shadow: 0 0 5px var(--c), 0 0 12px var(--c); animation: ft-glow var(--dur) steps(1, end) var(--dl) infinite; }
 @keyframes ft-off  { 0%, 40% { opacity: 0; } 40.1% { opacity: .5; } 41.5% { opacity: .9; } 56% { opacity: .9; } 56.5% { opacity: .45; } 58%, 100% { opacity: 0; } }
-@keyframes ft-glow { 0%, 22% { opacity: 0; } 22.1% { opacity: .45; } 24% { opacity: .75; } 44% { opacity: .75; } 44.5% { opacity: .4; } 46%, 100% { opacity: 0; } }
-html.mo .ft-beacon { position: absolute; width: var(--pw); height: var(--ph); translate: -50% -50%; background: #ff4a3d; box-shadow: 0 0 4px #ff4a3d; opacity: 0; animation: ft-blink 3.2s steps(1, end) infinite; }
+@keyframes ft-glow { 0%, 22% { opacity: 0; } 22.1% { opacity: .55; } 24% { opacity: .95; } 44% { opacity: .95; } 44.5% { opacity: .5; } 46%, 100% { opacity: 0; } }
+html.mo .ft-beacon { position: absolute; width: var(--pw); height: var(--ph); translate: -50% -50%; background: #ff4a3d; box-shadow: 0 0 6px #ff4a3d, 0 0 14px #ff4a3d; opacity: 0; animation: ft-blink 3.2s steps(1, end) infinite; }
 @keyframes ft-blink { 0% { opacity: .95; } 22% { opacity: .1; } 100% { opacity: .1; } }
 .ft-water { position: absolute; inset: 0; overflow: hidden; }
 html.mo .ft-water__l { position: absolute; left: 0; top: 0; height: 100%; width: calc(100% + var(--tw)); opacity: var(--o);

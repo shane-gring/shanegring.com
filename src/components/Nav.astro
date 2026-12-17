@@ -16,7 +16,6 @@ export const BOOK_URL = 'https://cal.com/shane-gring/30min';
   <div class="wrap site-nav__row">
     <a class="site-nav__brand" href="/" aria-label="Shane Gring, home">
       <img src="/images/site/portrait-sm.webp" alt="" width="28" height="28" />
-      <span>Shane Gring</span>
     </a>
     <nav class="site-nav__links" aria-label="Primary">
       {links.map((l) => (
@@ -38,7 +37,7 @@ export const BOOK_URL = 'https://cal.com/shane-gring/30min';
 
 <style>
   .site-nav { position: relative; z-index: 20; }
-  .site-nav__row { display: flex; align-items: center; justify-content: space-between; padding-block: 28px; }
+  .site-nav__row { display: flex; align-items: center; justify-content: center; gap: 36px; padding-block: 28px; }
   .site-nav__brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-size: 17px; line-height: 22px; font-weight: 700; letter-spacing: -.01em; color: var(--color-ink); }
   .site-nav__brand img { width: 28px; height: 28px; border-radius: 50%; display: block; }
   .site-nav__links { display: flex; align-items: center; gap: 36px; }
@@ -52,7 +51,7 @@ export const BOOK_URL = 'https://cal.com/shane-gring/30min';
   .site-nav__panel a:not(.btn) { padding: 10px 8px; font-size: 16px; text-decoration: none; color: var(--color-ink); }
   .site-nav__panel .btn { margin-top: 6px; }
   @media (max-width: 719px) {
-    .site-nav__row { padding-block: 16px; }
+    .site-nav__row { padding-block: 16px; justify-content: space-between; }
     .site-nav__links { display: none; }
     .site-nav__mobile { display: block; }
   }
