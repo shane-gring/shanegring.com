@@ -1,0 +1,152 @@
+---
+// The plumbing under the page. Hidden until the visitor pulls the page down past the top
+// (src/scripts/pull-reveal.ts). The scene is drawn at 1:1 on a 2560px-wide strip and centered,
+// so every screen sees the middle of it: the two risers, the valve, the drip.
+const W = 2560;
+const H = 240;
+const C = W / 2;
+
+const SOIL = '#17130F';
+const GROUND = '#1B1612';
+const O = '#2B2F34'; // pipe outline
+const HI = '#737B84'; // highlight
+const B = '#4F555C'; // body
+const F = '#5E656D'; // flange inner
+
+type R = [number, number, number, number, string];
+const rects: R[] = [];
+const r = (x: number, y: number, w: number, h: number, fill: string) => rects.push([x, y, w, h, fill]);
+
+const hpipe = (x: number, y: number, w: number, t: number) => {
+  const hi = t >= 24 ? 6 : 3;
+  r(x, y, w, t, O);
+  r(x, y + 4, w, hi, HI);
+  r(x, y + 4 + hi, w, t - 8 - hi, B);
+};
+const vpipe = (x: number, y: number, h: number, t: number) => {
+  const hi = t >= 24 ? 6 : 3;
+  r(x, y, t, h, O);
+  r(x + 4, y, hi, h, HI);
+  r(x + 4 + hi, y, t - 8 - hi, h, B);
+};
+const collar = (x: number, y: number, t: number) => {
+  r(x - 4, y, t + 8, 12, O);
+  r(x, y + 3, t, 3, F);
+};
+
+// Soil, ground band, a scatter of grit (deterministic so builds are stable).
+r(0, 0, W, H, SOIL);
+r(0, 200, W, 40, GROUND);
+let seed = 7;
+const rand = () => ((seed = (seed * 9301 + 49297) % 233280) / 233280);
+for (let i = 0; i < 90; i++) {
+  const x = Math.floor((rand() * W) / 4) * 4;
+  const y = Math.floor((rand() * H) / 4) * 4;
+  r(x, y, 4, 4, rand() > 0.5 ? '#231D18' : '#0F0C0A');
+}
+
+const MAIN_Y = 150;
+const MAIN_T = 32;
+
+// Service lines (behind the risers).
+const elbowX = C - 31;
+vpipe(elbowX, 92, MAIN_Y - 92, 16);
+hpipe(0, 92, elbowX + 16, 16);
+r(elbowX + 4, 96, 9, 8, B);
+r(C - 380, 88, 12, 24, O); r(C - 377, 92, 6, 16, F);
+hpipe(C + 588, 64, W - (C + 588), 16);
+r(C + 900, 60, 12, 24, O); r(C + 903, 64, 6, 16, F);
+
+// Risers up to the street.
+const risers = [C - 520, C - 120, C + 100, C + 560];
+for (const x of risers) {
+  vpipe(x, 0, MAIN_Y, 28);
+  collar(x, MAIN_Y - 22, 28);
+}
+
+// The main.
+hpipe(0, MAIN_Y, W, MAIN_T);
+for (let x = 221; x < W; x += 360) {
+  r(x, MAIN_Y - 8, 16, MAIN_T + 16, O);
+  r(x + 6, MAIN_Y, 4, MAIN_T, F);
+}
+
+// Valve on the riser right of center, two frames: "+" and "x".
+const VX = C + 100 + 14 - 20;
+const VY = 76;
+const ring: R[] = [
+  [12, 2, 16, 4, '#E6C873'], [12, 34, 16, 4, '#8A6B24'], [0, 14, 4, 12, '#C9A24A'], [36, 14, 4, 12, '#8A6B24'],
+  [4, 6, 8, 8, '#C9A24A'], [28, 6, 8, 8, '#C9A24A'], [4, 26, 8, 8, '#8A6B24'], [28, 26, 8, 8, '#8A6B24'],
+];
+const plus: R[] = [[4, 18, 32, 4, '#C9A24A'], [18, 6, 4, 28, '#C9A24A']];
+const cross: R[] = [[10, 10, 4, 4, '#C9A24A'], [26, 10, 4, 4, '#C9A24A'], [10, 26, 4, 4, '#C9A24A'], [26, 26, 4, 4, '#C9A24A']];
+const hub: R[] = [[14, 14, 12, 12, '#8A6B24'], [18, 18, 4, 4, '#E6C873']];
+
+// Drip under the flange just right of center.
+const DX = 1301 + 6;
+const DY = MAIN_Y + MAIN_T + 8;
+---
+<div class="ug" aria-hidden="true" data-ug>
+  <div class="ug__layer" data-ug-layer>
+    <svg class="ug__scene" width={W} height={H} viewBox={`0 0 ${W} ${H}`} shape-rendering="crispEdges">
+      {rects.map(([x, y, w, h, f]) => <rect x={x} y={y} width={w} height={h} fill={f} />)}
+      <g transform={`translate(${VX} ${VY})`}>
+        {ring.map(([x, y, w, h, f]) => <rect x={x} y={y} width={w} height={h} fill={f} />)}
+        <g class="ug__valve-plus">{plus.map(([x, y, w, h, f]) => <rect x={x} y={y} width={w} height={h} fill={f} />)}</g>
+        <g class="ug__valve-cross">{cross.map(([x, y, w, h, f]) => <rect x={x} y={y} width={w} height={h} fill={f} />)}</g>
+        {hub.map(([x, y, w, h, f]) => <rect x={x} y={y} width={w} height={h} fill={f} />)}
+      </g>
+      <g transform={`translate(${DX} ${DY})`}>
+        <g class="ug__bead"><rect x="0" y="0" width="4" height="4" fill="#7FB6D9" /><rect x="-2" y="4" width="8" height="4" fill="#7FB6D9" /><rect x="0" y="4" width="2" height="2" fill="#CFE6F4" /></g>
+        <g class="ug__drop"><rect x="0" y="0" width="4" height="8" fill="#7FB6D9" /></g>
+        <g class="ug__splash"><rect x="-8" y="26" width="2" height="2" fill="#7FB6D9" /><rect x="10" y="24" width="2" height="2" fill="#7FB6D9" /><rect x="6" y="28" width="2" height="2" fill="#A9D1EA" /><rect x="-6" y="34" width="16" height="2" fill="#7FB6D9" opacity=".5" /></g>
+      </g>
+    </svg>
+    <svg class="ug__mouse" width="84" height="24" viewBox="0 0 56 16" shape-rendering="crispEdges">
+      <rect x="0" y="6" width="10" height="2" fill="#4A4038" /><rect x="4" y="10" width="8" height="2" fill="#4A4038" />
+      <rect x="20" y="8" width="6" height="2" fill="#5A4F48" /><rect x="26" y="10" width="4" height="2" fill="#5A4F48" />
+      <rect x="30" y="6" width="18" height="8" fill="#7A6E66" /><rect x="34" y="4" width="10" height="2" fill="#7A6E66" />
+      <rect x="48" y="6" width="6" height="6" fill="#7A6E66" /><rect x="54" y="8" width="2" height="2" fill="#D99A9A" />
+      <rect x="44" y="2" width="4" height="4" fill="#C98F8F" /><rect x="50" y="6" width="2" height="2" fill="#111" />
+      <rect x="36" y="12" width="10" height="2" fill="#9A8E85" />
+      <g class="ug__legs-a"><rect x="28" y="14" width="4" height="2" fill="#4A403A" /><rect x="48" y="14" width="4" height="2" fill="#4A403A" /></g>
+      <g class="ug__legs-b"><rect x="34" y="14" width="4" height="2" fill="#4A403A" /><rect x="42" y="14" width="4" height="2" fill="#4A403A" /></g>
+    </svg>
+  </div>
+</div>
+
+<style>
+  .ug { position: fixed; inset: 0 0 auto 0; height: 240px; overflow: hidden; z-index: 0; background: #17130F; visibility: hidden; pointer-events: none; }
+  .ug.is-open { visibility: visible; }
+  .ug__layer { position: absolute; inset: 0; transform: translate3d(0, -120px, 0); }
+  .ug__scene { position: absolute; top: 0; left: 50%; margin-left: -1280px; display: block; }
+
+  /* Valve turns in steps as the page is pulled (data-valve set by the script). */
+  .ug__valve-cross { display: none; }
+  .ug[data-valve='1'] .ug__valve-plus { display: none; }
+  .ug[data-valve='1'] .ug__valve-cross { display: inline; }
+
+  /* Drip: bead swells, drop falls, splash. Loops while the page is held open. */
+  .ug__drop, .ug__splash { opacity: 0; }
+  .ug.is-dripping .ug__bead { animation: ug-bead 1.5s steps(1) infinite; }
+  .ug.is-dripping .ug__drop { animation: ug-drop 1.5s linear infinite; }
+  .ug.is-dripping .ug__splash { animation: ug-splash 1.5s steps(1) infinite; }
+  @keyframes ug-bead { 0% { opacity: .5; } 25% { opacity: 1; } 50% { opacity: 0; } 70% { opacity: .5; } }
+  @keyframes ug-drop {
+    0%, 49% { opacity: 0; transform: translateY(4px); }
+    50% { opacity: 1; transform: translateY(4px); }
+    72% { opacity: 1; transform: translateY(26px); }
+    73%, 100% { opacity: 0; transform: translateY(26px); }
+  }
+  @keyframes ug-splash { 0% { opacity: 0; } 73% { opacity: 1; } 88% { opacity: 0; } }
+
+  /* Mouse: runs the top of the main once per pull. */
+  .ug__mouse { position: absolute; top: 126px; left: 0; transform: translateX(-100px); }
+  .ug.is-running .ug__mouse { animation: ug-run 1.7s linear forwards; }
+  .ug__legs-b { display: none; }
+  .ug.is-running .ug__legs-a { animation: ug-legs-a .16s steps(1) infinite; }
+  .ug.is-running .ug__legs-b { display: inline; animation: ug-legs-b .16s steps(1) infinite; }
+  @keyframes ug-run { from { transform: translateX(-100px); } to { transform: translateX(calc(100vw + 20px)); } }
+  @keyframes ug-legs-a { 0% { opacity: 1; } 50% { opacity: 0; } }
+  @keyframes ug-legs-b { 0% { opacity: 0; } 50% { opacity: 1; } }
+</style>

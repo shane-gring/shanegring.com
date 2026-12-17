@@ -26,6 +26,10 @@ a { color: inherit; }
 .skip-link { position: absolute; left: -999px; top: 8px; background: var(--color-ink); color: #fff; padding: 8px 14px; border-radius: 8px; z-index: 100; }
 .skip-link:focus { left: 8px; }
 
+/* ---------- sheet: the page, which can be pulled down to show the plumbing (Underground.astro) ---------- */
+.sheet { position: relative; z-index: 1; }
+.sheet.is-pulled { will-change: transform; box-shadow: 0 -1px 0 rgba(255,255,255,.5), 0 -14px 36px rgba(0,0,0,.6); }
+
 /* ---------- canvas ---------- */
 .canvas {
   position: relative;
