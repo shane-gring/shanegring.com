@@ -15,13 +15,13 @@ export const BOOK_URL = 'https://cal.com/shane-gring/30min';
 <header class="site-nav">
   <div class="wrap site-nav__row">
     <a class="site-nav__brand" href="/" aria-label="Shane Gring, home">
-      <img src="/images/site/portrait-sm.webp" alt="" width="28" height="28" />
+      <img class="site-nav__cloud" src="/images/cloud-1.svg" alt="" width="224" height="80" />
+      <img class="site-nav__bolt" src="/images/cloud-bolt.svg" alt="" width="32" height="48" aria-hidden="true" />
     </a>
     <nav class="site-nav__links" aria-label="Primary">
       {links.map((l) => (
         <a href={l.href} aria-current={isCurrent(l) ? 'page' : undefined}>{l.label}</a>
       ))}
-      <a class="btn" href="https://cal.com/shane-gring/30min">Book a call</a>
     </nav>
     <details class="site-nav__mobile">
       <summary aria-label="Menu"><span></span><span></span><span></span></summary>
@@ -29,8 +29,7 @@ export const BOOK_URL = 'https://cal.com/shane-gring/30min';
         {links.map((l) => (
           <a href={l.href} aria-current={isCurrent(l) ? 'page' : undefined}>{l.label}</a>
         ))}
-        <a class="btn" href="https://cal.com/shane-gring/30min">Book a call</a>
-      </div>
+        </div>
     </details>
   </div>
 </header>
@@ -39,7 +38,13 @@ export const BOOK_URL = 'https://cal.com/shane-gring/30min';
   .site-nav { position: relative; z-index: 20; }
   .site-nav__row { display: flex; align-items: center; justify-content: center; gap: 36px; padding-block: 28px; }
   .site-nav__brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-size: 17px; line-height: 22px; font-weight: 700; letter-spacing: -.01em; color: var(--color-ink); }
-  .site-nav__brand img { width: 28px; height: 28px; border-radius: 50%; display: block; }
+  .site-nav__brand { position: relative; }
+  .site-nav__cloud { display: block; width: auto; height: 30px; image-rendering: pixelated; filter: saturate(1.35) contrast(1.08); }
+  /* Hover: lightning strikes from the cloud (carried over from the old site). */
+  .site-nav__bolt { position: absolute; left: 50%; top: 78%; width: 13px; height: auto; translate: -50% 0; opacity: 0; pointer-events: none; image-rendering: pixelated; }
+  .site-nav__brand:hover .site-nav__bolt, .site-nav__brand:focus-visible .site-nav__bolt { animation: bolt-flash .6s linear infinite; }
+  @keyframes bolt-flash { 0%, 54% { opacity: 1; } 55%, 69% { opacity: 0; } 70%, 100% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .site-nav__brand:hover .site-nav__bolt { animation: none; opacity: 1; } }
   .site-nav__links { display: flex; align-items: center; gap: 36px; }
   .site-nav__links a:not(.btn) { font-size: 15px; line-height: 18px; color: var(--color-nav); text-decoration: none; }
   .site-nav__links a:not(.btn):hover, .site-nav a[aria-current='page'] { color: var(--color-ink); }
