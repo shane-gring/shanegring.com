@@ -20,7 +20,7 @@ node_modules/
 
 # Mobile review artifacts (screenshots + Playwright capture scripts)
 screenshots/
-scripts/
+/scripts/
 
 # Offer source copy and the pricing model. The deploy is `wrangler pages deploy .`
 # from this directory, so anything committed here is served publicly and crawled
