@@ -207,6 +207,8 @@ function emailBuyerLink_(d) {
     'It takes about fifteen minutes and it saves as you go, so you can stop and\n' +
     'come back on your phone. Once it is in, your first draft follows within\n' +
     '24 hours.\n\n' +
+    'To see invoices, change your card or cancel your plan:\n' +
+    'shanegring.com/billing\n\n' +
     'Anything at all, just reply to this.\n\n' +
     'Shane\n' +
     'shanegring.com/handled\n';
