@@ -139,10 +139,10 @@ const BY = OUT_Y + 4;
 
   /* The fish crosses right to left once per pull. */
   .uw__fish { position: absolute; top: 56px; left: 0; transform: translateX(100vw); }
-  .uw.is-swimming .uw__fish { animation: uw-swim 3.2s linear forwards; }
+  .uw.is-swimming .uw__fish { animation: uw-swim 1.6s linear forwards; }
   .uw__tail-b { display: none; }
-  .uw.is-swimming .uw__tail-a { animation: uw-a .3s steps(1) infinite; }
-  .uw.is-swimming .uw__tail-b { display: inline; animation: uw-b .3s steps(1) infinite; }
+  .uw.is-swimming .uw__tail-a { animation: uw-a .18s steps(1) infinite; }
+  .uw.is-swimming .uw__tail-b { display: inline; animation: uw-b .18s steps(1) infinite; }
   @keyframes uw-swim {
     0% { transform: translate(calc(100vw + 20px), 0); }
     25% { transform: translate(calc(75vw), -6px); }

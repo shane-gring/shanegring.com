@@ -142,10 +142,10 @@ const DY = MAIN_Y + MAIN_T + 8;
 
   /* Mouse: runs the top of the main once per pull. */
   .ug__mouse { position: absolute; top: 126px; left: 0; transform: translateX(-100px); }
-  .ug.is-running .ug__mouse { animation: ug-run 1.7s linear forwards; }
+  .ug.is-running .ug__mouse { animation: ug-run .9s linear forwards; }
   .ug__legs-b { display: none; }
-  .ug.is-running .ug__legs-a { animation: ug-legs-a .16s steps(1) infinite; }
-  .ug.is-running .ug__legs-b { display: inline; animation: ug-legs-b .16s steps(1) infinite; }
+  .ug.is-running .ug__legs-a { animation: ug-legs-a .1s steps(1) infinite; }
+  .ug.is-running .ug__legs-b { display: inline; animation: ug-legs-b .1s steps(1) infinite; }
   @keyframes ug-run { from { transform: translateX(-100px); } to { transform: translateX(calc(100vw + 20px)); } }
   @keyframes ug-legs-a { 0% { opacity: 1; } 50% { opacity: 0; } }
   @keyframes ug-legs-b { 0% { opacity: 0; } 50% { opacity: 1; } }
