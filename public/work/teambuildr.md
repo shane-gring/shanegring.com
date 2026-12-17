@@ -2,50 +2,53 @@
 
 Case study · TeamBuildr
 
-# Marketing work stuck for months is shipping again.
+# Every coaching resource TeamBuildr made, in one library Google can find.
 
-Marketing operations transition at TeamBuildr, the strength-and-conditioning platform behind 5,500+ organizations.
+TeamBuildr makes strength and conditioning software. Its resources were split between a HubSpot grid, a separate blog and a support site, and most had no page of their own. We built Locker Room, one open library, and Excel Training Designs, a template site that brings in leads every day.
 
-5,500+ organizations on the platform | $10M+ enterprise built without outside capital | 3 threads running in parallel
+**Since:** May 2026 · **What I built:** Locker Room, Excel Training Designs, design system · **Moved:** 824 posts, 244 help articles, 23 courses · **Status:** Paused, December 2026
 
-## The starting point
+## Where they were
 
-### The team grew organically. The operations didn't.
+### A library nobody could search.
 
-Top-of-funnel projects kept getting added and falling off the priority list. Months of backlog accumulated.
+**Most resources had no page.** The resource hub was one HubSpot grid of 69 items. 61 of them had no address Google could index.
 
-**What it ran on.** Marketers trained in from inside the building. A way of working that had grown organically and reached its ceiling.
+**The content lived in three places.** The blog sat on its own domain, help articles on the support site, and courses and webinars somewhere else again.
 
-**What it runs on now.** A team reorganized around existing skills, with new roles and accountability. AI workflows in production, backlogged work moving, and leadership in active coaching.
+**The best material sat behind a form.** An unlock form and a cookie gated the resources, and the gate broke across devices and private windows.
 
-## The work
+## The calls we made
 
-### Three threads, one transition.
+### Four decisions shaped the library.
 
-**Reshape the team.** Reorganize around what people are genuinely good at, not what their titles say. Flatter architecture, new roles, new accountability structures, done in the first few weeks.
+1. **One library on its own subdomain.** Weighed: fix the HubSpot grid, or add a section to teambuildr.com. Locker Room is its own app: blog, help articles, podcast and courses in one library, with a real page for every item.
+2. **Open the library.** Weighed: keep the unlock form in front of the resources. The form came off at launch. Coaches read freely, and leads come from the newsletter and the free-trial sign-up instead.
+3. **Get the right pages indexed first.** Weighed: submit all 895 pages and wait. We asked Google to index programs, courses, guides and hubs first, by hand, and left out help articles that duplicate the support site.
+4. **Give the templates their own site.** Weighed: a downloads page inside teambuildr.com. Excel Training Designs is a standalone template library. Every download creates a lead in HubSpot and Google Analytics.
 
-**Build AI into practice.** AI built into the team's actual workflows, so everyone ships fast inside the brand's design and editorial standards. The backlog that had been stuck is moving again.
+## What we built
 
-**Coach the new leadership.** Direct coaching of the new leadership tier on setting priorities now that production speed has changed, and on holding standards across AI-assisted work.
+### Content moved once, then published to one library and one lead path.
 
-## Live work
+- **Sanity CMS** (content): 824 posts, 244 help articles and 23 courses, moved from three sources into one place.
+- **Locker Room** (library): lockerroom.teambuildr.com: 895 pages, search across every resource, open to every coach.
+- **Search and indexing** (discovery): Sitemap, Search Console and IndexNow, plus about 237 priority pages submitted to Google by hand.
+- **Trials and templates** (leads): Free-trial sign-up and newsletter from the library; template downloads from Excel Training Designs.
 
-See it running.
+## What changed
 
-- Excel Training Designs (exceltrainingdesigns.com)
-- ETD templates (exceltrainingdesigns.com/templates/strength)
-- Locker Room (lockerroom.teambuildr.com)
-- Locker Room: college (lockerroom.teambuildr.com/audience/college)
-- TeamBuildr (teambuildr.com)
-- Strength platform (teambuildr.com/platform-strength)
+### Google can find the library, and the templates bring in leads every day.
 
-“We grew our marketing team the same way we grew the business: organically, from the inside. Shane came in to help us make the next leap. The reorg, the AI workflows, the coaching of our new leadership, he's doing all three in parallel, and the team is shipping work that was stuck for months.”
+Template downloads from Excel Training Designs, by month, July to November 2026: Jul 408, Aug 552, Sep 484, Oct 398, Nov 431.
 
-TeamBuildr leadership, Name and title pending approval
+- **11 → 183** Locker Room pages in Google's index, October 21 to November 10, 2026.
+- **~15 a day** Leads from template downloads, steady from July through November.
 
-Next case study
-[IWBI →](https://shanegring.com/work/iwbi)
+Sources: Google Search Console page indexing for lockerroom.teambuildr.com; Google Analytics 4 lead events for exceltrainingdesigns.com. Locker Room traffic and sign-ups weren't measured before the pause.
 
----
+## Where it is now
 
-[View this page on shanegring.com](https://shanegring.com/work/teambuildr)
+Paused in December 2026. Locker Room and Excel Training Designs are live, and TeamBuildr's own team runs them.
+
+[Book a 30-minute call](https://cal.com/shane-gring/30min) · [Dream Rentals: one source of truth behind three sites and 78 homes](https://shanegring.com/work/dream-rentals)

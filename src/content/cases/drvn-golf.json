@@ -1,0 +1,149 @@
+{
+  "slug": "drvn-golf",
+  "client": "DRVN Golf",
+  "seo": {
+    "title": "DRVN Golf: a platform to certify and teach a golf method | Shane Gring",
+    "description": "DRVN Golf rebuilt as one codebase with three apps: the public site, a members’ Studios and a directory of certified golf-fitness pros, with six application forms running through Gmail."
+  },
+  "logo": {
+    "src": "/images/work/drvn-golf/logo.svg",
+    "alt": "DRVN",
+    "w": 110,
+    "h": 32,
+    "filter": true
+  },
+  "hero": {
+    "src": "/images/work/drvn-golf/hero.webp",
+    "alt": ""
+  },
+  "h1": {
+    "pre": "A golf method, with a ",
+    "u": "platform",
+    "post": " to certify and teach it."
+  },
+  "sub": "DRVN Golf certifies golf professionals in its training method and sells memberships. Its site had been built with an AI app builder and was straining under the brand's growth. We rebuilt it as one codebase with three apps: the public site, a members' Studios and a directory of certified pros.",
+  "facts": [
+    {
+      "label": "Since",
+      "value": "March 2026 (rebuild)"
+    },
+    {
+      "label": "What I built",
+      "value": "Site, Studios, directory, forms"
+    },
+    {
+      "label": "Built",
+      "value": "463 commits, 69 public pages"
+    },
+    {
+      "label": "Status",
+      "value": "Active, weekly search reports"
+    }
+  ],
+  "before": {
+    "heading": "A brand growing faster than its site.",
+    "items": [
+      {
+        "title": "The site came out of an app builder.",
+        "body": "It had grown to nearly 2,000 commits of generated changes, and every new page meant working around code nobody had written by hand."
+      },
+      {
+        "title": "Leads ran through a fragile chain.",
+        "body": "Application forms depended on serverless functions and a separate email service."
+      },
+      {
+        "title": "Members had nowhere to learn.",
+        "body": "Lessons tied to a membership tier had no home on the site."
+      }
+    ]
+  },
+  "decisions": {
+    "heading": "Four decisions shaped the rebuild.",
+    "items": [
+      {
+        "title": "Rebuild by hand in one codebase.",
+        "weighed": "keep extending the generated app.",
+        "body": "One Next.js codebase holds the site, the members' Studios and the directory, so a change to the brand lands everywhere."
+      },
+      {
+        "title": "Send forms through DRVN's own Gmail.",
+        "weighed": "keep the serverless functions and the email service.",
+        "body": "Six application forms send from DRVN's Gmail, and every submission lands in a Google Sheet the team already reads."
+      },
+      {
+        "title": "Give the directory its own app.",
+        "weighed": "directory pages inside the main site.",
+        "body": "The directory lives on its own subdomain, and a pro who leaves gets a clean \"not found\" page instead of a stale listing."
+      },
+      {
+        "title": "Stop paying for work nobody sees.",
+        "weighed": "rebuild all three apps on every change.",
+        "body": "Each app now builds only when its own code changes, and directory pages refresh once a day to match the daily data update, instead of every few minutes."
+      }
+    ]
+  },
+  "system": {
+    "heading": "Three apps, one codebase.",
+    "nodes": [
+      {
+        "kicker": "Public",
+        "title": "drvngolf.com",
+        "body": "Certification, assessment, training and methodology pages, plus a blog with structured data."
+      },
+      {
+        "kicker": "Members",
+        "title": "Studios",
+        "body": "Lessons by membership tier, with progress saved per member."
+      },
+      {
+        "kicker": "Pros",
+        "title": "Directory",
+        "body": "directory.drvngolf.com: certified golf-fitness pros and facilities, refreshed daily."
+      },
+      {
+        "kicker": "Leads",
+        "title": "Forms",
+        "body": "Six application forms through Gmail, each logged to a shared sheet."
+      }
+    ]
+  },
+  "screens": [
+    {
+      "src": "/images/work/drvn-golf/slide-1.webp",
+      "alt": "Home (drvngolf.com)"
+    },
+    {
+      "src": "/images/work/drvn-golf/slide-2.webp",
+      "alt": "Certification (drvngolf.com/certification)"
+    }
+  ],
+  "results": {
+    "eyebrow": "By the numbers",
+    "heading": "A platform the brand can grow on.",
+    "stats": [
+      {
+        "value": "463",
+        "label": "commits in the rebuild"
+      },
+      {
+        "value": "69",
+        "label": "pages on the public site"
+      },
+      {
+        "value": "5.8",
+        "label": "average Google position for \"golf workout program\""
+      },
+      {
+        "value": "6",
+        "label": "application forms, live since May 2026"
+      }
+    ],
+    "source": "Code counts as of August 17, 2026. Search position is the Google Search Console average for June 1 to December 10, 2026. Studios opened to members in early access on November 9, 2026."
+  },
+  "status": "Active. Studios opened in early access in November 2026, and search reports go to DRVN every week.",
+  "next": {
+    "label": "More work",
+    "text": "See all case studies →",
+    "href": "/work/"
+  }
+}

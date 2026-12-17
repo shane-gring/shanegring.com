@@ -1,0 +1,253 @@
+---
+// Case study page (Paper C1 to C7). Data: src/content/cases/<slug>.json.
+import type { CollectionEntry } from 'astro:content';
+import Button from './Button.astro';
+interface Props { c: CollectionEntry<'cases'>['data'] }
+const { c } = Astro.props;
+const BOOK = 'https://cal.com/shane-gring/30min';
+const chart = c.results.chart;
+const max = chart ? Math.max(...chart.bars.map((b) => b.v)) : 1;
+const pad = (n: number) => String(n + 1).padStart(2, '0');
+---
+<article class="cs">
+  <section class="wrap cs-hero">
+    <div class="cs-hero__row">
+      <div class="cs-hero__text">
+        <p class="eyebrow"><a href="/work/">Work</a> / Case study{c.tag && ` / ${c.tag}`}</p>
+        <img class="cs-hero__logo" src={c.logo.src} alt={c.logo.alt} width={c.logo.w} height={c.logo.h} style={c.logo.filter ? 'filter:brightness(0)' : undefined} />
+        <h1 class="h1 cs-hero__h1">{c.h1.pre}<u class="hero-u">{c.h1.u}</u>{c.h1.post}</h1>
+        <p class="lede">{c.sub}</p>
+      </div>
+      <img class="cs-hero__art" src={c.hero.src} alt={c.hero.alt} width="520" height="400" />
+    </div>
+    <dl class="cs-facts">
+      {c.facts.map((f) => (
+        <div class:list={['cs-facts__cell', f.logo && 'cs-facts__cell--logo']}>
+          {f.logo
+            ? <img src={f.logo.src} alt={f.logo.alt} width={f.logo.w} height={f.logo.h} />
+            : <dt>{f.label}</dt>}
+          <dd>{f.value}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+
+  <section class="section cs-sec">
+    <div class="wrap cs-split">
+      <div class="cs-split__head">
+        <p class="eyebrow">Where they were</p>
+        <h2 class="h2">{c.before.heading}</h2>
+      </div>
+      <div class="cs-split__body cs-before">
+        {c.before.items.map((i) => <div><h3>{i.title}</h3><p>{i.body}</p></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section cs-sec">
+    <div class="wrap">
+      <div class="cs-head"><p class="eyebrow">The calls we made</p><h2 class="h2">{c.decisions.heading}</h2></div>
+      <ol class="cs-calls">
+        {c.decisions.items.map((d, i) => (
+          <li>
+            <p class="cs-calls__n" aria-hidden="true">{pad(i)}</p>
+            <h3>{d.title}</h3>
+            <p class="cs-calls__weighed"><b>Weighed:</b> {d.weighed}</p>
+            <p>{d.body}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section cs-sec">
+    <div class="wrap">
+      <div class="cs-head"><p class="eyebrow">What we built</p><h2 class="h2">{c.system.heading}</h2></div>
+      <ol class="cs-map">
+        {c.system.nodes.map((n) => (
+          <li><p class="cs-map__k">{n.kicker}</p><h3>{n.title}</h3><p>{n.body}</p></li>
+        ))}
+      </ol>
+      {c.screens.length > 0 && (
+        <div class="cs-screens">
+          {c.screens.map((s) => <img src={s.src} alt={s.alt} width="580" height="340" loading="lazy" />)}
+        </div>
+      )}
+    </div>
+  </section>
+
+  <section class="section cs-sec">
+    <div class="wrap">
+      <div class="cs-head"><p class="eyebrow">{c.results.eyebrow}</p><h2 class="h2">{c.results.heading}</h2></div>
+      {chart ? (
+        <div class="cs-results">
+          <figure class="cs-chart">
+            <figcaption>{chart.title}</figcaption>
+            <div class:list={['cs-chart__bars', chart.showValues && 'cs-chart__bars--values']} role="img" aria-label={`${chart.title}: ${chart.bars.map((b) => (b.label ? `${b.label} ${b.v}` : b.v)).join(', ')}`}>
+              {chart.bars.map((b) => (
+                <div class="cs-chart__col">
+                  {chart.showValues && <span class="cs-chart__v">{b.v}</span>}
+                  <span class={`cs-chart__bar cs-chart__bar--${b.kind ?? 'after'}`} style={`height:${Math.round((b.v / max) * 100)}%`}></span>
+                </div>
+              ))}
+            </div>
+            {chart.bars.some((b) => b.label) && (
+              <div class="cs-chart__labels" aria-hidden="true">{chart.bars.map((b) => <span>{b.label}</span>)}</div>
+            )}
+            {chart.legend && (
+              <ul class="cs-chart__legend">{chart.legend.map((l) => <li><i class={`cs-chart__bar--${l.kind}`}></i>{l.label}</li>)}</ul>
+            )}
+          </figure>
+          <div class="cs-stats cs-stats--side">
+            {c.results.stats.map((s) => <div><p class="cs-stats__v">{s.value}</p><p>{s.label}</p></div>)}
+          </div>
+        </div>
+      ) : (
+        <div class="cs-stats cs-stats--row">
+          {c.results.stats.map((s) => <div><p class="cs-stats__v">{s.value}</p><p>{s.label}</p></div>)}
+        </div>
+      )}
+      <p class="cs-source">{c.results.source}</p>
+    </div>
+  </section>
+
+  <section class="section cs-sec cs-now">
+    <div class="wrap cs-now__row">
+      {c.quote && (
+        <figure class="cs-quote">
+          {c.quote.photo && <img src={c.quote.photo} alt={`Illustrated portrait of ${c.quote.name}`} width="140" height="140" loading="lazy" />}
+          <div>
+            <blockquote>“{c.quote.text}”</blockquote>
+            <figcaption><b>{c.quote.name}</b><br />{c.quote.role}</figcaption>
+          </div>
+        </figure>
+      )}
+      <div class:list={['cs-status', !c.quote && 'cs-status--wide']}>
+        <p class="eyebrow">Where it is now</p>
+        <p>{c.status}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dusk on-dark cs-close">
+    <div class="wrap cs-close__col">
+      <h2 class="h2">What are you trying to figure out?</h2>
+      <p class="body-lg">Thirty minutes. Bring what's stuck.</p>
+      <Button href={BOOK} large class="btn--light">Book a 30-minute call →</Button>
+      <a class="cs-next" href={c.next.href}><span>{c.next.label}</span> {c.next.text}</a>
+    </div>
+  </section>
+</article>
+
+<style>
+  .cs-sec { padding-block: clamp(56px, 7vw, 96px) clamp(16px, 3vw, 48px); }
+  .cs-head { display: flex; flex-direction: column; gap: 16px; max-width: 760px; margin-bottom: 40px; }
+
+  .cs-hero { padding-block: clamp(40px, 7vw, 96px) clamp(32px, 5vw, 72px); display: flex; flex-direction: column; gap: 48px; }
+  .cs-hero__row { display: flex; align-items: center; gap: 56px; }
+  .cs-hero__text { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+  .cs-hero__text .eyebrow a { color: inherit; text-decoration: none; }
+  .cs-hero__text .eyebrow a:hover { text-decoration: underline; }
+  .cs-hero__logo { width: auto; max-width: 220px; height: auto; max-height: 40px; object-fit: contain; object-position: left center; align-self: flex-start; }
+  .cs-hero__h1 { font-size: clamp(36px, 4.2vw, 56px); line-height: 1.1; }
+  .cs-hero__art { flex: 0 0 520px; width: 520px; height: auto; aspect-ratio: 520 / 400; object-fit: cover; mix-blend-mode: multiply; }
+
+  .cs-facts { display: flex; margin: 0; border-block: 1px solid rgba(17,17,17,.14); }
+  .cs-facts__cell { flex: 1 1 0; display: flex; flex-direction: column; gap: 6px; padding: 20px 24px; border-left: 1px solid rgba(17,17,17,.14); }
+  .cs-facts__cell:first-child { padding-left: 0; border-left: 0; }
+  .cs-facts__cell:last-child { padding-right: 0; }
+  .cs-facts__cell--logo { flex-direction: row; align-items: center; gap: 14px; flex-grow: 1.35; }
+  .cs-facts__cell--logo img { flex-shrink: 0; height: 34px; width: auto; }
+  .cs-facts dt { font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #707070; }
+  .cs-facts dd { margin: 0; font-size: 16px; line-height: 23px; font-weight: 500; color: var(--color-ink); }
+
+  .cs-split { display: flex; gap: 80px; }
+  .cs-split__head { flex: 0 0 360px; display: flex; flex-direction: column; gap: 16px; }
+  .cs-split__body { flex: 1 1 0; min-width: 0; padding-top: 34px; }
+  .cs-before { display: flex; flex-direction: column; gap: 28px; }
+  .cs-before h3, .cs-calls h3 { margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; letter-spacing: -.015em; color: var(--color-ink); }
+  .cs-before p { margin: 6px 0 0; font-size: 18px; line-height: 28px; color: #404040; }
+
+  .cs-calls { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
+  .cs-calls li { display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 1px solid var(--color-ink); }
+  .cs-calls .cs-calls__n { margin: 0; font-family: var(--font-hand); font-size: 26px; line-height: 32px; color: var(--color-rust); }
+  .cs-calls h3 { font-size: 22px; line-height: 30px; }
+  .cs-calls p { margin: 0; font-size: 17px; line-height: 27px; color: #404040; }
+  .cs-calls .cs-calls__weighed { font-size: 14px; line-height: 20px; color: #707070; }
+  .cs-calls__weighed b { font-weight: 600; color: #404040; }
+
+  .cs-map { list-style: none; margin: 0; padding: 0; display: flex; }
+  .cs-map li { position: relative; flex: 1 1 0; display: flex; flex-direction: column; gap: 10px; padding: 22px; border: 1px solid rgba(17,17,17,.2); border-radius: 14px; background: rgba(255,255,255,.35); }
+  .cs-map li + li { margin-left: 44px; }
+  .cs-map li + li::before { content: '→'; position: absolute; left: -44px; top: 50%; width: 44px; text-align: center; transform: translateY(-50%); font-size: 22px; color: #707070; }
+  .cs-map__k { margin: 0; font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--color-rust); }
+  .cs-map h3 { margin: 0; font-size: 19px; line-height: 25px; font-weight: 600; color: var(--color-ink); overflow-wrap: anywhere; }
+  .cs-map p:last-child { margin: 0; font-size: 15px; line-height: 22px; color: #404040; overflow-wrap: anywhere; }
+  .cs-screens { display: flex; gap: 40px; margin-top: 40px; }
+  .cs-screens img { flex: 1 1 0; min-width: 0; height: auto; aspect-ratio: 580 / 340; object-fit: cover; object-position: top center; border-radius: 14px; border: 1px solid rgba(17,17,17,.12); }
+
+  .cs-results { display: flex; gap: 64px; align-items: flex-start; }
+  .cs-chart { flex: 1 1 0; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+  .cs-chart figcaption { font-size: 15px; line-height: 22px; font-weight: 600; color: var(--color-ink); }
+  .cs-chart__bars { display: flex; align-items: flex-end; gap: 6px; height: 210px; border-bottom: 1px solid rgba(17,17,17,.3); }
+  .cs-chart__bars--values { gap: 20px; height: 230px; padding-top: 24px; }
+  .cs-chart__col { flex: 1 1 0; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 6px; }
+  .cs-chart__v { font-size: 14px; line-height: 18px; font-weight: 600; color: var(--color-ink); }
+  .cs-chart__bar { display: block; width: 100%; border-radius: 3px 3px 0 0; }
+  .cs-chart__bar--before { background: #a9b1bd; }
+  .cs-chart__bar--gap { background: #d9cfcc; }
+  .cs-chart__bar--after { background: #1d2c41; }
+  .cs-chart__labels { display: flex; gap: 20px; }
+  .cs-chart__labels span { flex: 1 1 0; text-align: center; font-size: 13px; line-height: 18px; color: #555; }
+  .cs-chart__legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; line-height: 18px; color: #555; }
+  .cs-chart__legend li { display: flex; align-items: center; gap: 6px; }
+  .cs-chart__legend i { width: 10px; height: 10px; border-radius: 2px; }
+  .cs-stats p { margin: 0; font-size: 16px; line-height: 24px; color: #404040; }
+  .cs-stats .cs-stats__v { font-size: clamp(34px, 3.4vw, 44px); line-height: 1.15; font-weight: 600; letter-spacing: -.025em; color: var(--color-ink); }
+  .cs-stats--side { flex: 0 0 340px; display: flex; flex-direction: column; gap: 28px; }
+  .cs-stats--side > div, .cs-stats--row > div { display: flex; flex-direction: column; gap: 4px; }
+  .cs-stats--row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px; }
+  .cs-stats--row > div { padding-top: 20px; border-top: 1px solid var(--color-ink); }
+  .cs-source { margin: 40px 0 0; font-size: 13px; line-height: 20px; color: #707070; max-width: 900px; }
+
+  .cs-now { padding-bottom: clamp(48px, 6vw, 96px); }
+  .cs-now__row { display: flex; gap: 80px; align-items: flex-start; }
+  .cs-quote { flex: 1 1 0; min-width: 0; margin: 0; display: flex; gap: 32px; align-items: flex-start; }
+  .cs-quote img { width: 140px; height: 140px; border-radius: 14px; object-fit: cover; flex-shrink: 0; }
+  .cs-quote blockquote { margin: 0 0 20px; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.43; font-weight: 500; letter-spacing: -.015em; color: var(--color-ink); }
+  .cs-quote figcaption { font-size: 15px; line-height: 22px; color: #555; }
+  .cs-quote figcaption b { font-weight: 600; color: var(--color-ink); }
+  .cs-status { flex: 0 0 340px; display: flex; flex-direction: column; gap: 14px; padding-top: 8px; }
+  .cs-status--wide { flex: 0 1 760px; }
+  .cs-status p:last-child { margin: 0; font-size: 17px; line-height: 27px; color: #404040; }
+
+  .cs-close__col { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px; }
+  .cs-close .h2 { font-size: clamp(28px, 3vw, 40px); }
+  .cs-close :global(.btn--light) { margin-top: 12px; background: #fff; color: var(--color-ink); }
+  .cs-close :global(.btn--light:hover) { background: #e8e8e8; }
+  .cs-next { margin-top: 48px; font-size: 17px; line-height: 24px; font-weight: 500; color: #fff; text-decoration: none; }
+  .cs-next span { margin-right: 12px; font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.6); }
+  .cs-next:hover { text-decoration: underline; }
+
+  @media (max-width: 1023px) {
+    .cs-hero__row { flex-direction: column-reverse; align-items: stretch; gap: 24px; }
+    .cs-hero__art { flex-basis: auto; width: min(100%, 480px); }
+    .cs-facts { flex-wrap: wrap; }
+    .cs-facts__cell, .cs-facts__cell:first-child, .cs-facts__cell:last-child { flex: 1 1 45%; padding: 16px 0; border-left: 0; }
+    .cs-split, .cs-results, .cs-now__row { flex-direction: column; gap: 24px; }
+    .cs-split__head, .cs-stats--side, .cs-status { flex-basis: auto; }
+    .cs-split__body { padding-top: 0; }
+    .cs-map { flex-direction: column; }
+    .cs-map li + li { margin: 36px 0 0; }
+    .cs-map li + li::before { content: '↓'; left: 0; right: 0; top: -36px; width: auto; transform: none; line-height: 36px; }
+    .cs-stats--row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+  }
+  @media (max-width: 719px) {
+    .cs-calls { grid-template-columns: minmax(0, 1fr); }
+    .cs-screens { flex-direction: column; gap: 20px; }
+    .cs-quote { flex-direction: column; gap: 20px; }
+    .cs-quote img { width: 96px; height: 96px; }
+    .cs-facts__cell, .cs-facts__cell:first-child, .cs-facts__cell:last-child { flex-basis: 100%; }
+    .cs-chart__bars { gap: 3px; }
+  }
+</style>

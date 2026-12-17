@@ -1,0 +1,148 @@
+{
+  "slug": "dream-rentals",
+  "client": "Dream Rentals",
+  "seo": {
+    "title": "Dream Rentals: one source of truth for 78 homes | Shane Gring",
+    "description": "Dream Rentals rebuilt as three sites for guests, owners and the Plymouth, all reading live from Guesty: 78 homes with checkout, matching prices, and a mobile speed score up from 42 to 97."
+  },
+  "logo": {
+    "src": "/images/home/logos/dream-rentals.svg",
+    "alt": "Dream Rentals",
+    "w": 172,
+    "h": 37
+  },
+  "hero": {
+    "src": "/images/work/dream-rentals/hero.webp",
+    "alt": ""
+  },
+  "h1": {
+    "pre": "",
+    "u": "One source of truth",
+    "post": " behind three sites and 78 homes."
+  },
+  "sub": "Dream Rentals manages vacation homes in Chicago and beyond. Its WordPress site had listings that contradicted each other, and the Plymouth building ran a separate site that never mentioned Dream. We rebuilt it as three sites, for guests, owners and the Plymouth, all reading live from Guesty.",
+  "facts": [
+    {
+      "label": "Since",
+      "value": "October 2026"
+    },
+    {
+      "label": "What I built",
+      "value": "Guest, owner and Plymouth sites"
+    },
+    {
+      "label": "Built",
+      "value": "468 commits across three sites"
+    },
+    {
+      "label": "Status",
+      "value": "Active, guest site ready to launch"
+    }
+  ],
+  "before": {
+    "heading": "Good homes, a site that undersold them.",
+    "items": [
+      {
+        "title": "Listings contradicted themselves.",
+        "body": "A duplicate listing, $1,000 placeholder prices, pet-friendly tags on no-pets homes, and the same six template photos on 100 of 101 listings."
+      },
+      {
+        "title": "Search only found people who already knew Dream.",
+        "body": "The old site drew an estimated 133 visits a month from 58 keywords, nearly all of them searches for the brand."
+      },
+      {
+        "title": "The Plymouth stood apart.",
+        "body": "Dream's 30-suite building had its own site and booking widget, with no mention of Dream anywhere."
+      }
+    ]
+  },
+  "decisions": {
+    "heading": "Four decisions shaped the rebuild.",
+    "items": [
+      {
+        "title": "Three sites, one source of truth.",
+        "weighed": "one combined site, or leave the Plymouth on its own.",
+        "body": "Guests, property owners and Plymouth guests each get a site built for them. All three read listings, prices and reviews from Guesty, so a change lands everywhere at once."
+      },
+      {
+        "title": "One rating, everywhere.",
+        "weighed": "the Superhost 4.87, the Plymouth's 4.56, or the full record.",
+        "body": "Every page shows 4.72 across all 7,417 guest reviews, with the Superhost badge on its own. Three different ratings on one site would have contradicted each other."
+      },
+      {
+        "title": "City pages, not state pages.",
+        "weighed": "one owner page per state.",
+        "body": "State searches ran under 10 a month; city searches ran 10 to 40. Every market page on the owner site is a city."
+      },
+      {
+        "title": "Prove the prices before launch.",
+        "weighed": "launch, then watch for complaints.",
+        "body": "Before the Plymouth site went live, 40 side-by-side quotes had to match the old booking system to the dollar. All 40 did."
+      }
+    ]
+  },
+  "system": {
+    "heading": "Guesty feeds all three sites.",
+    "nodes": [
+      {
+        "kicker": "Source",
+        "title": "Guesty",
+        "body": "Listings, prices, availability, quotes and 7,417 guest reviews, read live through a cached connection."
+      },
+      {
+        "kicker": "Guests",
+        "title": "Guest site",
+        "body": "78 homes with map search, neighborhood guides and request-to-book checkout through Stripe."
+      },
+      {
+        "kicker": "Owners",
+        "title": "Owner site",
+        "body": "dreamrentalmanagement.com: building and homeowner paths, city market pages, an income calculator."
+      },
+      {
+        "kicker": "Building",
+        "title": "Plymouth site",
+        "body": "theplymouthchicago.com: 30 suites with request-to-book. Leads from all three sites land in one CRM."
+      }
+    ]
+  },
+  "screens": [
+    {
+      "src": "/images/work/dream-rentals/slide-1.webp",
+      "alt": "Owner site (dreamrentalmanagement.com)"
+    },
+    {
+      "src": "/images/work/dream-rentals/slide-6.webp",
+      "alt": "Plymouth site (theplymouthchicago.com)"
+    }
+  ],
+  "results": {
+    "eyebrow": "What changed",
+    "heading": "Faster pages, matching prices, checkout on every home.",
+    "stats": [
+      {
+        "value": "42 → 97",
+        "label": "mobile speed score for the guest site's home page"
+      },
+      {
+        "value": "40 of 40",
+        "label": "Plymouth price quotes matched the old system to the dollar"
+      },
+      {
+        "value": "78",
+        "label": "homes with live request-to-book checkout"
+      },
+      {
+        "value": "4.72",
+        "label": "average across 7,417 guest reviews, one rating on every site"
+      }
+    ],
+    "source": "Speed scores are Google Lighthouse lab runs, December 16, 2026. Quote check December 10, 2026. Bookings and traffic will be measured after the guest site launches."
+  },
+  "status": "Active. The owner site and the Plymouth site are live. The guest site is built, with checkout working on all 78 homes, and launches once Dream signs off on hosting and payments.",
+  "next": {
+    "label": "Next case study",
+    "text": "Wingspan: a scout's notebook, turned into a database coaches can search →",
+    "href": "/work/wingspan"
+  }
+}

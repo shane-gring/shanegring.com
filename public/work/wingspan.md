@@ -2,52 +2,53 @@
 
 Case study · Wingspan
 
-# 20 player reports a week, straight from game notes.
+# A scout's notebook, turned into a database coaches can search.
 
-Wingspan scouts basketball players across Europe and Africa. Its scouting ran by hand. Now game notes become reports, and every grade has data behind it.
+Wingspan scouts basketball players in Europe and Africa for US colleges. The founder's reports lived in a form tool and in his head. We built a platform that turns his notes into structured player records, with portals for college coaches and for the players themselves.
 
-20 player reports a week from game notes | 526 player profiles | 241 clubs mapped
+**Since:** September 2026 · **What I built:** Scout app, coach and player portals, AI intake · **Built:** 127 database migrations, 86 pull requests · **Status:** Active, first coach pilots next
 
-## The starting point
+## Where they were
 
-### The scouting was sharp. The process ran by hand.
+### Years of scouting, kept in one head.
 
-Notes from each game became reports one player at a time, with no shared record of who had been seen or graded.
+**Reports stood alone.** Each scouting report was its own document. Nothing tied a player to his team, his season or the reports before it.
 
-**What it ran on.** Game notes, hand-written reports and memory.
+**Coaches had nothing to search.** A college coach looking for a forward in Europe had to ask the founder and wait for an answer.
 
-**What it runs on now.** One platform: note intake, AI-drafted reports, player profiles, shortlists, share links, and a portal where players keep their own profiles current.
+**Many of the players are minors.** Any system had to handle parent consent and keep family contact details out of the wrong places.
 
-## The work
+## The calls we made
 
-### Every step from note to report.
+### Four decisions shaped the platform.
 
-**Intake.** Game notes and stat sheets go in. Structured player data comes out.
+1. **Let AI draft, keep the scout in charge.** Weighed: typing every report by hand, or fully automatic extraction. The founder pastes notes or a screenshot, AI drafts a structured player card, and he approves it. The reports stay his.
+2. **Build around players and seasons.** Weighed: records organized by club. Each player is tied to his team for each season, so a career reads as a timeline across 241 teams.
+3. **Protect minors by default.** Weighed: sending every form to one CRM. Player and parent forms never reach the CRM, and report PDFs print a photo only when consent is on file.
+4. **Reach players where they are.** Weighed: email invitations. None of the 856 players had an email on file. Players claim their profiles through links sent on Instagram.
 
-**Reports.** Career, tournament, team and game reports drafted from the data, ready to edit and export as PDF.
+## What we built
 
-**Player records.** 526 player profiles tied to 241 clubs, with each season's roster on its own record.
+### One database behind a scout app and two portals.
 
-**Shortlists.** Priorities, private notes and share links a club can open without an account.
+- **Drop** (intake): Paste notes or a screenshot; AI drafts a player card for the scout to approve.
+- **Player database** (records): 856 players with team seasons, scouting reports and notes, in one Postgres database.
+- **Coach portal** (coaches): Search, AI questions, shortlists, side-by-side comparisons and event showcases.
+- **Player portal** (players): Players claim a profile and add video links and stats, with a guardian on every minor's account.
 
-## Live work
+## By the numbers
 
-See it running.
+### Built around one scout, ready for coaches.
 
-- Home (wingspanscouting.com)
-- Sample report (wingspanscouting.com/reports/sample)
-- Event (wingspanscouting.com/events/nextgen-munich-2027)
-- Subscription (wingspanscouting.com/subscription)
-- Players (wingspanscouting.com/players)
-- About (wingspanscouting.com/about)
+- **856** players in the database
+- **~20 a week** players through AI intake, by one scout
+- **79s → 18s** for one AI question coaches ask: who improved most
+- **127** database migrations since September 2026
 
-[Placeholder, quote pending] Quote needed: Jacq on what changed for Wingspan.
+Database counts December 16, 2026; intake rate from a November 28, 2026 usage audit. The founder is the only active user so far. Coach and player sign-ups start with the first pilots.
 
-Jacques Vandescure, Founder, Wingspan · pending approval
+## Where it is now
 
-Next case study
-[Bigger Faster Stronger →](https://shanegring.com/work/bfs)
+Active and shipping daily. The coach portal and the player claim flow are live. The first coach pilots start once written guardian consent is in place.
 
----
-
-[View this page on shanegring.com](https://shanegring.com/work/wingspan)
+[Book a 30-minute call](https://cal.com/shane-gring/30min) · [BFS: one clean feed, one store, one magazine library](https://shanegring.com/work/bfs)

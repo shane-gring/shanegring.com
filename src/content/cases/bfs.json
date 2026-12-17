@@ -1,0 +1,148 @@
+{
+  "slug": "bfs",
+  "client": "Bigger Faster Stronger",
+  "seo": {
+    "title": "Bigger Faster Stronger: store, catalog and magazine rebuilt | Shane Gring",
+    "description": "A Next.js storefront on Shopify, one clean product feed with 3,794 old offers removed from Google, about 2,500 price updates in three days, and a 198-article magazine library."
+  },
+  "logo": {
+    "src": "/images/home/logos/bfs.png",
+    "alt": "Bigger Faster Stronger",
+    "w": 96,
+    "h": 65
+  },
+  "hero": {
+    "src": "/images/work/bfs/hero.webp",
+    "alt": ""
+  },
+  "h1": {
+    "pre": "A store, a catalog and a magazine, ",
+    "u": "cleaned up",
+    "post": " and rebuilt."
+  },
+  "sub": "Bigger Faster Stronger sells strength-training equipment and publishes a magazine for coaches. Google was still showing thousands of old listings, prices lagged the vendors, and the magazine archive couldn't be browsed. We rebuilt the store on Shopify's API, cleaned the product feed and turned the magazine into a library.",
+  "facts": [
+    {
+      "label": "Since",
+      "value": "May 2026"
+    },
+    {
+      "label": "What I built",
+      "value": "Storefront, product feed, magazine library"
+    },
+    {
+      "label": "Cleaned",
+      "value": "3,794 old offers removed from Google"
+    },
+    {
+      "label": "Status",
+      "value": "Paused, December 2026"
+    }
+  ],
+  "before": {
+    "heading": "Old listings, old prices, a closed archive.",
+    "items": [
+      {
+        "title": "Google showed the wrong products.",
+        "body": "Merchant Center read two feeds, one holding 3,794 old offers at retired URLs, and none of the 1,316 current products had a barcode."
+      },
+      {
+        "title": "Prices lagged the vendors.",
+        "body": "Vendor price lists had moved on, and the store's catalog hadn't kept up."
+      },
+      {
+        "title": "The magazine couldn't be browsed.",
+        "body": "Years of coaching articles sat in a flat archive, with no way in by topic, issue or year."
+      }
+    ]
+  },
+  "decisions": {
+    "heading": "Four decisions shaped the rebuild.",
+    "items": [
+      {
+        "title": "Rebuild the storefront, keep Shopify.",
+        "weighed": "stay on a Shopify theme.",
+        "body": "Products, orders and checkout stay in Shopify. A Next.js storefront reads them through Shopify's API, with full control of search markup, the magazine and page speed."
+      },
+      {
+        "title": "One feed, nothing else.",
+        "weighed": "keep Shopify's Google channel and its two sources.",
+        "body": "We removed both app sources. One feed of 1,316 products is now the only thing Google reads."
+      },
+      {
+        "title": "Leave the titles, fix the feed.",
+        "weighed": "a batch of rewritten product titles.",
+        "body": "The biggest equipment searches show Shopping tiles, and those run on the feed, not page titles. The title rewrite stayed on the shelf."
+      },
+      {
+        "title": "Fix the catalog in days.",
+        "weighed": "working through vendors one at a time over months.",
+        "body": "In three days we pushed about 2,500 price updates across 11 vendors, filled in 500+ barcodes and fixed 125+ dead listings."
+      }
+    ]
+  },
+  "system": {
+    "heading": "Shopify underneath, a faster store on top.",
+    "nodes": [
+      {
+        "kicker": "Source",
+        "title": "Shopify",
+        "body": "Products, orders and checkout, managed by the BFS team as before."
+      },
+      {
+        "kicker": "Store",
+        "title": "Storefront",
+        "body": "biggerfasterstronger.com: 51 pages with search, filters and product structured data."
+      },
+      {
+        "kicker": "Google",
+        "title": "Product feed",
+        "body": "One feed of 1,316 products, the only source Merchant Center reads."
+      },
+      {
+        "kicker": "Coaches",
+        "title": "Magazine library",
+        "body": "198 articles, browsable by topic, issue and year."
+      }
+    ]
+  },
+  "screens": [
+    {
+      "src": "/images/work/bfs/slide-1.webp",
+      "alt": "Home (biggerfasterstronger.com)"
+    },
+    {
+      "src": "/images/work/bfs/slide-2.webp",
+      "alt": "Magazine (biggerfasterstronger.com/magazine)"
+    }
+  ],
+  "results": {
+    "eyebrow": "What changed",
+    "heading": "More of the right impressions, clean data underneath.",
+    "stats": [
+      {
+        "value": "+57%",
+        "label": "weekly Google impressions, comparing 4-week averages"
+      },
+      {
+        "value": "~900",
+        "label": "weekly clicks from Google, flat across the same windows"
+      },
+      {
+        "value": "3,794",
+        "label": "old offers removed from Google Merchant Center"
+      },
+      {
+        "value": "~2,500",
+        "label": "price updates across 11 vendors in three days"
+      }
+    ],
+    "source": "Google Search Console site totals, September 12 to October 9 against November 20 to December 11, 2026. Merchant Center as of August 24, 2026. Price updates August 5 to 7, 2026."
+  },
+  "status": "Paused in December 2026. The store, feed and magazine are live, and BFS runs them. The biggest open lever is adding manufacturer barcodes to the feed.",
+  "next": {
+    "label": "Next case study",
+    "text": "DRVN Golf: a golf method with a platform to certify and teach it →",
+    "href": "/work/drvn-golf"
+  }
+}

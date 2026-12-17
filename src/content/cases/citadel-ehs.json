@@ -1,0 +1,255 @@
+{
+  "slug": "citadel-ehs",
+  "client": "Citadel EHS",
+  "seo": {
+    "title": "Citadel EHS: an award-winning site the team runs | Shane Gring",
+    "description": "How Citadel EHS moved off WordPress to a site its marketing team runs: 709 URLs, a page for every service in every market, and average weekly Google clicks up from 112 to 168."
+  },
+  "logo": {
+    "src": "/images/home/logos/citadel-ehs.png",
+    "alt": "Citadel EHS",
+    "w": 196,
+    "h": 26
+  },
+  "hero": {
+    "src": "/images/work/citadel-ehs/hero.webp",
+    "alt": ""
+  },
+  "h1": {
+    "pre": "An award-winning site that Citadel's own team ",
+    "u": "runs",
+    "post": "."
+  },
+  "sub": "Citadel EHS is an environmental, health and safety consulting firm that had outgrown its WordPress site. We moved it to a system the marketing team edits, then built a page for every service in every market they work in.",
+  "facts": [
+    {
+      "label": "Since",
+      "value": "March 2026"
+    },
+    {
+      "label": "What I built",
+      "value": "Site, CMS, local pages, reporting"
+    },
+    {
+      "label": "Recognition",
+      "value": "2026 Marketing Communications Award",
+      "logo": {
+        "src": "/images/work/citadel-ehs/smps-la.png",
+        "alt": "SMPS Los Angeles",
+        "w": 73,
+        "h": 34
+      }
+    },
+    {
+      "label": "Status",
+      "value": "Active, monthly improvements"
+    }
+  ],
+  "before": {
+    "heading": "A growing firm on a site built for a smaller one.",
+    "items": [
+      {
+        "title": "Every change waited on a developer.",
+        "body": "The marketing team couldn't add a service, an office or a job opening to the WordPress site on their own."
+      },
+      {
+        "title": "One market had its own page.",
+        "body": "Los Angeles had a market page. The other offices, and the newly acquired Aurora Industrial Hygiene, had nothing a local search could land on."
+      },
+      {
+        "title": "Nobody could say where leads came from.",
+        "body": "The site tracked no form submissions in Google Analytics, so a lead from search looked the same as a referral."
+      }
+    ]
+  },
+  "decisions": {
+    "heading": "Four decisions shaped the build.",
+    "items": [
+      {
+        "title": "Retire WordPress instead of rehosting it.",
+        "weighed": "move the old site to a new host, or rebuild.",
+        "body": "A new host would have kept every old limit. We rebuilt, moved all 172 posts with page-for-page redirects, and switched the old copy off once it had no visits left."
+      },
+      {
+        "title": "Put the marketing team in charge of content.",
+        "weighed": "a page builder, or a structured CMS.",
+        "body": "Services, offices and jobs live in Sanity as structured content. The team was trained in October and now ships changes without me."
+      },
+      {
+        "title": "Build local pages from one source.",
+        "weighed": "hand-written copy for each city, or service pages paired with places.",
+        "body": "City-by-city copy takes months and drifts out of date. Each local page pairs a national service page with a place, so 288 pages stay accurate when one service changes."
+      },
+      {
+        "title": "Write for business buyers.",
+        "weighed": "keep the site open to everyone, or speak to companies.",
+        "body": "Homeowners were filling in forms Citadel couldn't serve. The copy now speaks to companies, and homeowners see a note before they submit."
+      }
+    ]
+  },
+  "system": {
+    "heading": "One source of content, one site, and a monthly read on what it brings in.",
+    "nodes": [
+      {
+        "kicker": "Content",
+        "title": "Sanity CMS",
+        "body": "Services, 17 location hubs, 288 local service pages and job openings, edited by Citadel's team."
+      },
+      {
+        "kicker": "Site",
+        "title": "citadelehs.com",
+        "body": "92 page templates, 709 URLs in Google's sitemap, site search across services and locations."
+      },
+      {
+        "kicker": "Leads",
+        "title": "Forms and tracking",
+        "body": "HubSpot forms, plus seven tracked actions in Google Analytics: inquiries, calls, emails, job applications."
+      },
+      {
+        "kicker": "Reporting",
+        "title": "Monthly search report",
+        "body": "Search Console, Analytics and Bing in one read, sent to the marketing team every month."
+      }
+    ]
+  },
+  "screens": [
+    {
+      "src": "/images/work/citadel-ehs/slide-1.webp",
+      "alt": "Home (citadelehs.com)"
+    },
+    {
+      "src": "/images/work/citadel-ehs/slide-2.webp",
+      "alt": "Locations (citadelehs.com/locations)"
+    }
+  ],
+  "results": {
+    "eyebrow": "What changed",
+    "heading": "A dip at launch, then half again as many visits from Google.",
+    "chart": {
+      "title": "Weekly clicks from Google search, Jul 18 to Dec 11, 2026",
+      "bars": [
+        {
+          "v": 109,
+          "kind": "before"
+        },
+        {
+          "v": 114,
+          "kind": "before"
+        },
+        {
+          "v": 119,
+          "kind": "before"
+        },
+        {
+          "v": 101,
+          "kind": "before"
+        },
+        {
+          "v": 117,
+          "kind": "before"
+        },
+        {
+          "v": 47,
+          "kind": "gap"
+        },
+        {
+          "v": 37,
+          "kind": "gap"
+        },
+        {
+          "v": 47,
+          "kind": "gap"
+        },
+        {
+          "v": 115,
+          "kind": "after"
+        },
+        {
+          "v": 118,
+          "kind": "after"
+        },
+        {
+          "v": 126,
+          "kind": "after"
+        },
+        {
+          "v": 140,
+          "kind": "after"
+        },
+        {
+          "v": 149,
+          "kind": "after"
+        },
+        {
+          "v": 232,
+          "kind": "after"
+        },
+        {
+          "v": 189,
+          "kind": "after"
+        },
+        {
+          "v": 165,
+          "kind": "after"
+        },
+        {
+          "v": 168,
+          "kind": "after"
+        },
+        {
+          "v": 167,
+          "kind": "after"
+        },
+        {
+          "v": 151,
+          "kind": "after"
+        },
+        {
+          "v": 262,
+          "kind": "after"
+        },
+        {
+          "v": 196,
+          "kind": "after"
+        }
+      ],
+      "legend": [
+        {
+          "kind": "before",
+          "label": "Old WordPress site"
+        },
+        {
+          "kind": "gap",
+          "label": "Three-week cutover"
+        },
+        {
+          "kind": "after",
+          "label": "New site"
+        }
+      ]
+    },
+    "stats": [
+      {
+        "value": "112 → 168",
+        "label": "Average weekly clicks from Google: 5 weeks before launch against 13 weeks after."
+      },
+      {
+        "value": "29",
+        "label": "Website inquiries in November 2026. 12 came from Google search, and 5 of those started on a location page."
+      }
+    ],
+    "source": "Sources: Google Search Console weekly site totals; Google Analytics 4 form events and the November 2026 report to Citadel. Averages exclude the cutover weeks, which are shown in the chart."
+  },
+  "quote": {
+    "text": "Thank you for helping me bring the design to life, building everything behind it, and still being there as we keep making the site better. I’m really proud of what we built together.",
+    "name": "Kristina Krissakova",
+    "role": "Associate Practice Leader, Sales and Marketing, Citadel EHS",
+    "photo": "/images/people/kristina-krissakova.webp"
+  },
+  "status": "Citadel's team runs the site day to day. I ship improvements each month and send a search report. In December 2026 the services section was rebuilt with 21 new pages, and the site won a 2026 SMPS/LA Marketing Communications Award.",
+  "next": {
+    "label": "Next case study",
+    "text": "Citadel EHS ops platform: site visit to signed report, in one system →",
+    "href": "/work/citadel-ops"
+  }
+}

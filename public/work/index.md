@@ -2,35 +2,30 @@
 
 Work
 
-# The same move, across very different businesses.
+# Different businesses. Different answers.
 
-Selected engagements: TeamBuildr, the International WELL Building Institute, Citadel EHS, SEAM Certification, DRVN Golf, Wingspan, Bigger Faster Stronger, Pinchin, CodeGreen and Dream Rentals. The same move underneath each one: get the operating logic out of people's heads and build the layer the team runs on.
+Eleven engagements, from a global building standard to a player-scouting service. None of them started with the answer. Each one ended with a system the team runs.
 
-A strength-and-conditioning platform, a global building standard, a first-of-its-kind certification, a golf methodology. Each time, the operating logic moved out of a few heads and into a system the team runs.
+## Featured
 
-## Eleven case studies.
+[Citadel EHS (2026 SMPS/LA award): An award-winning site Citadel's own team runs. 112 → 168 average weekly clicks from Google after launch. →](https://shanegring.com/work/citadel-ehs)
 
-[Marketing operations and AI A bootstrapped strength-and-conditioning platform whose team had outpaced its operations. It powers 5,500+ organizations. View case study →](https://shanegring.com/work/teambuildr)
+## Case studies
 
-[Workforce, platform and governance A 400-page building standard turned into a self-service platform for 300,000 users in 131 countries. View case study →](https://shanegring.com/work/iwbi)
+- [WELL: 300,000 people apply the WELL standard on their own. 5.1B square feet in WELL programs. →](https://shanegring.com/work/iwbi)
+- [Citadel EHS ops platform: Site visit to signed report, in one system. 5 apps: Field, Report, Schedule, Ops and Portal. →](https://shanegring.com/work/citadel-ops)
+- [TeamBuildr: Every coaching resource in one library Google can find. 11 → 183 pages in Google's index in three weeks. →](https://shanegring.com/work/teambuildr)
+- [Bigger Faster Stronger: A store, a catalog and a magazine, cleaned up and rebuilt. 3,794 old offers removed from Google. →](https://shanegring.com/work/bfs)
+- [DRVN Golf: A golf method, with a platform to certify and teach it. 3 apps in one codebase: site, Studios, directory. →](https://shanegring.com/work/drvn-golf)
+- [SEAM: From idea-phase nonprofit to a working business in three months. 330 pages digitized into a searchable tool. →](https://shanegring.com/work/seam)
+- [Wingspan: A scout's notebook, turned into a database coaches can search. 856 players, 241 teams mapped. →](https://shanegring.com/work/wingspan)
+- [Dream Rentals: One source of truth behind three sites and 78 homes. 42 → 97 mobile speed score on the guest site. →](https://shanegring.com/work/dream-rentals)
+- [Pinchin: A US site for 19 offices, cut from 294 pages to 188. 169 page titles rewritten and published. →](https://shanegring.com/work/pinchin)
+- [CodeGreen: Every service, sorted by where the building is in its life. 716 search clicks in October 2026. →](https://shanegring.com/work/codegreen)
 
-[Website and measurement A rebuilt marketing site with every enquiry traced to its channel. #1 on Google for “ehs consulting firms.” View case study →](https://shanegring.com/work/citadel-ehs)
+## What are you trying to figure out?
 
-[SEAM Fractional COO engagement. The 330-page standard is now a searchable digital tool. View case study →](https://shanegring.com/work/seam)
-
-[DRVN Golf Built the certification, curriculum, partner network and platform behind DRVN's method. View case study →](https://shanegring.com/work/drvn-golf)
-
-[Citadel EHS operations platform Citadel's investigators moved each job across paper forms, a photo app and Word documents. View case study →](https://shanegring.com/work/citadel-ops)
-
-[Wingspan Wingspan scouts basketball players across Europe and Africa. Its scouting ran by hand. Now game notes become reports, and every grade has data behind it. View case study →](https://shanegring.com/work/wingspan)
-
-[Bigger Faster Stronger Bigger Faster Stronger sells strength-training equipment and runs a magazine for coaches. I rebuilt the store and the magazine, and fixed what Google sees. View case study →](https://shanegring.com/work/bfs)
-
-[Pinchin Pinchin is a Canadian environmental and engineering consulting firm with a US arm. The US site is in preview, and the work started with what Google could and couldn't read. View case study →](https://shanegring.com/work/pinchin)
-
-[CodeGreen CodeGreen is Pinchin's US arm. I reorganized how it presents its services around the life cycle of a building, and how it shows up in local search. View case study →](https://shanegring.com/work/codegreen)
-
-[Dream Rentals Dream Rentals manages about 101 vacation homes, from Chicago to Cabo. Its sites, reviews and owner pitch now run on one system with one owner. View case study →](https://shanegring.com/work/dream-rentals)
+Thirty minutes. Bring what's stuck. [Book a 30-minute call →](https://cal.com/shane-gring/30min)
 
 ---
 

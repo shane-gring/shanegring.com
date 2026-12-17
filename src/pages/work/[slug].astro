@@ -2,32 +2,42 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CaseStudy from '../../components/CaseStudy.astro';
+import CaseStudyV2 from '../../components/CaseStudyV2.astro';
 
+// Rewritten cases (src/content/cases) replace the older format for the same slug.
 export async function getStaticPaths() {
-  const studies = await getCollection('case-studies');
-  return studies.map((e) => ({ params: { slug: e.data.slug }, props: { study: e.data } }));
+  const v2 = (await getCollection('cases')).map((e) => e.data);
+  const v2Slugs = new Set(v2.map((c) => c.slug));
+  const old = (await getCollection('case-studies')).map((e) => e.data).filter((s) => !v2Slugs.has(s.slug));
+  return [
+    ...v2.map((c) => ({ params: { slug: c.slug }, props: { v2: c, study: undefined } })),
+    ...old.map((s) => ({ params: { slug: s.slug }, props: { v2: undefined, study: s } })),
+  ];
 }
-const { study } = Astro.props;
-const url = `https://shanegring.com/work/${study.slug}`;
+const { v2, study } = Astro.props;
+const slug = (v2 ?? study)!.slug;
+const client = (v2 ?? study)!.client;
+const url = `https://shanegring.com/work/${slug}`;
+const seo = v2 ? { title: v2.seo.title, description: v2.seo.description, ogTitle: v2.seo.title, ogDescription: v2.seo.description } : { ...study!.seo, ogTitle: study!.seo.ogTitle ?? study!.seo.title, ogDescription: study!.seo.ogDescription ?? study!.seo.description };
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://shanegring.com/' },
     { '@type': 'ListItem', position: 2, name: 'Recent work', item: 'https://shanegring.com/work/' },
-    { '@type': 'ListItem', position: 3, name: study.client, item: url },
+    { '@type': 'ListItem', position: 3, name: client, item: url },
   ],
 };
 ---
 <BaseLayout
-  title={study.seo.title}
-  description={study.seo.description}
+  title={seo.title}
+  description={seo.description}
   canonical={url}
-  canvas="case"
+  canvas={v2 ? 'sky' : 'case'}
   ogType="article"
-  ogTitle={study.seo.ogTitle ?? study.seo.title}
-  ogDescription={study.seo.ogDescription ?? study.seo.description}
+  ogTitle={seo.ogTitle}
+  ogDescription={seo.ogDescription}
   jsonLd={jsonLd}
 >
-  <CaseStudy study={study} />
+  {v2 ? <CaseStudyV2 c={v2} /> : <CaseStudy study={study!} />}
 </BaseLayout>

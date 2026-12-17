@@ -12,21 +12,19 @@ Most owners feel the problem before they can name it. I move businesses off the 
 
 ## Is this you?
 
-Growing faster than your systems? So were they, and they called me.
+Growing faster than your systems? So were they.
 
-- Makes money. Your buyers search for what you do and find someone else. Buyers searching for EHS help find Citadel first now. **50 / mo** quality organic leads, three months after launch. [Case study](https://shanegring.com/work/citadel-ehs)
-- Saves time. Your standard lives in a 400-page document. Teams apply the standard on their own instead of waiting on staff. **300,000** people use the standard through self-service. [Case study](https://shanegring.com/work/iwbi)
-- Makes money. Your sites run on off-the-shelf tools you've outgrown. TeamBuildr owns its sites outright now, and Excel Training Designs fills its pipeline from search. **450 / mo** leads from Excel Training Designs, July to November average. [Case study](https://shanegring.com/work/teambuildr)
-- Saves money. Too many vendors, and nobody in charge. Dream's site, reviews and search have one owner now instead of a pile of vendors. **40%** less spent on systems and staff time. [Case study](https://shanegring.com/work/dream-rentals)
-- Saves time. Your whole process runs by hand. Game notes become player reports automatically, with the data behind every one. **20 / wk** player reports generated straight from game notes. [Case study](https://shanegring.com/work/wingspan)
+- [Citadel EHS kept losing buyers who searched for EHS consultants. After the rebuild, average weekly clicks from Google went from **112 to 168**. →](https://shanegring.com/work/citadel-ehs)
+- [WELL lived in a 400-page document, so every question went to staff. Now **300,000 people** use it through self-service. →](https://shanegring.com/work/iwbi)
+- [TeamBuildr had outgrown the off-the-shelf tools its sites ran on. Now it owns them, and its template site brings in **about 15 leads a day**. →](https://shanegring.com/work/teambuildr)
+- [Dream Rentals had listings that contradicted each other across 101 homes. Now three sites read from one source, and the mobile speed score went from **42 to 97**. →](https://shanegring.com/work/dream-rentals)
+- [Wingspan turned game notes into player reports by hand. Now AI drafts the player cards, and **856 players** sit in one searchable database. →](https://shanegring.com/work/wingspan)
 
 ## What clients say
 
-“He'd sit in a strategy session and see the org chart we'd need three years out, then walk into the next meeting and ship the thing we needed Friday.” Lindsay Jacobs, CMO, International WELL Building Institute
+“Thank you for helping me bring the design to life, building everything behind it, and still being there as we keep making the site better. I’m really proud of what we built together.” Kristina Krissakova, Associate Practice Leader, Sales and Marketing, Citadel EHS
 
-“You can hire strategy. You can hire execution. Shane is the rare person who holds both at the same time.” Prateek Khanna, COO, International WELL Building Institute
-
-Quotes from Citadel EHS, TeamBuildr, Dream Rentals and Wingspan are pending.
+“He’d sit in a strategy session and see the org chart we’d need three years out, then walk into the next meeting and ship the thing we needed Friday.” Lindsay Jacobs, CMO, International WELL Building Institute
 
 ## How I work
 

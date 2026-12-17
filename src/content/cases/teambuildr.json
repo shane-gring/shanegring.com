@@ -1,0 +1,166 @@
+{
+  "slug": "teambuildr",
+  "client": "TeamBuildr",
+  "seo": {
+    "title": "TeamBuildr: one library Google can find | Shane Gring",
+    "description": "Locker Room put 824 posts, 244 help articles and 23 courses in one open library; Google went from 11 to 183 indexed pages in three weeks. Excel Training Designs brings in about 15 leads a day."
+  },
+  "logo": {
+    "src": "/images/home/logos/teambuildr.svg",
+    "alt": "TeamBuildr",
+    "w": 210,
+    "h": 34
+  },
+  "hero": {
+    "src": "/images/work/teambuildr/hero.webp",
+    "alt": ""
+  },
+  "h1": {
+    "pre": "Every coaching resource TeamBuildr made, in ",
+    "u": "one library",
+    "post": " Google can find."
+  },
+  "sub": "TeamBuildr makes strength and conditioning software. Its resources were split between a HubSpot grid, a separate blog and a support site, and most had no page of their own. We built Locker Room, one open library, and Excel Training Designs, a template site that brings in leads every day.",
+  "facts": [
+    {
+      "label": "Since",
+      "value": "May 2026"
+    },
+    {
+      "label": "What I built",
+      "value": "Locker Room, Excel Training Designs, design system"
+    },
+    {
+      "label": "Moved",
+      "value": "824 posts, 244 help articles, 23 courses"
+    },
+    {
+      "label": "Status",
+      "value": "Paused, December 2026"
+    }
+  ],
+  "before": {
+    "heading": "A library nobody could search.",
+    "items": [
+      {
+        "title": "Most resources had no page.",
+        "body": "The resource hub was one HubSpot grid of 69 items. 61 of them had no address Google could index."
+      },
+      {
+        "title": "The content lived in three places.",
+        "body": "The blog sat on its own domain, help articles on the support site, and courses and webinars somewhere else again."
+      },
+      {
+        "title": "The best material sat behind a form.",
+        "body": "An unlock form and a cookie gated the resources, and the gate broke across devices and private windows."
+      }
+    ]
+  },
+  "decisions": {
+    "heading": "Four decisions shaped the library.",
+    "items": [
+      {
+        "title": "One library on its own subdomain.",
+        "weighed": "fix the HubSpot grid, or add a section to teambuildr.com.",
+        "body": "Locker Room is its own app: blog, help articles, podcast and courses in one library, with a real page for every item."
+      },
+      {
+        "title": "Open the library.",
+        "weighed": "keep the unlock form in front of the resources.",
+        "body": "The form came off at launch. Coaches read freely, and leads come from the newsletter and the free-trial sign-up instead."
+      },
+      {
+        "title": "Get the right pages indexed first.",
+        "weighed": "submit all 895 pages and wait.",
+        "body": "We asked Google to index programs, courses, guides and hubs first, by hand, and left out help articles that duplicate the support site."
+      },
+      {
+        "title": "Give the templates their own site.",
+        "weighed": "a downloads page inside teambuildr.com.",
+        "body": "Excel Training Designs is a standalone template library. Every download creates a lead in HubSpot and Google Analytics."
+      }
+    ]
+  },
+  "system": {
+    "heading": "Content moved once, then published to one library and one lead path.",
+    "nodes": [
+      {
+        "kicker": "Content",
+        "title": "Sanity CMS",
+        "body": "824 posts, 244 help articles and 23 courses, moved from three sources into one place."
+      },
+      {
+        "kicker": "Library",
+        "title": "Locker Room",
+        "body": "lockerroom.teambuildr.com: 895 pages, search across every resource, open to every coach."
+      },
+      {
+        "kicker": "Discovery",
+        "title": "Search and indexing",
+        "body": "Sitemap, Search Console and IndexNow, plus about 237 priority pages submitted to Google by hand."
+      },
+      {
+        "kicker": "Leads",
+        "title": "Trials and templates",
+        "body": "Free-trial sign-up and newsletter from the library; template downloads from Excel Training Designs."
+      }
+    ]
+  },
+  "screens": [
+    {
+      "src": "/images/work/teambuildr/slide-3.webp",
+      "alt": "Locker Room (lockerroom.teambuildr.com)"
+    },
+    {
+      "src": "/images/work/teambuildr/slide-1.webp",
+      "alt": "Excel Training Designs (exceltrainingdesigns.com)"
+    }
+  ],
+  "results": {
+    "eyebrow": "What changed",
+    "heading": "Google can find the library, and the templates bring in leads every day.",
+    "chart": {
+      "title": "Template downloads from Excel Training Designs, by month, July to November 2026",
+      "showValues": true,
+      "bars": [
+        {
+          "v": 408,
+          "label": "Jul"
+        },
+        {
+          "v": 552,
+          "label": "Aug"
+        },
+        {
+          "v": 484,
+          "label": "Sep"
+        },
+        {
+          "v": 398,
+          "label": "Oct"
+        },
+        {
+          "v": 431,
+          "label": "Nov"
+        }
+      ]
+    },
+    "stats": [
+      {
+        "value": "11 → 183",
+        "label": "Locker Room pages in Google's index, October 21 to November 10, 2026."
+      },
+      {
+        "value": "~15 a day",
+        "label": "Leads from template downloads, steady from July through November."
+      }
+    ],
+    "source": "Sources: Google Search Console page indexing for lockerroom.teambuildr.com; Google Analytics 4 lead events for exceltrainingdesigns.com. Locker Room traffic and sign-ups weren't measured before the pause."
+  },
+  "status": "Paused in December 2026. Locker Room and Excel Training Designs are live, and TeamBuildr's own team runs them.",
+  "next": {
+    "label": "Next case study",
+    "text": "Dream Rentals: one source of truth behind three sites and 78 homes →",
+    "href": "/work/dream-rentals"
+  }
+}

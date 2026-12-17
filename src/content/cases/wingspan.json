@@ -1,0 +1,148 @@
+{
+  "slug": "wingspan",
+  "client": "Wingspan",
+  "seo": {
+    "title": "Wingspan: a scout's notebook, turned into a database | Shane Gring",
+    "description": "A scouting platform for basketball players in Europe and Africa: AI-drafted player cards the scout approves, 856 players across 241 teams, and portals for college coaches and players."
+  },
+  "logo": {
+    "src": "/images/home/logos/wingspan.png",
+    "alt": "Wingspan",
+    "w": 220,
+    "h": 22
+  },
+  "hero": {
+    "src": "/images/work/wingspan/hero.webp",
+    "alt": ""
+  },
+  "h1": {
+    "pre": "A scout's notebook, turned into a ",
+    "u": "database",
+    "post": " coaches can search."
+  },
+  "sub": "Wingspan scouts basketball players in Europe and Africa for US colleges. The founder's reports lived in a form tool and in his head. We built a platform that turns his notes into structured player records, with portals for college coaches and for the players themselves.",
+  "facts": [
+    {
+      "label": "Since",
+      "value": "September 2026"
+    },
+    {
+      "label": "What I built",
+      "value": "Scout app, coach and player portals, AI intake"
+    },
+    {
+      "label": "Built",
+      "value": "127 database migrations, 86 pull requests"
+    },
+    {
+      "label": "Status",
+      "value": "Active, first coach pilots next"
+    }
+  ],
+  "before": {
+    "heading": "Years of scouting, kept in one head.",
+    "items": [
+      {
+        "title": "Reports stood alone.",
+        "body": "Each scouting report was its own document. Nothing tied a player to his team, his season or the reports before it."
+      },
+      {
+        "title": "Coaches had nothing to search.",
+        "body": "A college coach looking for a forward in Europe had to ask the founder and wait for an answer."
+      },
+      {
+        "title": "Many of the players are minors.",
+        "body": "Any system had to handle parent consent and keep family contact details out of the wrong places."
+      }
+    ]
+  },
+  "decisions": {
+    "heading": "Four decisions shaped the platform.",
+    "items": [
+      {
+        "title": "Let AI draft, keep the scout in charge.",
+        "weighed": "typing every report by hand, or fully automatic extraction.",
+        "body": "The founder pastes notes or a screenshot, AI drafts a structured player card, and he approves it. The reports stay his."
+      },
+      {
+        "title": "Build around players and seasons.",
+        "weighed": "records organized by club.",
+        "body": "Each player is tied to his team for each season, so a career reads as a timeline across 241 teams."
+      },
+      {
+        "title": "Protect minors by default.",
+        "weighed": "sending every form to one CRM.",
+        "body": "Player and parent forms never reach the CRM, and report PDFs print a photo only when consent is on file."
+      },
+      {
+        "title": "Reach players where they are.",
+        "weighed": "email invitations.",
+        "body": "None of the 856 players had an email on file. Players claim their profiles through links sent on Instagram."
+      }
+    ]
+  },
+  "system": {
+    "heading": "One database behind a scout app and two portals.",
+    "nodes": [
+      {
+        "kicker": "Intake",
+        "title": "Drop",
+        "body": "Paste notes or a screenshot; AI drafts a player card for the scout to approve."
+      },
+      {
+        "kicker": "Records",
+        "title": "Player database",
+        "body": "856 players with team seasons, scouting reports and notes, in one Postgres database."
+      },
+      {
+        "kicker": "Coaches",
+        "title": "Coach portal",
+        "body": "Search, AI questions, shortlists, side-by-side comparisons and event showcases."
+      },
+      {
+        "kicker": "Players",
+        "title": "Player portal",
+        "body": "Players claim a profile and add video links and stats, with a guardian on every minor's account."
+      }
+    ]
+  },
+  "screens": [
+    {
+      "src": "/images/work/wingspan/slide-1.webp",
+      "alt": "Home (wingspanscouting.com)"
+    },
+    {
+      "src": "/images/work/wingspan/slide-4.webp",
+      "alt": "Subscription (wingspanscouting.com/subscription)"
+    }
+  ],
+  "results": {
+    "eyebrow": "By the numbers",
+    "heading": "Built around one scout, ready for coaches.",
+    "stats": [
+      {
+        "value": "856",
+        "label": "players in the database"
+      },
+      {
+        "value": "~20 a week",
+        "label": "players through AI intake, by one scout"
+      },
+      {
+        "value": "79s → 18s",
+        "label": "for one AI question coaches ask: who improved most"
+      },
+      {
+        "value": "127",
+        "label": "database migrations since September 2026"
+      }
+    ],
+    "source": "Database counts December 16, 2026; intake rate from a November 28, 2026 usage audit. The founder is the only active user so far. Coach and player sign-ups start with the first pilots."
+  },
+  "status": "Active and shipping daily. The coach portal and the player claim flow are live. The first coach pilots start once written guardian consent is in place.",
+  "next": {
+    "label": "Next case study",
+    "text": "BFS: one clean feed, one store, one magazine library →",
+    "href": "/work/bfs"
+  }
+}

@@ -2,52 +2,53 @@
 
 Case study · DRVN Golf
 
-# A founder's method, now taught by 20 certified Pros.
+# A golf method, with a platform to certify and teach it.
 
-Built the certification, curriculum, partner network and platform behind DRVN's method.
+DRVN Golf certifies golf professionals in its training method and sells memberships. Its site had been built with an AI app builder and was straining under the brand's growth. We rebuilt it as one codebase with three apps: the public site, a members' Studios and a directory of certified pros.
 
-20 founding DRVN Certified Pros | 15 founding partner facilities live | 86 modules across 12 sections
+**Since:** March 2026 (rebuild) · **What I built:** Site, Studios, directory, forms · **Built:** 463 commits, 69 public pages · **Status:** Active, weekly search reports
 
-## The bottleneck
+## Where they were
 
-### The problem wasn't proof. It was scale.
+### A brand growing faster than its site.
 
-DRVN works. Hundreds of thousands of golfers have used the app to improve their performance through progressive strength training. But a methodology in one founder's head isn't a business other coaches can build their practice on. Without that, growth meant either more of Michael's time or a diluted brand.
+**The site came out of an app builder.** It had grown to nearly 2,000 commits of generated changes, and every new page meant working around code nobody had written by hand.
 
-**What it ran on.** A PGA Professional's methodology and an app golfers self-direct. Every prospective Pro had to learn from Michael directly, or from the app, with no way to verify they could deliver the method as designed.
+**Leads ran through a fragile chain.** Application forms depended on serverless functions and a separate email service.
 
-**What it runs on now.** A 12-section curriculum of 86 modules and 40+ applied videos, on a platform that runs onboarding, course, knowledgebase, reporting, and renewals.
+**Members had nowhere to learn.** Lessons tied to a membership tier had no home on the site.
 
-## What got built
+## The calls we made
 
-### Every layer is a transfer move.
+### Four decisions shaped the rebuild.
 
-**The curriculum.** 12 sections, 86 modules, 40+ applied videos. Body-first and progressive, a decision system rather than a content library.
+1. **Rebuild by hand in one codebase.** Weighed: keep extending the generated app. One Next.js codebase holds the site, the members' Studios and the directory, so a change to the brand lands everywhere.
+2. **Send forms through DRVN's own Gmail.** Weighed: keep the serverless functions and the email service. Six application forms send from DRVN's Gmail, and every submission lands in a Google Sheet the team already reads.
+3. **Give the directory its own app.** Weighed: directory pages inside the main site. The directory lives on its own subdomain, and a pro who leaves gets a clean "not found" page instead of a stale listing.
+4. **Stop paying for work nobody sees.** Weighed: rebuild all three apps on every change. Each app now builds only when its own code changes, and directory pages refresh once a day to match the daily data update, instead of every few minutes.
 
-**The certification.** DRVN Certified Pro. Competency-based, verified on real golfers, with renewal cycles to keep the credential current.
+## What we built
 
-**The partner network.** 15 founding partner facilities live at launch, with a structure to grow without growing the founder's calendar.
+### Three apps, one codebase.
 
-**The platform.** Onboarding, course delivery, knowledgebase, reporting, and automations, built by one operator with AI.
+- **drvngolf.com** (public): Certification, assessment, training and methodology pages, plus a blog with structured data.
+- **Studios** (members): Lessons by membership tier, with progress saved per member.
+- **Directory** (pros): directory.drvngolf.com: certified golf-fitness pros and facilities, refreshed daily.
+- **Forms** (leads): Six application forms through Gmail, each logged to a shared sheet.
 
-## Live work
+## By the numbers
 
-See it running.
+### A platform the brand can grow on.
 
-- Home (drvngolf.com)
-- Certification (drvngolf.com/certification)
-- Assess (drvngolf.com/assess)
-- Train (drvngolf.com/train)
-- Methodology (drvngolf.com/methodology)
-- Golf pros (drvngolf.com/golf-pros)
+- **463** commits in the rebuild
+- **69** pages on the public site
+- **5.8** average Google position for "golf workout program"
+- **6** application forms, live since May 2026
 
-“We had hundreds of thousands of people using our app successfully. But when someone gets certified to represent DRVN, they're not just learning a methodology. They're building their business on our brand. We needed infrastructure that protected both the coach and the golfer, and Shane is the operator who built it.”
+Code counts as of August 17, 2026. Search position is the Google Search Console average for June 1 to December 10, 2026. Studios opened to members in early access on November 9, 2026.
 
-Michael Dennington, Founder, DRVN, PGA Professional
+## Where it is now
 
-Next case study
-[Citadel EHS →](https://shanegring.com/work/citadel-ops)
+Active. Studios opened in early access in November 2026, and search reports go to DRVN every week.
 
----
-
-[View this page on shanegring.com](https://shanegring.com/work/drvn-golf)
+[Book a 30-minute call](https://cal.com/shane-gring/30min) · [See all case studies](https://shanegring.com/work/)

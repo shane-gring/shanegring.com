@@ -1,53 +1,54 @@
 [← All work](https://shanegring.com/work/)
 
-Case study · BFS
+Case study · Bigger Faster Stronger
 
-# 1,316 products back on Google Shopping from one clean feed.
+# A store, a catalog and a magazine, cleaned up and rebuilt.
 
-Bigger Faster Stronger sells strength-training equipment and runs a magazine for coaches. I rebuilt the store and the magazine, and fixed what Google sees.
+Bigger Faster Stronger sells strength-training equipment and publishes a magazine for coaches. Google was still showing thousands of old listings, prices lagged the vendors, and the magazine archive couldn't be browsed. We rebuilt the store on Shopify's API, cleaned the product feed and turned the magazine into a library.
 
-1,316 products in one Google feed | 3,794 legacy listings removed | 10.9 → 8.4 average Google position, fall 2026
+**Since:** May 2026 · **What I built:** Storefront, product feed, magazine library · **Cleaned:** 3,794 old offers removed from Google · **Status:** Paused, December 2026
 
-## The starting point
+## Where they were
 
-### The products were there. Google was reading the wrong list.
+### Old listings, old prices, a closed archive.
 
-Merchant Center pulled from an old Shopify source full of retired URLs, so Google listed products at addresses the store no longer used.
+**Google showed the wrong products.** Merchant Center read two feeds, one holding 3,794 old offers at retired URLs, and none of the 1,316 current products had a barcode.
 
-**What it ran on.** A legacy Shopify feed with 3,794 listings at old URLs, and a magazine archive with no way to search it.
+**Prices lagged the vendors.** Vendor price lists had moved on, and the store's catalog hadn't kept up.
 
-**What it runs on now.** One feed of 1,316 products at live URLs, a storefront that deploys on every change, and a magazine library you can filter by topic and year.
+**The magazine couldn't be browsed.** Years of coaching articles sat in a flat archive, with no way in by topic, issue or year.
 
-## The work
+## The calls we made
 
-### Store, feed and magazine.
+### Four decisions shaped the rebuild.
 
-**The store.** A Next.js storefront on Shopify, with fixes for the errors crawlers were hitting.
+1. **Rebuild the storefront, keep Shopify.** Weighed: stay on a Shopify theme. Products, orders and checkout stay in Shopify. A Next.js storefront reads them through Shopify's API, with full control of search markup, the magazine and page speed.
+2. **One feed, nothing else.** Weighed: keep Shopify's Google channel and its two sources. We removed both app sources. One feed of 1,316 products is now the only thing Google reads.
+3. **Leave the titles, fix the feed.** Weighed: a batch of rewritten product titles. The biggest equipment searches show Shopping tiles, and those run on the feed, not page titles. The title rewrite stayed on the shelf.
+4. **Fix the catalog in days.** Weighed: working through vendors one at a time over months. In three days we pushed about 2,500 price updates across 11 vendors, filled in 500+ barcodes and fixed 125+ dead listings.
 
-**The feed.** One product feed for Google, with the legacy sources removed.
+## What we built
 
-**The magazine.** A searchable library of articles and issues, filterable by topic and year.
+### Shopify underneath, a faster store on top.
 
-**Search.** Weekly SEO reporting and fixes. Average position went from 10.9 to 8.4.
+- **Shopify** (source): Products, orders and checkout, managed by the BFS team as before.
+- **Storefront** (store): biggerfasterstronger.com: 51 pages with search, filters and product structured data.
+- **Product feed** (google): One feed of 1,316 products, the only source Merchant Center reads.
+- **Magazine library** (coaches): 198 articles, browsable by topic, issue and year.
 
-## Live work
+## What changed
 
-See it running.
+### More of the right impressions, clean data underneath.
 
-- Home (biggerfasterstronger.com)
-- Magazine (biggerfasterstronger.com/magazine)
-- Build (biggerfasterstronger.com/build)
-- Total Program (biggerfasterstronger.com/run/total-program)
-- Safety certification (biggerfasterstronger.com/develop/safety-certification)
-- About (biggerfasterstronger.com/about)
+- **+57%** weekly Google impressions, comparing 4-week averages
+- **~900** weekly clicks from Google, flat across the same windows
+- **3,794** old offers removed from Google Merchant Center
+- **~2,500** price updates across 11 vendors in three days
 
-[Placeholder, quote pending] Quote needed: BFS on the store and the magazine.
+Google Search Console site totals, September 12 to October 9 against November 20 to December 11, 2026. Merchant Center as of August 24, 2026. Price updates August 5 to 7, 2026.
 
-BFS, Name and title pending approval
+## Where it is now
 
-Next case study
-[Pinchin →](https://shanegring.com/work/pinchin)
+Paused in December 2026. The store, feed and magazine are live, and BFS runs them. The biggest open lever is adding manufacturer barcodes to the feed.
 
----
-
-[View this page on shanegring.com](https://shanegring.com/work/bfs)
+[Book a 30-minute call](https://cal.com/shane-gring/30min) · [DRVN Golf: a golf method with a platform to certify and teach it](https://shanegring.com/work/drvn-golf)

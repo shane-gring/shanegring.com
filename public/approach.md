@@ -2,13 +2,15 @@
 
 My approach
 
-# Every project is the same move.
+# I don't know the answer yet. Neither do you.
 
-Your business runs on a website, a CRM, a stack of spreadsheets, a report someone builds by hand. At some point it stops keeping up. I move it onto a system that fits and set your team up to run it.
+I'm a partner for founders, business leaders and groups working out their digital strategy for the next stage of growth. We figure out the answer together, then I help you build it.
 
-## I won't walk in with the answer.
+## What I bring
 
-Sometimes there isn't a clean one, and you don't know it yet either. I bring the reps to ask the right questions and the technical depth to make the call, so you get there sooner and spend less.
+### What I do have is the experience to get you through the big decisions.
+
+Fifteen years building the systems under growing businesses, the technical depth to build what we decide, and a Swiss Army knife approach: strategy in the morning, a data migration in the afternoon. Over three or four months we make the big calls together.
 
 1. **Map what you run on.** Every system, file and habit, including the ones nobody wrote down.
 2. **Ask the right questions.** They surface what will break in the move before it breaks.
@@ -16,31 +18,32 @@ Sometimes there isn't a clean one, and you don't know it yet either. I bring the
 4. **Build it and move it.** Your site, your internal tools and the data between them.
 5. **Hand it over.** Your team runs it from here, and I step out.
 
-Length: Three to six months
-Who does the work: Me, with specialists where a piece needs one
-Scope and price: Set together on the first call
+## Who it's for
 
-## Most companies build a website to be looked at. I build it to be run from.
+### Whoever has to make the call on what comes next.
 
-A brochure points at the business from the outside. Then the business keeps moving and the site doesn't. Inside a year it describes a company that no longer exists.
+- **Founders** whose business has outgrown the tools they set up themselves, and who are still the ones holding it together.
+- **Business leaders** running a team inside a company whose systems were built for a smaller version of it.
+- **Groups**, like boards, associations and partnerships, that have to agree on a direction before anyone builds anything.
 
-When the site holds the real thing, sales points to it, new hires onboard off it, and the team aligns to one version instead of seven.
+## People I've worked with
 
-Before: Looked at. The site sits off to the side. The work is scattered.
+“Thank you for helping me bring the design to life, building everything behind it, and still being there as we keep making the site better. I’m really proud of what we built together.” Kristina Krissakova, Associate Practice Leader, Sales and Marketing, Citadel EHS
 
-After: Run from. The website is at the center and everything runs from it.
+“He’d sit in a strategy session and see the org chart we’d need three years out, then walk into the next meeting and ship the thing we needed Friday.” Lindsay Jacobs, CMO, International WELL Building Institute
 
-## Software automates the jobs. I'd start underneath them.
+“You can hire strategy. You can hire execution. Shane is the rare person who holds both at the same time.” Prateek Khanna, COO, International WELL Building Institute
 
-**From your operating logic, not a theme.** The site holds the real thing, so it stays true as the business moves.
+## Where we end up
 
-**Found by machines because the substance is there.** Search and AI engines quote you because the content is real and structured.
+### Decisions you can defend, and the systems to run them.
 
-**A surface you build on.** Componentized enough to spin up pages and variations fast.
+- **A clear direction.** What we chose, what we ruled out and why, written down.
+- **The first pieces built.** I build what we decide, with specialists where a piece needs one.
+- **Your team running it.** The work moves out of a few heads and into systems your team owns.
+- **The next calls, ranked.** A short list of what to decide after I step back, in order.
 
-**Yours to run.** I move the operating layer out of a few heads and hand it to your team.
-
-[Book a call →](https://cal.com/shane-gring/30min)
+[Book a 30-minute call →](https://cal.com/shane-gring/30min)
 
 ---
 

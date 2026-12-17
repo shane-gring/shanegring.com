@@ -2,52 +2,57 @@
 
 Case study · Citadel EHS
 
-# 50 quality leads a month from search, three months after launch.
+# An award-winning site that Citadel's own team runs.
 
-A rebuilt marketing site on a modern stack, with every enquiry traced to the channel that produced it.
+Citadel EHS is an environmental, health and safety consulting firm that had outgrown its WordPress site. We moved it to a system the marketing team edits, then built a page for every service in every market they work in.
 
-#1 on Google for “ehs consulting firms,” and it held | 15th → 7th for “environmental health and safety consulting” | +56% weekly Google clicks, July to November (107 to 167)
+**Since:** March 2026 · **What I built:** Site, CMS, local pages, reporting · **Recognition:** 2026 Marketing Communications Award · **Status:** Active, monthly improvements
 
-## The starting point
+## Where they were
 
-### Enquiries arrived with no source.
+### A growing firm on a site built for a smaller one.
 
-Citadel EHS has advised clients on environmental, health, safety and sustainability work since 1993, with offices coast to coast. It is growing by acquisition: Aurora Industrial Hygiene joined in May 2026.
+**Every change waited on a developer.** The marketing team couldn't add a service, an office or a job opening to the WordPress site on their own.
 
-**What it ran on.** A WordPress marketing site, careers listings included. No way to trace an enquiry to the channel that produced it.
+**One market had its own page.** Los Angeles had a market page. The other offices, and the newly acquired Aurora Industrial Hygiene, had nothing a local search could land on.
 
-**What it runs on now.** citadelehs.com on Next.js, with service, sector, office and project pages. Careers in one content system. Every enquiry traced to its channel.
+**Nobody could say where leads came from.** The site tracked no form submissions in Google Analytics, so a lead from search looked the same as a referral.
 
-## The work
+## The calls we made
 
-### A new site, and the measurement to run it.
+### Four decisions shaped the build.
 
-**The site.** Rebuilt citadelehs.com on Next.js with service, sector, office and project pages, and moved the live domain over.
+1. **Retire WordPress instead of rehosting it.** Weighed: move the old site to a new host, or rebuild. A new host would have kept every old limit. We rebuilt, moved all 172 posts with page-for-page redirects, and switched the old copy off once it had no visits left.
+2. **Put the marketing team in charge of content.** Weighed: a page builder, or a structured CMS. Services, offices and jobs live in Sanity as structured content. The team was trained in October and now ships changes without me.
+3. **Build local pages from one source.** Weighed: hand-written copy for each city, or service pages paired with places. City-by-city copy takes months and drifts out of date. Each local page pairs a national service page with a place, so 288 pages stay accurate when one service changes.
+4. **Write for business buyers.** Weighed: keep the site open to everyone, or speak to companies. Homeowners were filling in forms Citadel couldn't serve. The copy now speaks to companies, and homeowners see a note before they submit.
 
-**Careers.** Moved careers off WordPress into the new content system, so openings are managed in one place.
+## What we built
 
-**Measurement.** Conversion tracking in Google Tag Manager and GA4 for service inquiries, contact forms, newsletter signups, calls and emails.
+### One source of content, one site, and a monthly read on what it brings in.
 
-**Search.** Page one for “industrial hygiene Portland, Oregon.” Weekly impressions nearly doubled, from 10.2k to 19.3k.
+- **Sanity CMS** (content): Services, 17 location hubs, 288 local service pages and job openings, edited by Citadel's team.
+- **citadelehs.com** (site): 92 page templates, 709 URLs in Google's sitemap, site search across services and locations.
+- **Forms and tracking** (leads): HubSpot forms, plus seven tracked actions in Google Analytics: inquiries, calls, emails, job applications.
+- **Monthly search report** (reporting): Search Console, Analytics and Bing in one read, sent to the marketing team every month.
 
-## Live work
+## What changed
 
-See it running.
+### A dip at launch, then half again as many visits from Google.
 
-- Home (citadelehs.com)
-- Locations (citadelehs.com/locations)
-- Services (citadelehs.com/services)
-- Industrial hygiene (citadelehs.com/services/industrial-hygiene)
-- Rose Bowl project (citadelehs.com/projects/rose-bowl-stadium)
-- About (citadelehs.com/about)
+Weekly clicks from Google search, Jul 18 to Dec 11, 2026: 109, 114, 119, 101, 117, 47, 37, 47, 115, 118, 126, 140, 149, 232, 189, 165, 168, 167, 151, 262, 196.
 
-[Placeholder, quote pending] Quote needed: Citadel on leads from search since the rebuild.
+- **112 → 168** Average weekly clicks from Google: 5 weeks before launch against 13 weeks after.
+- **29** Website inquiries in November 2026. 12 came from Google search, and 5 of those started on a location page.
 
-Citadel EHS, Name and title pending approval
+Sources: Google Search Console weekly site totals; Google Analytics 4 form events and the November 2026 report to Citadel. Averages exclude the cutover weeks, which are shown in the chart.
 
-Next case study
-[SEAM →](https://shanegring.com/work/seam)
+> “Thank you for helping me bring the design to life, building everything behind it, and still being there as we keep making the site better. I’m really proud of what we built together.”
+>
+> Kristina Krissakova, Associate Practice Leader, Sales and Marketing, Citadel EHS
 
----
+## Where it is now
 
-[View this page on shanegring.com](https://shanegring.com/work/citadel-ehs)
+Citadel's team runs the site day to day. I ship improvements each month and send a search report. In December 2026 the services section was rebuilt with 21 new pages, and the site won a 2026 SMPS/LA Marketing Communications Award.
+
+[Book a 30-minute call](https://cal.com/shane-gring/30min) · [Citadel EHS ops platform: site visit to signed report, in one system](https://shanegring.com/work/citadel-ops)

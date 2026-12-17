@@ -1,53 +1,54 @@
 [← All work](https://shanegring.com/work/)
 
-Case study · Citadel EHS
+Case study · Citadel EHS · Ops platform
 
 # Site visit to signed report, in one system.
 
-Citadel's investigators moved each job across paper forms, a photo app and Word documents. Now one platform carries it from the field to the client.
+Citadel EHS investigators worked across paper forms, spreadsheets and Word templates, on a 24-hour clock from field visit to delivered report. We built five connected apps on one job record: Field, Report, Schedule, Ops and a client Portal.
 
-5 apps: Field, Report, Schedule, Ops and Portal | 1 record per job, from site visit to delivered report | 75 field-app issues found and fixed in one sweep
+**Since:** August 2026 · **What I built:** Five apps on one job record · **Built:** 1,336 commits, 89 database migrations · **Status:** Active, shipping weekly
 
-## The starting point
+## Where they were
 
-### The investigations were sound. The paperwork around them wasn't.
+### Four formats and a 24-hour clock.
 
-Field notes, photos, floor plans and reviews lived in different places, so every report was assembled by hand.
+**The work lived in four formats.** Field notes on paper, readings in Excel, floor plans in PowerPoint and reports in Word. Every step meant copying data from one to the next.
 
-**What it ran on.** Paper field forms, a separate photo app, Word reports and a project board.
+**Reports were due within a day.** Mold investigations for an apartment portfolio had to go from field visit to signed report in 24 hours.
 
-**What it runs on now.** Field captures the visit on a phone, Report drafts from it, reviewers and the industrial hygienist sign off in place, and clients get the result in their portal.
+**The client couldn't see where a job stood.** Finding out whether an investigation was booked, drafted or signed meant asking someone at Citadel.
 
-## The work
+## The calls we made
 
-### One job record, start to finish.
+### Four decisions shaped the platform.
 
-**Field.** A phone app for the site visit: rooms, readings, photos with dictated captions, and a required floor plan.
+1. **One platform, not a tool for each step.** Weighed: separate tools for field work, reports and scheduling. Every app reads and writes the same job record, so nothing is re-keyed between the field, the report and the client.
+2. **Keep AI out of the judgment.** Weighed: AI-drafted reports and AI meter reading. We built both and took both out. Readings are typed beside their photos, and the first draft is assembled from field data, so the hygienist's sign-off stays the judgment.
+3. **Rate the rooms, let the app group them.** Weighed: a row builder investigators fill in by hand. Investigators rate each room and the app builds the report rows. Every flagged room has to land in exactly one row before the report can move on.
+4. **Build for phones in the field.** Weighed: tablets and typed forms. Investigators dictate captions, keep working offline, and every photo is verified on upload. Production updates wait until field hours end.
 
-**Report.** Drafts built from the field data with a fixed phrase bank, then QA/QC review and IH sign-off.
+## What we built
 
-**Ops.** Jobs, staff access, and an errors page that says whether anything was lost.
+### Five apps around one job record.
 
-**Portal.** Clients follow progress and download the finished report.
+- **Schedule** (book): Field visits booked against the job, so the investigator arrives with the unit and history loaded.
+- **Field** (capture): A phone app for rooms, moisture readings, photos, dictated notes and the floor plan. Works offline.
+- **Report** (write): Draft from field data, QA/QC review, hygienist sign-off, then Word and PDF delivery.
+- **Portal** (share): The client follows each investigation through seven milestones and opens the signed report. Ops runs staff, roles and errors across all five.
 
-## Live work
+## By the numbers
 
-See it running.
+### Built in four months, tested in the field.
 
-- Ops dashboard (ops.citadelehs.com)
-- Jobs (ops.citadelehs.com/jobs)
-- Field (ops.citadelehs.com/field/jobs/2964.1001.0/18-1822)
-- Report (ops.citadelehs.com/report/jobs/2964.1002.0/A305)
-- Schedule (schedule.citadelehs.com)
-- Client portal (portal.citadelehs.com/c/cl-icac/investigations/2964.1001.0/18-1822)
+- **5** apps on one job record: Field, Report, Schedule, Ops and Portal
+- **1,336** commits since the first one on August 7, 2026
+- **89** database migrations as the data model grew with the field work
+- **~120** changes merged in one week of field testing, October 24 to 31
 
-[Placeholder, quote pending] Quote needed: Citadel on the ops platform.
+Counts from the code history as of December 17, 2026. These describe the build. Turnaround and adoption haven't been measured yet.
 
-Citadel EHS, Name and title pending approval
+## Where it is now
 
-Next case study
-[Wingspan →](https://shanegring.com/work/wingspan)
+Active. Four field investigators and a reviewer send feedback in batches, and changes ship every week. Next on the list is a native field app for iOS and Android.
 
----
-
-[View this page on shanegring.com](https://shanegring.com/work/citadel-ops)
+[Book a 30-minute call](https://cal.com/shane-gring/30min) · [TeamBuildr: every coaching resource in one library Google can find](https://shanegring.com/work/teambuildr)

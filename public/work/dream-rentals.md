@@ -2,52 +2,53 @@
 
 Case study · Dream Rentals
 
-# 40% less spent on systems and staff time.
+# One source of truth behind three sites and 78 homes.
 
-Dream Rentals manages about 101 vacation homes, from Chicago to Cabo. Its sites, reviews and owner pitch now run on one system with one owner.
+Dream Rentals manages vacation homes in Chicago and beyond. Its WordPress site had listings that contradicted each other, and the Plymouth building ran a separate site that never mentioned Dream. We rebuilt it as three sites, for guests, owners and the Plymouth, all reading live from Guesty.
 
-101 homes on one platform | 7,460 guest reviews synced from Airbnb, Vrbo and Booking.com | 3 sites: guests, owners and Plymouth Chicago
+**Since:** October 2026 · **What I built:** Guest, owner and Plymouth sites · **Built:** 468 commits across three sites · **Status:** Active, guest site ready to launch
 
-## The starting point
+## Where they were
 
-### A pile of vendors, and no one owning the whole.
+### Good homes, a site that undersold them.
 
-The site, reviews and search sat with different vendors, and the listing data had drifted: a duplicate listing, placeholder prices, and pet tags that contradicted house rules.
+**Listings contradicted themselves.** A duplicate listing, $1,000 placeholder prices, pet-friendly tags on no-pets homes, and the same six template photos on 100 of 101 listings.
 
-**What it ran on.** A WordPress theme with a booking plugin, stale listing data, and separate vendors for the site, reviews and search.
+**Search only found people who already knew Dream.** The old site drew an estimated 133 visits a month from 58 keywords, nearly all of them searches for the brand.
 
-**What it runs on now.** A rebuilt guest site on live listing data, 7,460 reviews in one place, an owner site at dreamrentalmanagement.com, and a site for Plymouth Chicago.
+**The Plymouth stood apart.** Dream's 30-suite building had its own site and booking widget, with no mention of Dream anywhere.
 
-## The work
+## The calls we made
 
-### One owner for the whole stack.
+### Four decisions shaped the rebuild.
 
-**Guest site.** Every home on live listing data from Guesty, organized by city and experience.
+1. **Three sites, one source of truth.** Weighed: one combined site, or leave the Plymouth on its own. Guests, property owners and Plymouth guests each get a site built for them. All three read listings, prices and reviews from Guesty, so a change lands everywhere at once.
+2. **One rating, everywhere.** Weighed: the Superhost 4.87, the Plymouth's 4.56, or the full record. Every page shows 4.72 across all 7,417 guest reviews, with the Superhost badge on its own. Three different ratings on one site would have contradicted each other.
+3. **City pages, not state pages.** Weighed: one owner page per state. State searches ran under 10 a month; city searches ran 10 to 40. Every market page on the owner site is a city.
+4. **Prove the prices before launch.** Weighed: launch, then watch for complaints. Before the Plymouth site went live, 40 side-by-side quotes had to match the old booking system to the dollar. All 40 did.
 
-**Reviews.** 7,460 reviews from Airbnb, Vrbo and Booking.com, synced from Guesty.
+## What we built
 
-**Owner site.** dreamrentalmanagement.com, live since December, pitching management to property owners.
+### Guesty feeds all three sites.
 
-**Tool consolidation.** A cancel-and-replace plan for each tool, so one system replaces the vendor pile.
+- **Guesty** (source): Listings, prices, availability, quotes and 7,417 guest reviews, read live through a cached connection.
+- **Guest site** (guests): 78 homes with map search, neighborhood guides and request-to-book checkout through Stripe.
+- **Owner site** (owners): dreamrentalmanagement.com: building and homeowner paths, city market pages, an income calculator.
+- **Plymouth site** (building): theplymouthchicago.com: 30 suites with request-to-book. Leads from all three sites land in one CRM.
 
-## Live work
+## What changed
 
-See it running.
+### Faster pages, matching prices, checkout on every home.
 
-- Owner site (dreamrentalmanagement.com)
-- Chicago market (dreamrentalmanagement.com/markets/chicago)
-- Guest site (dream-rentals.pages.dev)
-- Destinations (dream-rentals.pages.dev/destinations)
-- Listing (dream-rentals.pages.dev/listing/designer-oasis-sauna-hot-tub-patios-game-room)
-- Plymouth Chicago (plymouth-chicago.pages.dev)
+- **42 → 97** mobile speed score for the guest site's home page
+- **40 of 40** Plymouth price quotes matched the old system to the dollar
+- **78** homes with live request-to-book checkout
+- **4.72** average across 7,417 guest reviews, one rating on every site
 
-[Placeholder, quote pending] Quote needed: Seb on what changed for Dream.
+Speed scores are Google Lighthouse lab runs, December 16, 2026. Quote check December 10, 2026. Bookings and traffic will be measured after the guest site launches.
 
-Sebastian Mysliwiec, Dream Rentals · pending approval
+## Where it is now
 
-Next case study
-[TeamBuildr →](https://shanegring.com/work/teambuildr)
+Active. The owner site and the Plymouth site are live. The guest site is built, with checkout working on all 78 homes, and launches once Dream signs off on hosting and payments.
 
----
-
-[View this page on shanegring.com](https://shanegring.com/work/dream-rentals)
+[Book a 30-minute call](https://cal.com/shane-gring/30min) · [Wingspan: a scout's notebook, turned into a database coaches can search](https://shanegring.com/work/wingspan)

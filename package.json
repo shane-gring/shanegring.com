@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node tools/version-assets.mjs && node tools/build-routes.mjs",
+    "build": "node tools/build-case-md.mjs && astro build && node tools/version-assets.mjs && node tools/build-routes.mjs",
     "preview": "astro preview",
     "test": "node --test tests/*.test.mjs"
   },

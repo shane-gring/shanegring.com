@@ -1,0 +1,140 @@
+{
+  "slug": "citadel-ops",
+  "client": "Citadel EHS",
+  "tag": "Ops platform",
+  "seo": {
+    "title": "Citadel EHS ops platform: site visit to signed report | Shane Gring",
+    "description": "Five connected apps on one job record for Citadel EHS investigators: Field, Report, Schedule, Ops and a client Portal. Built from August 2026 and tested in the field."
+  },
+  "logo": {
+    "src": "/images/home/logos/citadel-ehs.png",
+    "alt": "Citadel EHS",
+    "w": 196,
+    "h": 26
+  },
+  "hero": {
+    "src": "/images/work/citadel-ops/hero.webp",
+    "alt": ""
+  },
+  "h1": {
+    "pre": "Site visit to signed report, in ",
+    "u": "one system",
+    "post": "."
+  },
+  "sub": "Citadel EHS investigators worked across paper forms, spreadsheets and Word templates, on a 24-hour clock from field visit to delivered report. We built five connected apps on one job record: Field, Report, Schedule, Ops and a client Portal.",
+  "facts": [
+    {
+      "label": "Since",
+      "value": "August 2026"
+    },
+    {
+      "label": "What I built",
+      "value": "Five apps on one job record"
+    },
+    {
+      "label": "Built",
+      "value": "1,336 commits, 89 database migrations"
+    },
+    {
+      "label": "Status",
+      "value": "Active, shipping weekly"
+    }
+  ],
+  "before": {
+    "heading": "Four formats and a 24-hour clock.",
+    "items": [
+      {
+        "title": "The work lived in four formats.",
+        "body": "Field notes on paper, readings in Excel, floor plans in PowerPoint and reports in Word. Every step meant copying data from one to the next."
+      },
+      {
+        "title": "Reports were due within a day.",
+        "body": "Mold investigations for an apartment portfolio had to go from field visit to signed report in 24 hours."
+      },
+      {
+        "title": "The client couldn't see where a job stood.",
+        "body": "Finding out whether an investigation was booked, drafted or signed meant asking someone at Citadel."
+      }
+    ]
+  },
+  "decisions": {
+    "heading": "Four decisions shaped the platform.",
+    "items": [
+      {
+        "title": "One platform, not a tool for each step.",
+        "weighed": "separate tools for field work, reports and scheduling.",
+        "body": "Every app reads and writes the same job record, so nothing is re-keyed between the field, the report and the client."
+      },
+      {
+        "title": "Keep AI out of the judgment.",
+        "weighed": "AI-drafted reports and AI meter reading.",
+        "body": "We built both and took both out. Readings are typed beside their photos, and the first draft is assembled from field data, so the hygienist's sign-off stays the judgment."
+      },
+      {
+        "title": "Rate the rooms, let the app group them.",
+        "weighed": "a row builder investigators fill in by hand.",
+        "body": "Investigators rate each room and the app builds the report rows. Every flagged room has to land in exactly one row before the report can move on."
+      },
+      {
+        "title": "Build for phones in the field.",
+        "weighed": "tablets and typed forms.",
+        "body": "Investigators dictate captions, keep working offline, and every photo is verified on upload. Production updates wait until field hours end."
+      }
+    ]
+  },
+  "system": {
+    "heading": "Five apps around one job record.",
+    "nodes": [
+      {
+        "kicker": "Book",
+        "title": "Schedule",
+        "body": "Field visits booked against the job, so the investigator arrives with the unit and history loaded."
+      },
+      {
+        "kicker": "Capture",
+        "title": "Field",
+        "body": "A phone app for rooms, moisture readings, photos, dictated notes and the floor plan. Works offline."
+      },
+      {
+        "kicker": "Write",
+        "title": "Report",
+        "body": "Draft from field data, QA/QC review, hygienist sign-off, then Word and PDF delivery."
+      },
+      {
+        "kicker": "Share",
+        "title": "Portal",
+        "body": "The client follows each investigation through seven milestones and opens the signed report. Ops runs staff, roles and errors across all five."
+      }
+    ]
+  },
+  "screens": [],
+  "results": {
+    "eyebrow": "By the numbers",
+    "heading": "Built in four months, tested in the field.",
+    "stats": [
+      {
+        "value": "5",
+        "label": "apps on one job record: Field, Report, Schedule, Ops and Portal"
+      },
+      {
+        "value": "1,336",
+        "label": "commits since the first one on August 7, 2026"
+      },
+      {
+        "value": "89",
+        "label": "database migrations as the data model grew with the field work"
+      },
+      {
+        "value": "~120",
+        "label": "changes merged in one week of field testing, October 24 to 31"
+      }
+    ],
+    "source": "Counts from the code history as of December 17, 2026. These describe the build. Turnaround and adoption haven't been measured yet."
+  },
+  "status": "Active. Four field investigators and a reviewer send feedback in batches, and changes ship every week. Next on the list is a native field app for iOS and Android.",
+  "next": {
+    "label": "Next case study",
+    "text": "TeamBuildr: every coaching resource in one library Google can find →",
+    "href": "/work/teambuildr"
+  }
+}

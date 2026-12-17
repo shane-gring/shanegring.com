@@ -23,24 +23,24 @@ const L = '/images/home/logos/';
 // One headline and one stat line per case. stat = [bold, rest] pairs; tag = small caps beside the logo.
 type Card = { slug: string; logo: string; alt: string; w: number; h: number; filter?: boolean; tag?: string; head: string; stat: [string, string][] };
 const featured: Card = { slug: 'citadel-ehs', logo: L + 'citadel-ehs.png', alt: 'Citadel EHS', w: 166, h: 22, tag: '2026 SMPS/LA award',
-  head: '50 quality leads a month from search, three months after launch.', stat: [['#1 on Google', ' for “ehs consulting firms,” and it held.']] };
+  head: "An award-winning site Citadel's own team runs.", stat: [['112 → 168', ' average weekly clicks from Google after launch']] };
 const cards: Card[] = [
   { slug: 'iwbi', logo: L + 'well.svg', alt: 'WELL', w: 60, h: 15,
     head: '300,000 people apply the WELL standard on their own.', stat: [['5.1B', ' square feet in WELL programs']] },
   { slug: 'citadel-ops', logo: L + 'citadel-ehs.png', alt: 'Citadel EHS', w: 151, h: 20, tag: 'Ops platform',
     head: 'Site visit to signed report, in one system.', stat: [['5 apps:', ' Field, Report, Schedule, Ops and Portal']] },
   { slug: 'teambuildr', logo: L + 'teambuildr.svg', alt: 'TeamBuildr', w: 136, h: 22,
-    head: 'Marketing work stuck for months is shipping again.', stat: [['5,500+', ' organizations on the platform']] },
+    head: 'Every coaching resource in one library Google can find.', stat: [['11 → 183', " pages in Google's index in three weeks"]] },
   { slug: 'bfs', logo: L + 'bfs.png', alt: 'Bigger Faster Stronger', w: 62, h: 42,
-    head: '1,316 products back on Google Shopping from one clean feed.', stat: [['3,794', ' legacy listings removed']] },
+    head: 'A store, a catalog and a magazine, cleaned up and rebuilt.', stat: [['3,794', ' old offers removed from Google']] },
   { slug: 'drvn-golf', logo: '/images/work/drvn-golf/logo.svg', alt: 'DRVN', w: 83, h: 24, filter: true,
-    head: "A founder's method, now taught by certified Pros across the golfing world.", stat: [['15', ' founding partner facilities live']] },
+    head: 'A golf method, with a platform to certify and teach it.', stat: [['3', ' apps in one codebase: site, Studios, directory']] },
   { slug: 'seam', logo: '/images/work/seam/logo.svg', alt: 'SEAM', w: 98, h: 22, filter: true,
     head: 'From idea-phase nonprofit to a working business in three months.', stat: [['330', ' pages digitized into a searchable tool']] },
   { slug: 'wingspan', logo: L + 'wingspan.png', alt: 'Wingspan', w: 150, h: 15,
-    head: '20 player reports a week, straight from game notes.', stat: [['526', ' player profiles, '], ['241', ' clubs mapped']] },
+    head: "A scout's notebook, turned into a database coaches can search.", stat: [['856', ' players, '], ['241', ' teams mapped']] },
   { slug: 'dream-rentals', logo: L + 'dream-rentals.svg', alt: 'Dream Rentals', w: 121, h: 26,
-    head: '40% less spent on systems and staff time.', stat: [['101', ' homes on one platform']] },
+    head: 'One source of truth behind three sites and 78 homes.', stat: [['42 → 97', ' mobile speed score on the guest site']] },
   { slug: 'pinchin', logo: L + 'pinchin.png', alt: 'Pinchin', w: 76, h: 36,
     head: 'A US site for 19 offices, cut from 294 pages to 188.', stat: [['169', ' page titles rewritten and published']] },
   { slug: 'codegreen', logo: L + 'codegreen.png', alt: 'CodeGreen', w: 150, h: 32,
