@@ -28,7 +28,9 @@ a { color: inherit; }
 
 /* ---------- sheet: the page, which can be pulled down to show the plumbing (Underground.astro) ---------- */
 .sheet { position: relative; z-index: 1; }
-.sheet.is-pulled { will-change: transform; box-shadow: 0 -1px 0 rgba(255,255,255,.5), 0 -14px 36px rgba(0,0,0,.6); }
+.sheet.is-pulled-down, .sheet.is-pulled-up { will-change: transform; }
+.sheet.is-pulled-down { box-shadow: 0 -1px 0 rgba(255,255,255,.5), 0 -14px 36px rgba(0,0,0,.6); }
+.sheet.is-pulled-up { box-shadow: 0 1px 0 rgba(143,195,208,.25), 0 14px 36px rgba(0,0,0,.6); }
 
 /* ---------- canvas ---------- */
 .canvas {

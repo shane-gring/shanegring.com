@@ -3,6 +3,7 @@ import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
 import Underground from '../components/Underground.astro';
+import Underwater from '../components/Underwater.astro';
 
 export type CanvasVariant = 'home' | 'approach' | 'work' | 'about' | 'contact' | 'case' | 'sky';
 
@@ -88,6 +89,7 @@ s.parentNode.insertBefore(b,s);
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WHSTF58T" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <a class="skip-link" href="#main">Skip to content</a>
 <Underground />
+<Underwater />
 <div class="sheet" data-sheet>
 <div class={`canvas canvas--${canvas}`}>
   <Nav />
