@@ -132,24 +132,32 @@ html.mo .ss__shot.is-active { animation: mo-settle .4s steps(4, end); }
 }
 @media (prefers-reduced-motion: no-preference) { html.mo .sr-hero-art { position: relative; } }
 
-/* ---------- Footer fireworks over downtown (motion only) ---------- */
+/* ---------- Footer fireworks over downtown (motion only) ----------
+   Fine 2px streaks: each spark stretches as it flies out (tail toward the centre), droops with gravity
+   (`translate` is applied in world space, before the rotation), then crackles out. */
 html.mo .ft-fw { position: absolute; width: 0; height: 0; }
-html.mo .ft-fw i { position: absolute; left: -2.5px; top: -2.5px; width: 5px; height: 5px; background: var(--c); box-shadow: 0 0 6px var(--c), 0 0 14px var(--c); opacity: 0; --k: 1; }
-html.mo .ft-fw__trail { animation: ft-fw-rise var(--dur) steps(1, end) var(--dl) infinite; }
-html.mo .ft-fw__spark { animation: ft-fw-burst var(--dur) steps(1, end) var(--dl) infinite; }
+html.mo .ft-fw i { position: absolute; opacity: 0; background: var(--c); box-shadow: 0 0 2px var(--c); }
+html.mo .ft-fw__trail { left: -1px; top: 0; width: 2px; height: 6px; background: linear-gradient(to bottom, #fff, var(--c) 40%, transparent); box-shadow: none;
+  animation: ft-fw-rise var(--dur) cubic-bezier(.25,.8,.35,1) var(--dl) infinite; }
+html.mo .ft-fw__flash { left: -2px; top: -2px; width: 4px; height: 4px; background: #fff; box-shadow: 0 0 6px #fff, 0 0 12px var(--c);
+  animation: ft-fw-flash var(--dur) linear var(--dl) infinite; }
+html.mo .ft-fw__spark { left: -1px; top: 0; width: 2px; height: 2px; transform-origin: 50% 0;
+  animation: ft-fw-burst var(--dur) cubic-bezier(.15,.75,.3,1) var(--dl) infinite; }
 @keyframes ft-fw-rise {
-  0% { opacity: 0; transform: translateY(90px); }
-  1% { opacity: .9; transform: translateY(90px); }
-  4% { transform: translateY(66px); } 7% { transform: translateY(44px); } 10% { transform: translateY(24px); }
-  13% { opacity: .9; transform: translateY(8px); } 14%, 100% { opacity: 0; transform: translateY(0); }
+  0% { opacity: 0; transform: translateY(110px); }
+  1% { opacity: 1; transform: translateY(110px); }
+  13% { opacity: 1; transform: translateY(4px); }
+  14%, 100% { opacity: 0; transform: translateY(0); }
 }
+@keyframes ft-fw-flash { 0%, 13.9% { opacity: 0; scale: .4; } 14% { opacity: 1; scale: 1.4; } 16% { opacity: .5; scale: 1; } 17.5%, 100% { opacity: 0; scale: .6; } }
 @keyframes ft-fw-burst {
-  0%, 14% { opacity: 0; transform: rotate(var(--a)) translateY(0); }
-  15% { opacity: 1; transform: rotate(var(--a)) translateY(calc(var(--r) * var(--k) * -.35)); }
-  18% { opacity: 1; transform: rotate(var(--a)) translateY(calc(var(--r) * var(--k) * -.7)); }
-  22% { opacity: .85; transform: rotate(var(--a)) translateY(calc(var(--r) * var(--k) * -.92)); }
-  27% { opacity: .6; transform: rotate(var(--a)) translateY(calc(var(--r) * var(--k) * -1)) translateX(0) translate(0, 4px); }
-  32% { opacity: .3; transform: rotate(var(--a)) translateY(calc(var(--r) * var(--k) * -1.04)) translate(0, 8px); }
-  36%, 100% { opacity: 0; transform: rotate(var(--a)) translateY(calc(var(--r) * var(--k) * -1.06)); }
+  0%, 14% { opacity: 0; height: 2px; translate: 0 0; transform: rotate(var(--a)) translateY(0); }
+  14.5% { opacity: 1; height: 2px; transform: rotate(var(--a)) translateY(calc(var(--r) * var(--k) * -.12)); }
+  18% { opacity: 1; height: 5px; translate: 0 1px; transform: rotate(var(--a)) translateY(calc(var(--r) * var(--k) * -.62)); }
+  23% { opacity: .95; height: 4px; translate: 0 3px; transform: rotate(var(--a)) translateY(calc(var(--r) * var(--k) * -.88)); }
+  29% { opacity: .75; height: 3px; translate: 0 8px; transform: rotate(var(--a)) translateY(calc(var(--r) * var(--k) * -.98)); }
+  34% { opacity: .45; height: 2px; translate: 0 15px; transform: rotate(var(--a)) translateY(calc(var(--r) * var(--k) * -1.02)); }
+  35% { opacity: .05; } 36% { opacity: .7; } 37% { opacity: .1; } 38% { opacity: .5; translate: 0 20px; }
+  39.5%, 100% { opacity: 0; height: 2px; translate: 0 22px; transform: rotate(var(--a)) translateY(calc(var(--r) * var(--k) * -1.04)); }
 }
-@media (max-width: 1023px) { html.mo .ft-fw i { width: 3px; height: 3px; left: -1.5px; top: -1.5px; } html.mo .ft-fw { scale: .7; } }
+@media (max-width: 1023px) { html.mo .ft-fw { scale: .7; } }
