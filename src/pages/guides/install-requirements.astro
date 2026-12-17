@@ -1,0 +1,312 @@
+---
+import GuideLayout from '../../components/ported/guides/GuideLayout.astro';
+import ld from '../../data/jsonld-guides-install-requirements.json';
+---
+<GuideLayout
+  title={"The Install: requirements checklist | Shane Gring"}
+  description={"Everything that has to be true before an Install day starts: registrar and hosting access, a laptop you can install software on, a paid Claude account, a GitHub account, and a day that's actually blocked. Tier 1 is blocking and confirmed 48 hours out."}
+  canonical={"https://shanegring.com/guides/install-requirements"}
+  ogType={"article"}
+  ogTitle={"The Install: requirements checklist"}
+  ogDescription={"Everything that has to be true before an Install day starts. Tier 1 is blocking: if it isn't confirmed 48 hours before, we reschedule."}
+  twitterTitle={"The Install: requirements checklist"}
+  twitterDescription={"Everything that has to be true before an Install day starts. Tier 1 is blocking: if it isn't confirmed 48 hours before, we reschedule."}
+  ogImage={"https://shanegring.com/images/guides/install-requirements.png"}
+  ogImageAlt={"The same workshop at dawn before the day starts: an open key cabinet with rows of tagged keys, equipment staged on the floor, and the machine still under a dust sheet"}
+  ogImageWidth={"1456"}
+  ogImageHeight={"816"}
+  twitterImageAlt={"The same workshop at dawn before the day starts: an open key cabinet with rows of tagged keys, equipment staged on the floor, and the machine still under a dust sheet"}
+  jsonLd={ld}
+>
+<article>
+  <section class="om-hero">
+    <div class="container">
+      <a href="/install" class="cs-back"><span class="btn-arrow">&larr;</span> The Install</a>
+
+      <span class="section-eyebrow">Guide &middot; before your Install</span>
+      <h1 class="cs-hook">The Install: requirements checklist</h1>
+
+      <p class="om-lede">
+        Everything below has to be true before we start. <strong>Tier 1 is
+        blocking.</strong> If any Tier 1 item isn't confirmed 48 hours
+        before the day, we reschedule.
+      </p>
+      <p class="om-lede">
+        That sounds strict. It exists because the single most common way a
+        day like this fails is spending the first two hours hunting a
+        password nobody has, and then finishing four of five things.
+        <strong>Reschedule costs you a week. An unprepared day costs you
+        the day.</strong>
+      </p>
+
+      <img class="om-hero-img" src="/images/guides/install-requirements.png" alt="The same workshop at dawn before the day starts: an open key cabinet with rows of tagged keys, equipment staged on the floor, and the machine still under a dust sheet" width="1456" height="816" loading="lazy">
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">How this works</h2>
+
+      <ul class="cs-bullets cs-bullets-rich">
+        <li><strong>You book.</strong> You get this checklist as a form.</li>
+        <li><strong>You complete Tier 1 and Tier 2.</strong> Takes about an
+        hour, mostly waiting on other people. Start immediately, because
+        item 1 is the one that takes the longest.</li>
+        <li><strong>We do the prep call</strong>, one week out. Thirty
+        minutes. I log into two or three things myself and confirm they
+        work. We pick your agent.</li>
+        <li><strong>48 hours out, Tier 1 is confirmed or we move the
+        date.</strong> No exceptions, and no hard feelings.</li>
+        <li><strong>We run the day.</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">Tier 1: Blocking</h2>
+
+      <p class="om-emphasis"><strong>No day without these.</strong></p>
+
+      <h3>1. Domain registrar access, at the owner level</h3>
+      <p>
+        Where your domain name is actually registered. GoDaddy, Namecheap,
+        Google Domains, Cloudflare, somewhere else.
+      </p>
+      <p>
+        It has to be <strong>your</strong> login, not your former
+        developer's, not an agency's. Log in and confirm you can see the
+        DNS settings before you tick this box.
+      </p>
+      <p class="om-note">
+        <strong>If you can't:</strong> Start now. This is the item that
+        takes days, not minutes. Recovering a domain from an unresponsive
+        former developer or a defunct agency can take a week or more. If
+        you don't know where your domain is registered, look up your
+        domain on a public WHOIS lookup and it will tell you the
+        registrar.
+      </p>
+
+      <h3>2. Hosting or platform admin access</h3>
+      <p>
+        Wherever the site actually lives. WordPress, Squarespace, Wix,
+        Webflow, Shopify, a hosting account, a server.
+      </p>
+      <p>
+        <strong>Owner or admin level, not editor.</strong> Editor access
+        can't do what we need to do.
+      </p>
+
+      <h3>3. A laptop you can install software on</h3>
+      <p>
+        This kills more days than anything else. If your laptop is managed
+        by an IT department or has restricted admin rights,
+        <strong>confirm now that you can install new software without
+        filing a ticket</strong>. Not "I think so." Try installing
+        something small and see what happens.
+      </p>
+      <p>Also required:</p>
+      <ul class="cs-bullets">
+        <li>macOS 13 or later, Windows 10 (version 1809) or later, or a recent Ubuntu or Debian</li>
+        <li>4 GB of RAM minimum</li>
+        <li>A reliable internet connection</li>
+      </ul>
+
+      <h3>4. A paid Claude account, logged in and working</h3>
+      <p>
+        Claude Code requires a <strong>Pro, Max, Team, Enterprise, or
+        Console</strong> account. <strong>The free plan does not include
+        access.</strong> A Pro plan is enough to start.
+      </p>
+      <p>
+        Confirm you can log in at claude.ai and that your payment method
+        is current.
+      </p>
+      <p class="om-note">
+        You do <strong>not</strong> need to install Claude Code before the
+        day. We do that together. You just need the account working.
+      </p>
+
+      <h3>5. A GitHub account, with me invited</h3>
+      <ul class="cs-bullets">
+        <li>Create a free account at github.com if you don't have one.</li>
+        <li>If your business needs its own space, create an Organization and put the business name on it.</li>
+        <li>Invite me as an admin. I'll send the exact username at booking.</li>
+      </ul>
+
+      <h3>6. A terminal you can open</h3>
+      <p>
+        On Mac it's called Terminal. On Windows it's PowerShell. Open it
+        once, confirm it opens, close it. That's the whole task.
+      </p>
+      <p class="om-note">
+        <strong>You do not need Node.js.</strong> Older guides say you do.
+        The current installer includes everything it needs. <strong>On
+        Windows only</strong>, if you want the native setup rather than
+        WSL, you'll need Git for Windows installed. I'll confirm which
+        path you're on during the prep call.
+      </p>
+      <p class="om-note">
+        <strong>If a terminal is genuinely a non-starter</strong>, say so
+        on the prep call. There's a desktop app that does this without the
+        command line and the day works the same. This is a preference, not
+        a failure.
+      </p>
+
+      <h3>7. The day is actually blocked</h3>
+      <p>
+        Nine to four, out of office on, notifications off. No standups, no
+        "quick" calls, no school pickup at two.
+      </p>
+      <p>
+        If you can only give me half a day, tell me before you book. Half
+        a day is a different offer and I'll say so.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">Tier 2: Needed</h2>
+
+      <p class="om-emphasis">
+        <strong>The day works without these. You'll lose an hour and get
+        less done.</strong>
+      </p>
+
+      <h3>8. Google Search Console and Google Analytics access</h3>
+      <p>
+        Owner level on both. If you don't have Search Console set up at
+        all, that's fine, we'll do it. If somebody else set it up years
+        ago, find out who.
+      </p>
+
+      <h3>9. Where your email lives</h3>
+      <p>
+        Google Workspace, Microsoft 365, your host, somewhere else. If we
+        touch DNS during the day, I need to know what not to break.
+        <strong>Email going down because of a DNS change is the worst
+        possible outcome of this day</strong> and takes thirty seconds of
+        prep to prevent.
+      </p>
+
+      <h3>10. Any existing source files or repository</h3>
+      <p>
+        If a developer ever handed you a folder, a zip file, a Dropbox
+        link, or a repo, find it. If nothing exists, that's normal and
+        fine. Just tell me which it is.
+      </p>
+
+      <h3>11. A code editor installed</h3>
+      <p>
+        VS Code, free, five minutes. Download it and open it once. We
+        won't spend much time in it, but having it there beats installing
+        it at 10am.
+      </p>
+
+      <h3>12. Which site we're working on</h3>
+      <p>
+        If you have more than one, pick one. We do one properly rather
+        than three badly.
+      </p>
+
+      <h3>13. Your agent, chosen</h3>
+      <p>
+        Picked together on the prep call from the menu. Come with a sense
+        of <strong>what task you personally do every week that you
+        resent</strong>. That question usually answers it.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">Tier 3: Smooths it</h2>
+
+      <ul class="cs-bullets cs-bullets-rich">
+        <li><strong>Two people maximum</strong>, and one of them is on the
+        keyboard the whole day. Three or more and it becomes a demo, and
+        demos don't stick.</li>
+        <li><strong>A second monitor</strong> if you're remote. One screen
+        for the call, one for your work.</li>
+        <li><strong>Full screen sharing enabled</strong>, not
+        single-window. On a Mac this needs a screen recording permission
+        that requires a restart, so do it the day before.</li>
+        <li><strong>Lunch sorted</strong> in advance. The break is
+        forty-five minutes and it should be a real one.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <div class="om-split">
+      <h2 class="cs-section-title">The most likely problem, and what happens</h2>
+      <div class="om-split-body">
+
+      <p>
+        <strong>Registrar access you can't recover in time.</strong> It
+        happens, usually when a former developer registered the domain
+        themselves and has stopped answering.
+      </p>
+      <p>
+        We still run the day. We build everything into GitHub, get Claude
+        connected, ship your change to a staging URL, and build the agent.
+        The only thing we defer is pointing your live domain at it, which
+        we do later in a twenty-minute call once you've recovered the
+        login.
+      </p>
+      <p>
+        <strong>You lose nothing but the sequence.</strong> Tell me as
+        soon as you suspect this so I can plan for it, rather than
+        discovering it on the day.
+      </p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">Quick self-check</h2>
+
+      <p>
+        Answer these honestly. If any answer is "I think so," treat it as
+        a no and go check.
+      </p>
+
+      <ul class="cs-bullets">
+        <li>Can I log into my domain registrar right now and see DNS settings?</li>
+        <li>Can I log into my website as an owner or admin?</li>
+        <li>Can I install software on my laptop without asking anyone?</li>
+        <li>Is my Claude account on a paid plan, and can I log in?</li>
+        <li>Do I have a GitHub account and have I invited Shane?</li>
+        <li>Have I opened a terminal window at least once?</li>
+        <li>Is the full day blocked and protected?</li>
+      </ul>
+
+      <p class="om-emphasis">
+        <strong>Seven yeses and you're ready to book.</strong>
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section om-investment">
+    <div class="container">
+      <p class="guide-cta-line">
+        <strong>One day. You leave with your site in GitHub, Claude Code
+        running, and an agent doing real work.</strong> $5,000, and it
+        credits toward everything else.
+      </p>
+
+      <a class="btn-primary" href="/install">
+        Book the Install <span class="btn-arrow">&rarr;</span>
+      </a>
+
+      <p>
+        Questions about any of this? <a href="/contact">Send me a note</a>
+        and I'll tell you whether it's a real blocker or not.
+      </p>
+    </div>
+  </section>
+  </article>
+</GuideLayout>

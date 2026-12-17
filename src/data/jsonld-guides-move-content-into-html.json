@@ -1,0 +1,82 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://shanegring.com/guides/move-content-into-html#article",
+   "headline": "Your site works in a browser. Machines get a blank page.",
+   "description": "What client-side rendering is, who it happens to, the ten-second check, and the fixes ranked by effort — so the machines answering buyer questions can actually read your site.",
+   "author": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "publisher": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "datePublished": "2026-07-16",
+   "dateModified": "2026-07-22",
+   "mainEntityOfPage": "https://shanegring.com/guides/move-content-into-html",
+   "image": "https://shanegring.com/images/guides/move-content-into-html.png"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/guides/move-content-into-html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is client-side rendering?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The server sends a nearly empty HTML document, and JavaScript builds the page inside the visitor's browser. A person sees the finished page. A machine reading the document as delivered sees the empty scaffolding."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Google read JavaScript-rendered pages?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually, eventually. Google runs a rendering step that executes JavaScript, but it happens on a delay and a budget. AI engines mostly don't wait: they read the raw HTML and move on. A client-rendered site can rank on Google and still be invisible to the machines answering buyer questions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I check if my content is in the HTML?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open your site, right-click, choose View Page Source, and search for a sentence from the middle of your page. If your own words aren't in the document, machines reading the raw HTML aren't seeing them either. The whole check takes ten seconds."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to rebuild my site to fix this?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually not. Most frameworks that render client-side also support server-side rendering or static generation — often it's a build setting, not a rebuild. Prerendering services are a middle path. And sometimes the right move is smaller still: put the few pages that earn buyers into plain HTML and let the app stay an app."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://shanegring.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Move the content into the HTML",
+     "item": "https://shanegring.com/guides/move-content-into-html"
+    }
+   ]
+  }
+ ]
+}

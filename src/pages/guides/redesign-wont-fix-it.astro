@@ -1,0 +1,228 @@
+---
+import GuideLayout from '../../components/ported/guides/GuideLayout.astro';
+import ld from '../../data/jsonld-guides-redesign-wont-fix-it.json';
+---
+<GuideLayout
+  title={"Thinking about a website redesign? Read this first. | Shane Gring"}
+  description={"Most website redesigns repaint a brochure that was already failing. The alternative is rebuilding the site as an operating surface: machine-readable, runnable by your team, and built to compound. How to tell which one you need."}
+  canonical={"https://shanegring.com/guides/redesign-wont-fix-it"}
+  ogType={"article"}
+  ogTitle={"Thinking about a website redesign? Read this first."}
+  ogDescription={"Most redesigns repaint a brochure that was already failing. The alternative is rebuilding the site as an operating surface. How to tell which one you need."}
+  twitterTitle={"Thinking about a website redesign? Read this first."}
+  twitterDescription={"Most redesigns repaint a brochure that was already failing. The alternative is rebuilding the site as an operating surface. How to tell which one you need."}
+  ogImage={"https://shanegring.com/images/guides/redesign-wont-fix-it.png"}
+  ogImageAlt={"A crane lowering a bright new facade panel onto a building whose old crooked timber frame is still visible behind the scaffolding"}
+  ogImageWidth={"1456"}
+  ogImageHeight={"816"}
+  twitterImageAlt={"A crane lowering a bright new facade panel onto a building whose old crooked timber frame is still visible behind the scaffolding"}
+  jsonLd={ld}
+>
+<article>
+  <section class="om-hero">
+    <div class="container">
+      <a href="/guides/" class="cs-back"><span class="btn-arrow">&larr;</span> All guides</a>
+
+      <span class="section-eyebrow">Guide &middot; feeds The Site</span>
+      <h1 class="cs-hook">A redesign won't fix it. You probably don't have a design problem.</h1>
+
+      <p class="om-lede">
+        Every few years the same ritual: the site feels stale, an agency
+        gets hired, three months and a healthy invoice later the site is
+        beautiful — and six months after that it's failing in exactly
+        the old ways. Before you run the ritual again, it's worth asking
+        what actually failed last time. It usually wasn't the design.
+      </p>
+
+      <img class="om-hero-img" src="/images/guides/redesign-wont-fix-it.png" alt="A crane lowering a bright new facade panel onto a building whose old crooked timber frame is still visible behind the scaffolding" width="1456" height="816" loading="lazy">
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">The redesign trap</h2>
+
+      <p>
+        A redesign changes how the site looks. <strong>It rarely changes what
+        the site says</strong>, and it almost never changes what the site can
+        do. If your real problems are a stale story and a structure
+        machines can't read — and for most founder-led firms they are —
+        a redesign gives the stale story new typography and the
+        unreadable structure new colors.
+      </p>
+      <p>
+        There's a tell you can check right now: pull up the proposal
+        from your last redesign. Count how many line items are about how
+        the site looks, and how many are about what it says, what
+        machines can read from it, and who on your team can change it
+        without a developer. Most proposals are 90% the first category.
+        That ratio is the trap.
+      </p>
+      <p>
+        <strong>The brochure was the problem. A prettier brochure is not
+        the answer.</strong>
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">What a website is now</h2>
+
+      <p>
+        The brochure model made sense when a website's job was to
+        impress a visitor who already found you. That job still exists,
+        but it's no longer the main one. Your site is now read by more
+        machines than people: search crawlers, AI engines answering your
+        buyers' questions, tools your prospects run before they ever
+        email you. And it's the natural home of things that used to
+        live in your head and your inbox — your offers, your prices,
+        your process, your standards.
+      </p>
+      <p>
+        Built for that reality, a website stops being marketing
+        collateral and <strong>becomes an operating surface</strong>: the place where the
+        business states what it does, in a form both buyers and machines
+        can read, that your team can keep current without you. That's a
+        different artifact from a brochure, built differently:
+      </p>
+
+      <ul class="cs-bullets cs-bullets-rich">
+        <li>
+          <strong>Componentized, not page-painted.</strong> Offers,
+          proof, prices, and FAQs live as structured pieces that can be
+          assembled into new pages fast. A landing page for a new
+          campaign takes hours, not a project.
+        </li>
+        <li>
+          <strong>Structured data on every page.</strong> Machines are
+          told what the business is, what it sells, and what it costs —
+          not left to infer it. This is the difference between being
+          cited by AI engines and being guessed about.
+        </li>
+        <li>
+          <strong>A content system your team runs.</strong> Publishing
+          doesn't route through a developer or through you. The person
+          who knows the update makes the update.
+        </li>
+        <li>
+          <strong>Documentation as a deliverable.</strong> The build
+          isn't finished when the site launches. It's finished when your
+          team can run it — which means the how is written down and
+          handed over, not retained as the builder's leverage.
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">When a redesign IS enough</h2>
+
+      <p>
+        Honesty matters here: <strong>sometimes new paint is the right spend</strong>. If
+        the story on your site is current, machines can read it, your
+        team can update it, and it simply looks five years old — hire a
+        designer, skip the rebuild, and don't let anyone talk you into
+        more. A visual refresh on sound structure is cheap and fast.
+      </p>
+      <p>
+        The test is what failed. Run the checks in
+        <a href="/guides/why-your-website-isnt-bringing-in-clients">why
+        your website isn't bringing in clients</a>. If the story and the
+        structure pass and only the aesthetics fail, redesign. If the
+        story or the structure fails, no amount of design will move the
+        numbers, because the numbers were never about design.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">Why the build has to start from the operating logic</h2>
+
+      <p>
+        Here's the step most rebuilds skip, and it's the one that
+        decides everything: the site can only carry the business's
+        operating logic if someone extracted that logic first. An agency
+        can't extract it — they'd have to interview you for months and
+        they're not scoped to. So they work from your old site and a
+        kickoff call, which is how the new site ends up a better-looking
+        copy of the old one.
+      </p>
+      <p>
+        This is why every build I do starts from an
+        <a href="/map">Map</a> — three working
+        sessions that get how the business actually runs on paper before
+        anything gets built. The Map produces the structure; the build
+        makes it real. Scoped that way, the build can be fixed-price,
+        because the unknowns were resolved before the first line of
+        code. No exceptions to this, including for clients who arrive
+        ready to build: unmapped builds are how the industry produces
+        expensive brochures.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">The economics, honestly</h2>
+
+      <p>
+        A mid-market agency redesign for a services firm runs $30,000 to
+        $80,000 once you count the strategy phase, and <strong>it depreciates
+        like a car</strong>: the day it launches is the best it will ever be,
+        because nothing about the build changed who can update it or
+        what machines can read. Three years later you're back at the
+        same table buying the same project.
+      </p>
+      <p>
+        An operating surface costs comparable money up front —
+        in my practice a fixed price, scoped from the Map — and the
+        economics run the other way. Every new page inherits the
+        structure, so the cost of the next landing page falls from a
+        project to an afternoon. Your team publishes without a
+        developer, so the update backlog stops accruing. The structured
+        data compounds as engines re-crawl. And because
+        documentation is a deliverable, you own the thing outright —
+        no builder dependency priced into every future change.
+      </p>
+      <p>
+        Whichever way you buy, put these questions to any builder:
+        Who can create a new page after launch, and what does it cost?
+        What exactly will machines be told about the business, page by
+        page? What gets handed over in writing? A builder with good
+        answers is safe to hire at any price. A builder without them is
+        expensive at any price.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section om-investment">
+    <div class="container">
+      <h2 class="cs-section-title">The Site: the rebuild, done as an operator</h2>
+
+      <p class="guide-cta-line">
+        <strong>Your website replaced with a componentized,
+        machine-readable operating surface.</strong> Structured data on
+        every page, a content system your team runs, documentation as a
+        deliverable, a 90-minute handoff. Fixed price, scoped from the
+        Map. Core build 6–8 weeks, Full build 8–12 weeks.
+        First <a href="/autopilot">Autopilot</a> month included.
+      </p>
+
+      <a class="btn-primary" href="/site">
+        About the Site <span class="btn-arrow">&rarr;</span>
+      </a>
+
+      <p>
+        Start where you are: the free <a href="/scan">Scan</a> shows
+        what machines read on your site today; the
+        <a href="/read">Read</a> ($450) is the operator's diagnosis; the
+        <a href="/map">Map</a> ($1,999) produces the
+        build plan. Each credits into the next.
+      </p>
+    </div>
+  </section>
+  </article>
+</GuideLayout>

@@ -1,0 +1,5 @@
+---
+interface Props { small?: boolean; class?: string; }
+const { small = false, class: cls = '' } = Astro.props;
+---
+<p class:list={['eyebrow', small && 'eyebrow--sm', cls]}><slot /></p>

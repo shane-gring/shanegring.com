@@ -1,0 +1,99 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Service",
+   "@id": "https://shanegring.com/install#service",
+   "name": "The Install",
+   "serviceType": "AI tooling setup and training day",
+   "provider": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Founder-led and expert-led businesses"
+   },
+   "description": "A full working day, in person at the client's own location with travel included in the price, that ends with Claude Code installed and authenticated on your own machine, your website's source code in a GitHub repository you own, Claude connected to that repository, one change you wrote and shipped yourself, and one agent built and running on a real task. Includes a 30-minute prep call, written handover notes, and two weeks of email follow-up. Credits in full toward the Map.",
+   "offers": {
+    "@type": "Offer",
+    "name": "The Install",
+    "price": "5000",
+    "priceCurrency": "USD",
+    "url": "https://shanegring.com/install"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/install#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need to know how to code?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. You need to be able to follow instructions and not panic at a terminal window. If a terminal is genuinely off the table, we use the desktop app and the day works the same."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if my site is on Squarespace or Wix?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Then the GitHub step looks different. We export what's exportable and set up the repository around it, or we stage a static version. We work this out on the prep call, not on the day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I bring my team?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Two people maximum, and one of them drives the keyboard the entire day. Three or more turns it into a demo, and demos don't stick."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is one day really enough?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For these five things, yes, if the prep is done. That's the whole reason the requirements checklist has teeth."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens after the Install?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Two weeks of email support. Then either you're running on your own, or you move onto the Autopilot on the site you have, or you book another day."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Work with me",
+     "item": "https://shanegring.com/work-with-me"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "The Install",
+     "item": "https://shanegring.com/install"
+    }
+   ]
+  }
+ ]
+}

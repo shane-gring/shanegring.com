@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../components/ported/products/offers/offer-base.css';
+import '../components/ported/products/offers/read-intake.css';
+---
+<BaseLayout
+  title="Your Read: five questions to start | Shane Gring"
+  description="Answer five questions so Shane can start your Read. Video and memo within 2 business days."
+  canonical="https://shanegring.com/read-intake"
+  canvas="approach"
+  robots="noindex, nofollow"
+>
+  <div class="offer offer-intake">
+<div class="offer-main">
+  <section class="om-hero">
+    <div class="container">
+      <img class="offer-mark" src="/images/icons/read.png" alt="" width="48" height="48" aria-hidden="true">
+      <span class="section-eyebrow">The Read</span>
+      <h1 class="cs-hook">Order received. Ten minutes of your time, then I take it from here.</h1>
+
+      <p class="om-lede">
+        Answer the five questions below and you're done. Your answers
+        are what the Read is built from, so the more plainly you write,
+        the sharper it gets. Watch for the video and memo in your inbox
+        within 2 business days of sending this.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+
+      <div class="contact-sent" id="intake-sent" role="status">
+        <strong>Got it.</strong> Your answers just landed in my inbox,
+        and your Read is officially underway. Video and memo within
+        2 business days. Nothing else is needed from you.
+      </div>
+
+      
+      <iframe data-tally-src="https://tally.so/embed/XxPXPO?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1&page=read-intake"
+        loading="lazy" width="100%" height="900" frameborder="0" marginheight="0" marginwidth="0"
+        title="Read intake questions"></iframe>
+      <script is:inline async src="https://tally.so/widgets/embed.js"></script>
+
+      <p class="contact-or">Questions? Reply to your receipt email; it reaches me directly.</p>
+    </div>
+  </section>
+</div>
+  </div>
+</BaseLayout>

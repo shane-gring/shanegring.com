@@ -1,0 +1,19 @@
+{
+ "title": "Page not found | Shane Gring",
+ "description": "That page doesn't exist. Head back to the homepage, browse the guides, or see how to work with Shane.",
+ "canonical": null,
+ "ogType": "website",
+ "ogTitle": "Page not found | Shane Gring",
+ "ogDescription": "That page doesn't exist. Head back to the homepage or browse the guides.",
+ "twitterCard": null,
+ "twitterTitle": null,
+ "twitterDescription": null,
+ "ogImage": "https://shanegring.com/og-social.png",
+ "keywords": null,
+ "noindex": true,
+ "extraHead": [],
+ "jsonLd": [],
+ "scripts": [
+  "\n(function () {\n  // Echo the path the visitor actually asked for. textContent only — never markup.\n  var pathEl = document.querySelector('.nf-path');\n  var p = window.location.pathname;\n  if (pathEl && p && p !== '/404' && p !== '/404.html') pathEl.textContent = p;\n\n  var cloud = document.querySelector('.nf-scene');\n  var msg = document.querySelector('.nf-zap-msg');\n  if (!cloud || !msg) return;\n  var lines = [\n    '⚡ Nope. Still no page.',\n    '⚡ Zapping it twice doesn’t help.',\n    '⚡ It’s a cloud. It’s used to this.',\n    'That’s enough lightning. The links below all work.'\n  ];\n  var zaps = 0;\n  var timer = null;\n  cloud.addEventListener('click', function () {\n    cloud.classList.remove('nf-zap');\n    void cloud.offsetWidth;\n    cloud.classList.add('nf-zap');\n    clearTimeout(timer);\n    timer = setTimeout(function () { cloud.classList.remove('nf-zap'); }, 650);\n    msg.textContent = lines[Math.min(zaps, lines.length - 1)];\n    zaps++;\n  });\n})();\n"
+ ]
+}

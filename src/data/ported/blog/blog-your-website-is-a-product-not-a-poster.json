@@ -1,0 +1,70 @@
+{
+ "title": "Your website is a product, not a poster | Shane Gring",
+ "description": "Certification websites need to think about what they do, not how they look.",
+ "canonical": "https://shanegring.com/blog/your-website-is-a-product-not-a-poster",
+ "ogType": "article",
+ "ogTitle": "Your website is a product, not a poster",
+ "ogDescription": "Certification websites need to think about what they do, not how they look.",
+ "twitterCard": "summary_large_image",
+ "twitterTitle": "Your website is a product, not a poster",
+ "twitterDescription": "Certification websites need to think about what they do, not how they look.",
+ "ogImage": "https://shanegring.com/images/blog/your-website-is-a-product-not-a-poster.png",
+ "keywords": null,
+ "noindex": false,
+ "extraHead": [
+  "<meta property=\"article:published_time\" content=\"2025-11-12\">",
+  "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"Seeking Certainty\" href=\"/blog/feed.xml\">"
+ ],
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "NewsArticle",
+     "@id": "https://shanegring.com/blog/your-website-is-a-product-not-a-poster#article",
+     "headline": "Your website is a product, not a poster",
+     "description": "Certification websites need to think about what they do, not how they look.",
+     "author": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "publisher": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "datePublished": "2025-11-12",
+     "dateModified": "2025-11-12",
+     "mainEntityOfPage": "https://shanegring.com/blog/your-website-is-a-product-not-a-poster",
+     "image": "https://shanegring.com/images/blog/your-website-is-a-product-not-a-poster.png",
+     "isPartOf": {
+      "@type": "Blog",
+      "@id": "https://shanegring.com/blog/#blog",
+      "name": "Seeking Certainty"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://shanegring.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Newsletter",
+       "item": "https://shanegring.com/blog/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Your website is a product, not a poster",
+       "item": "https://shanegring.com/blog/your-website-is-a-product-not-a-poster"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scripts": []
+}

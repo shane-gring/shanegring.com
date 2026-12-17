@@ -1,0 +1,70 @@
+{
+ "title": "You've read about AI | Shane Gring",
+ "description": "But the setup is still waiting.",
+ "canonical": "https://shanegring.com/blog/you-ve-read-about-ai",
+ "ogType": "article",
+ "ogTitle": "You've read about AI",
+ "ogDescription": "But the setup is still waiting.",
+ "twitterCard": "summary_large_image",
+ "twitterTitle": "You've read about AI",
+ "twitterDescription": "But the setup is still waiting.",
+ "ogImage": "https://shanegring.com/og-social.png",
+ "keywords": null,
+ "noindex": false,
+ "extraHead": [
+  "<meta property=\"article:published_time\" content=\"2026-10-13\">",
+  "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"Seeking Certainty\" href=\"/blog/feed.xml\">"
+ ],
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "NewsArticle",
+     "@id": "https://shanegring.com/blog/you-ve-read-about-ai#article",
+     "headline": "You've read about AI",
+     "description": "But the setup is still waiting.",
+     "author": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "publisher": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "datePublished": "2026-10-13",
+     "dateModified": "2026-10-13",
+     "mainEntityOfPage": "https://shanegring.com/blog/you-ve-read-about-ai",
+     "image": "https://shanegring.com/og-social.png",
+     "isPartOf": {
+      "@type": "Blog",
+      "@id": "https://shanegring.com/blog/#blog",
+      "name": "Seeking Certainty"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://shanegring.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Newsletter",
+       "item": "https://shanegring.com/blog/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "You've read about AI",
+       "item": "https://shanegring.com/blog/you-ve-read-about-ai"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scripts": []
+}

@@ -1,0 +1,141 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shanegring.com/operations-consulting#webpage",
+   "url": "https://shanegring.com/operations-consulting",
+   "name": "Business Operations Consultant for Growing Businesses",
+   "description": "What a business operations consultant does, how a business process consultant differs from a business systems consultant, what business process automation covers, who it's for, and how it differs from a fractional COO and AI operations.",
+   "isPartOf": {
+    "@id": "https://shanegring.com/#website"
+   },
+   "about": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "primaryImageOfPage": "https://shanegring.com/og-social.png",
+   "inLanguage": "en-US",
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".cs-hook",
+     ".ops-definition"
+    ]
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://shanegring.com/operations-consulting#service",
+   "name": "Business operations consulting",
+   "alternateName": [
+    "Business operations consultant",
+    "Business process consultant",
+    "Business systems consultant",
+    "Business process automation consultant",
+    "Small business operations consultant"
+   ],
+   "serviceType": "Business operations consulting",
+   "provider": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Founder-led and expert-led small businesses, roughly $500K–$10M in revenue"
+   },
+   "description": "Operations consulting for a growing business: mapping how the work actually gets done, building the process and systems that let it run without the owner in the room, and automating the repeated parts that no longer need a person. Sold through Shane Gring's existing published offers rather than as a separate package: the free Scan, the Read, the Session, the Map, the Site, the Autopilot, and the Seat.",
+   "offers": [
+    {
+     "@id": "https://shanegring.com/read#service"
+    },
+    {
+     "@id": "https://shanegring.com/session#service"
+    },
+    {
+     "@id": "https://shanegring.com/#map"
+    },
+    {
+     "@id": "https://shanegring.com/site#service"
+    },
+    {
+     "@id": "https://shanegring.com/autopilot#service"
+    },
+    {
+     "@id": "https://shanegring.com/seat#service"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/operations-consulting#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does a business operations consultant do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A business operations consultant maps how a business actually runs, builds the process and systems that let it run without the owner in the room, and hands over the documentation and tools so the team can keep running it. The test of the work is whether it still holds a month after the consultant leaves."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What's the difference between a business process consultant and a business systems consultant?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A business process consultant maps and improves how work moves — the steps, the handoffs, the decisions. A business systems consultant builds or chooses the tools and structure those steps run on. In practice the two are rarely separable: a process without a system to run it drifts, and a system built before the process is mapped automates the wrong thing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is business process automation consulting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Finding the repeated steps in a mapped process that software can now do reliably, and building that automation on tools and accounts the business owns. It only works once the process itself is written down — automating a process nobody has documented just makes the undocumented version run faster."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a small business operations consultant different from one for a larger company?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The work is the same; the dose is smaller. A small business operations consultant maps fewer processes, touches fewer systems, and usually works directly with the owner rather than a layer of managers. The clean fit here is a founder-led business roughly $500K to $10M in revenue."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is this different from hiring a fractional COO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Operations consulting maps and builds the process and systems; a fractional COO also takes an ongoing seat on the leadership team to run them. If you'd rather hand the problems to someone than map them first, that's the Fix."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Work with me",
+     "item": "https://shanegring.com/work-with-me"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Operations consulting",
+     "item": "https://shanegring.com/operations-consulting"
+    }
+   ]
+  }
+ ]
+}

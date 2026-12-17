@@ -1,0 +1,128 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shanegring.com/ai-operations#webpage",
+   "url": "https://shanegring.com/ai-operations",
+   "name": "AI Consultant for Small Business: Automation You Can Run Yourself",
+   "description": "What an AI consultant for a small business should do, what to automate and what to leave alone, how a one-person practice compares to the large AI consulting firms, and which of Shane Gring's published offers to start with.",
+   "isPartOf": {
+    "@id": "https://shanegring.com/#website"
+   },
+   "about": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "primaryImageOfPage": "https://shanegring.com/og-social.png",
+   "inLanguage": "en-US",
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".cs-hook",
+     ".aiops-definition"
+    ]
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://shanegring.com/ai-operations#service",
+   "name": "AI operations for small businesses",
+   "alternateName": [
+    "AI consultant for small business",
+    "AI automation consultant",
+    "AI implementation consultant"
+   ],
+   "serviceType": "AI automation and implementation consulting",
+   "provider": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Founder-led and expert-led small businesses"
+   },
+   "description": "AI automation and implementation for small businesses, done by one operator: find the repeated work worth handing to software, build it on accounts and code the business owns, and teach the team to run and change it. Sold through Shane Gring's existing published offers rather than as a separate package: the free Scan, the Read, the Session, the Install, the Autopilot, and the Seat.",
+   "offers": [
+    {
+     "@id": "https://shanegring.com/read#service"
+    },
+    {
+     "@id": "https://shanegring.com/session#service"
+    },
+    {
+     "@id": "https://shanegring.com/install#service"
+    },
+    {
+     "@id": "https://shanegring.com/autopilot#service"
+    },
+    {
+     "@id": "https://shanegring.com/seat#service"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/ai-operations#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does an AI consultant for a small business do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Finds the repeated work in the business that software can do, builds it on tools and accounts the business owns, and teaches the people there to run and change it. The test of the work is whether it keeps running after the consultant leaves."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does it cost to work with Shane Gring on AI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no separate AI package. The work runs through the published offers: the Scan is free, the Read is $450, the Session is $250, the Install is $5,000 for one full day in person, the Autopilot is from $899 a month, and the Fix is $8,000 a month, month to month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should a small business hire a big AI consulting firm or a solo consultant?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A firm makes sense when you need a team at once, many locations or systems, formal procurement, or cover when one person is out. A solo consultant makes sense when the business is small enough that one person can hold the whole picture, and you want the person who sells the work to be the person who does it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to know how to code?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The Install is built for people who have never used a terminal. If a terminal is off the table, the desktop app does the same job."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Work with me",
+     "item": "https://shanegring.com/work-with-me"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI operations",
+     "item": "https://shanegring.com/ai-operations"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://shanegring.com/guides/your-website-was-true-at-launch#article",
+   "headline": "Your website was true the day it launched. Then the business moved.",
+   "description": "Websites don't break, they drift. Why maintenance retainers don't stop it, what a monthly operating rhythm looks like, and how to run one with your own team.",
+   "author": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "publisher": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "datePublished": "2026-07-15",
+   "dateModified": "2026-07-22",
+   "mainEntityOfPage": "https://shanegring.com/guides/your-website-was-true-at-launch",
+   "image": "https://shanegring.com/images/guides/your-website-was-true-at-launch.png"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/guides/your-website-was-true-at-launch#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Who should keep our website up to date?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Someone with three things: the authority to know what changed in the business, the skill to change the site, and a standing rhythm that makes the update happen without a request. In most firms nobody holds all three — content people can't touch structure, developers don't know what changed, and the founder has no rhythm. That's why sites drift."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why isn't our maintenance retainer keeping the site current?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because retainers are reactive: they respond to tickets. Drift doesn't file tickets. Nobody notices the services page describing last year's offer, so nobody requests the fix, so the retainer maintains software while the story rots. Keeping a site true requires someone whose job is to notice, not just to respond."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the Autopilot?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A monthly operating rhythm for businesses running on a site we built: a 45-minute monthly review, the site updated to match what changed in the business, search and AI visibility watched with fixes shipped rather than listed, and one new asset built every month. Starts at $899/month on the site you already have,  Cancel any time with thirty days notice."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://shanegring.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Your website was true at launch",
+     "item": "https://shanegring.com/guides/your-website-was-true-at-launch"
+    }
+   ]
+  }
+ ]
+}

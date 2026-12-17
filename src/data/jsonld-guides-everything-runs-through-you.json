@@ -1,0 +1,74 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://shanegring.com/guides/everything-runs-through-you#article",
+   "headline": "Everything in your business still runs through you. Here's how that ends.",
+   "description": "When every decision routes through the founder, the problem is that the operating logic lives in one head. What to extract, what documentation misses, and where to start.",
+   "author": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "publisher": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "datePublished": "2026-07-15",
+   "dateModified": "2026-07-22",
+   "mainEntityOfPage": "https://shanegring.com/guides/everything-runs-through-you",
+   "image": "https://shanegring.com/images/guides/everything-runs-through-you.png"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/guides/everything-runs-through-you#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why does everything in my business go through me?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because the operating logic of the business — the judgment behind decisions, not just the steps — still lives in your head. Your team routes things to you not from laziness but because you're the only place the answers exist. Until the logic is externalized into systems others can run, delegation just creates more review work for you."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why don't our SOPs get used?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most SOPs document steps, not judgment. The moment a case deviates from the script — which is most real cases — the person holding the SOP still has to ask the founder. Useful documentation captures the decision rules: what matters, what trades off against what, what good looks like, when to escalate."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the Map?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Three 90-minute working meetings over three weeks that extract the operating logic of your business into a written Operating Memo — how the work actually gets done, the judgment behind it, and what should become systems, roles, or automation. $1,999, and it credits in full toward a build within 60 days."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://shanegring.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Everything runs through you",
+     "item": "https://shanegring.com/guides/everything-runs-through-you"
+    }
+   ]
+  }
+ ]
+}

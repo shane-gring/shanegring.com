@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import H1 from '../components/H1.astro';
+import Eyebrow from '../components/Eyebrow.astro';
+import Section from '../components/Section.astro';
+import TwoCol from '../components/TwoCol.astro';
+import Card from '../components/Card.astro';
+import ld from '../data/jsonld-approach.json';
+
+const steps = [
+  ['01', 'Map what you run on', 'Every system, file and habit, including the ones nobody wrote down.'],
+  ['02', 'Ask the right questions', 'They surface what will break in the move before it breaks.'],
+  ['03', 'Make the call', "Weigh the options on their merits and decide, so the work doesn't stall."],
+  ['04', 'Build it and move it', 'Your site, your internal tools and the data between them.'],
+  ['05', 'Hand it over', 'Your team runs it from here, and I step out.'],
+];
+const principles = [
+  ['From your operating logic, not a theme', 'The site holds the real thing, so it stays true as the business moves.'],
+  ['Found by machines because the substance is there', 'Search and AI engines quote you because the content is real and structured.'],
+  ['A surface you build on', 'Componentized enough to spin up pages and variations fast.'],
+  ['Yours to run', 'I move the operating layer out of a few heads and hand it to your team.'],
+];
+---
+<BaseLayout
+  title="My approach: A website you run the business from | Shane Gring"
+  description="Most companies build a website to be looked at. I build it to be run from: the place the business actually runs, where the operating layer becomes public and proves it left people's heads."
+  canonical="https://shanegring.com/approach"
+  canvas="approach"
+  ogTitle="My approach: A website you run the business from"
+  twitterDescription="Most companies build a website to be looked at. I build it to be run from: the place the business actually runs from."
+  ogImage="https://shanegring.com/images/approach-station.png"
+  jsonLd={ld}
+>
+  <Section class="hero">
+    <div class="hero__stack">
+      <Eyebrow>My approach</Eyebrow>
+      <H1 pre="Every project is the " u="same" post=" move." />
+      <p class="lede hero__lede">Your business runs on a website, a CRM, a stack of spreadsheets, a report someone builds by hand. At some point it stops keeping up. I move it onto a system that fits and set your team up to run it.</p>
+    </div>
+  </Section>
+
+  <Section>
+    <div class="stack" style="gap:64px">
+      <TwoCol wide eyebrow="How I work" title="I won't walk in with the answer.">
+        <p class="body-xl">Sometimes there isn't a clean one, and you don't know it yet either. I bring the reps to ask the right questions and the technical depth to make the call, so you get there sooner and spend less.</p>
+      </TwoCol>
+      <ol class="step-grid" style="list-style:none;margin:0;padding:0">
+        {steps.map(([n, t, b]) => (
+          <li class="step"><p class="step__n">{n}</p><h3 class="step__title">{t}</h3><p class="body-sm">{b}</p></li>
+        ))}
+      </ol>
+      <dl class="terms" style="margin:0">
+        <div><dt>Length</dt><dd>Three to six months</dd></div>
+        <div><dt>Who does the work</dt><dd>Me, with specialists where a piece needs one</dd></div>
+        <div><dt>Scope and price</dt><dd>Set together on the first call</dd></div>
+      </dl>
+    </div>
+  </Section>
+
+  <Section>
+    <div class="stack" style="gap:72px">
+      <TwoCol eyebrow="Looked at vs. run from" title="Most companies build a website to be looked at. I build it to be run from.">
+        <p class="body-lg">A brochure points at the business from the outside. Then the business keeps moving and the site doesn't. Inside a year it describes a company that no longer exists.</p>
+        <p class="body-lg" style="margin-top:20px">When the site holds the real thing, sales points to it, new hires onboard off it, and the team aligns to one version instead of seven.</p>
+      </TwoCol>
+      <div class="ba-cards">
+        <Card class="ba-card"><Eyebrow>Before</Eyebrow><p class="ba-card__t">Looked at</p><p class="body-lg">The site sits off to the side. The work is scattered.</p></Card>
+        <Card class="ba-card"><Eyebrow>After</Eyebrow><p class="ba-card__t">Run from</p><p class="body-lg">The website is at the center and everything runs from it.</p></Card>
+      </div>
+    </div>
+  </Section>
+
+  <Section>
+    <TwoCol eyebrow="How I'd approach it" title="Software automates the jobs. I'd start underneath them." flush>
+      {principles.map(([t, b]) => (
+        <div class="principle"><h3 class="item-title">{t}</h3><p class="body-md">{b}</p></div>
+      ))}
+    </TwoCol>
+  </Section>
+</BaseLayout>
+
+<style>
+  .ba-cards { display: flex; gap: 56px; padding-right: 8px; }
+  :global(.ba-card) { flex: 1 1 0; display: flex; flex-direction: column; gap: 14px; }
+  .ba-card__t { margin: 0; font-size: 32px; line-height: 38px; font-weight: 600; letter-spacing: -.025em; color: var(--color-ink); }
+  .principle { display: flex; flex-direction: column; gap: 6px; padding-block: 26px; }
+  @media (max-width: 1023px) { .ba-cards { flex-direction: column; gap: 20px; padding-right: 0; } }
+</style>

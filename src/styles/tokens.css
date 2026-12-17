@@ -1,0 +1,52 @@
+/* Design tokens: single source of truth. Values come from the Paper file
+   (01M91RJSYHHCRYNQBXZA9BH4EG, page p-2-0). Do not hard-code these elsewhere. */
+@theme {
+  --font-sans: "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-hand: "Caveat Brush", system-ui, sans-serif;
+
+  --color-ink: #111111;
+  --color-ink-2: #404040;
+  --color-ink-3: #707070;
+  --color-nav: #555555;
+  --color-rust: #b0433b;
+  --color-line: #e5e5e5;
+  --color-night: #13232f;
+  --color-dusk: #1d2c41;
+  --color-placeholder: #8a8a8a;
+
+  --radius-btn: 8px;
+  --radius-card: 14px;
+}
+
+:root {
+  /* Layout */
+  --gutter: 16px;
+  --content-max: 1200px;
+  --frame-max: 1440px;
+
+  /* Surfaces */
+  --card-bg: rgba(255, 255, 255, 0.72);
+  --card-bg-strong: rgba(255, 255, 255, 0.94);
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 18px 40px -22px rgba(0, 0, 0, 0.18);
+  --card-shadow-lg: 0 2px 4px rgba(0, 0, 0, 0.06), 0 22px 50px -24px rgba(0, 0, 0, 0.32);
+
+  /* Grid texture, 32px, laid over every canvas */
+  --grid-texture:
+    linear-gradient(rgba(0, 0, 0, 0.027) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(90deg, rgba(0, 0, 0, 0.027) 1px, transparent 1px) 0 0 / 32px 32px;
+
+  /* Page canvases: light morning -> warm afternoon -> dusk, ending at --color-dusk
+     where the footer starts. Percent stops (from the Paper px stops) so any page
+     height works. Pick one with <BaseLayout canvas="..."> */
+  --canvas-home: linear-gradient(to bottom, #d9e7f2 0, #eaf1f7 9.17%, #f8fafc 19.61%, #fffbf6 31.32%, #fdf3e9 42.78%, #faeadd 54.24%, #f6e2d6 64.68%, #efdbd3 72.83%, #e5d7d4 78.69%, #d6d2d6 82%, #c4c5ce 84.03%, #98a2b5 86.58%, #6c7a92 89.13%, #4a5a73 92.18%, #33435b 95.75%, #1d2c41 100%);
+  --canvas-approach: linear-gradient(to bottom, #d9e7f2 0, #eaf1f7 9.28%, #f8fafc 19.8%, #fffbf6 31.63%, #fdf3e9 43.19%, #faeadd 54.83%, #f6e2d6 65.35%, #efdbd3 73.59%, #e5d7d4 79.28%, #d6d2d6 82.5%, #c4c5ce 84.48%, #98a2b5 86.96%, #6c7a92 89.43%, #4a5a73 92.4%, #33435b 95.87%, #1d2c41 100%);
+  --canvas-work: linear-gradient(to bottom, #d9e7f2 0, #eaf1f7 5.44%, #f8fafc 11.54%, #fffbf6 18.39%, #fdf3e9 25.17%, #faeadd 31.94%, #f6e2d6 38.05%, #efdbd3 42.81%, #e5d7d4 55.17%, #d6d2d6 62.1%, #c4c5ce 66.42%, #98a2b5 71.78%, #6c7a92 77.14%, #4a5a73 83.54%, #33435b 91.06%, #1d2c41 100%);
+  --canvas-about: linear-gradient(to bottom, #d9e7f2 0, #eaf1f7 7.07%, #f8fafc 14.14%, #fffbf6 24.03%, #fdf3e9 33.92%, #faeadd 42.42%, #f6e2d6 70.71%, #e5d7d4 73.11%, #c4c5ce 78.62%, #98a2b5 82.07%, #6c7a92 85.52%, #4a5a73 89.98%, #33435b 94.82%, #1d2c41 100%);
+  --canvas-contact: linear-gradient(to bottom, #d9e7f2 0, #eaf1f7 4.62%, #f8fafc 9.24%, #fffbf6 15.7%, #fdf3e9 22.17%, #faeadd 27.64%, #f6e2d6 46.11%, #e5d7d4 53.81%, #c4c5ce 59.97%, #98a2b5 65.36%, #6c7a92 70.75%, #4a5a73 78.44%, #33435b 88.45%, #1d2c41 100%);
+  /* Case studies: white hero zone, then percentages */
+  --canvas-case: linear-gradient(to bottom, #fff 0, #fff 750px, #fffbf6 27.48%, #fdf3e9 38.91%, #faeadd 50.45%, #f6e2d6 60.89%, #efdbd3 69.06%, #e5d7d4 75.7%, #d6d2d6 79.5%, #c4c5ce 81.83%, #98a2b5 84.71%, #6c7a92 87.62%, #4a5a73 91.08%, #33435b 95.13%, #1d2c41 100%);
+}
+
+@media (min-width: 640px) {
+  :root { --gutter: clamp(32px, 8.333vw, 120px); }
+}

@@ -33,12 +33,12 @@ const DRY_RUN = args.includes('--dry-run');
 
 function findKey() {
   // The key file is named for its own contents: <key>.txt containing <key>.
-  const file = readdirSync(ROOT).find((f) => /^[0-9a-f]{8,128}\.txt$/.test(f));
+  const file = readdirSync(resolve(ROOT, 'public')).find((f) => /^[0-9a-f]{8,128}\.txt$/.test(f));
   if (!file) {
-    console.error('No IndexNow key file at the repo root. Expected <key>.txt.');
+    console.error('No IndexNow key file at the public/. Expected <key>.txt.');
     process.exit(1);
   }
-  const key = readFileSync(resolve(ROOT, file), 'utf8').trim();
+  const key = readFileSync(resolve(ROOT, 'public', file), 'utf8').trim();
   if (file !== `${key}.txt`) {
     console.error(`Key file ${file} does not contain its own name — IndexNow will reject it.`);
     process.exit(1);
@@ -52,9 +52,11 @@ function findKey() {
  * Submitting the .html form would ask Bing to index a URL nothing points at.
  */
 function pathToUrl(file) {
-  if (!file.endsWith('.html')) return null;
+  // Pages live in src/pages/*.astro (Astro) or public/*.html (not yet ported).
+  const m = file.match(/^(?:src\/pages|public)\/(.+?)\.(?:astro|html)$/) || file.match(/^(.+?)\.html$/);
+  if (!m || /[\[\]]/.test(m[1])) return null; // dynamic routes are not single URLs
   if (isNoindex(file)) return null;
-  let p = file.replace(/index\.html$/, '').replace(/\.html$/, '');
+  let p = m[1].replace(/(^|\/)index$/, '$1');
   return `${SITE}/${p}`.replace(/([^:])\/\/+/g, '$1/');
 }
 

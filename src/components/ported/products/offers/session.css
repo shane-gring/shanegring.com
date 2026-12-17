@@ -1,0 +1,4 @@
+/* /session: working-session offer. Cards, bullets and CTAs come from offer-base.css. */
+.offer-session .om-investment .btn-primary { font-size: 17px; padding: 18px 28px; }
+.offer-session .om-card .ws-price { margin: 0 0 12px !important; font-size: clamp(28px, 3.4vw, 36px); line-height: 1.2; font-weight: 600; letter-spacing: -.025em; color: var(--color-ink) !important; }
+.offer-session .ws-price-note { margin-left: 8px; font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--color-ink-3); vertical-align: middle; }

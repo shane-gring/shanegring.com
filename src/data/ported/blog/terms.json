@@ -1,0 +1,54 @@
+{
+ "title": "Terms | Shane Gring",
+ "description": "The plain-language terms for using shanegring.com: what the site is, how you may use it, whose content it is, and the limits on what it promises.",
+ "canonical": "https://shanegring.com/terms",
+ "ogType": "website",
+ "ogTitle": "Terms | Shane Gring",
+ "ogDescription": "The plain-language terms for using shanegring.com.",
+ "twitterCard": "summary_large_image",
+ "twitterTitle": "Terms | Shane Gring",
+ "twitterDescription": "The plain-language terms for using shanegring.com.",
+ "ogImage": "https://shanegring.com/og-social.png",
+ "keywords": null,
+ "noindex": false,
+ "extraHead": [],
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://shanegring.com/terms#webpage",
+     "url": "https://shanegring.com/terms",
+     "name": "Terms | Shane Gring",
+     "about": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "publisher": {
+      "@id": "https://shanegring.com/#practice"
+     },
+     "dateModified": "2026-08-27",
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Shane Gring",
+       "item": "https://shanegring.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Terms",
+       "item": "https://shanegring.com/terms"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scripts": []
+}

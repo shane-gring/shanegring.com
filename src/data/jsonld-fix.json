@@ -1,0 +1,121 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shanegring.com/fix#webpage",
+   "url": "https://shanegring.com/fix",
+   "name": "The Fix: I join your business and fix what's broken",
+   "description": "The Fix is a monthly engagement: Shane Gring works inside your business, finds the problems nobody has gotten to, and fixes them. $8,000 a month, month to month.",
+   "isPartOf": {
+    "@id": "https://shanegring.com/#website"
+   },
+   "about": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "primaryImageOfPage": "https://shanegring.com/og-social.png",
+   "inLanguage": "en-US"
+  },
+  {
+   "@type": "Service",
+   "@id": "https://shanegring.com/fix#service",
+   "name": "The Fix",
+   "serviceType": "Operations troubleshooting and repair",
+   "provider": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Founder-led and expert-led businesses with problems nobody on the team has the time or the skill to fix"
+   },
+   "description": "A monthly engagement where Shane Gring works inside a business, finds what is broken or stalled, and fixes it, starting with whatever costs the most. No spec required, no hours counted, no minimum term.",
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "The Fix",
+     "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "8000",
+      "priceCurrency": "USD",
+      "unitText": "month"
+     },
+     "description": "Month to month. No hours counted, no minimum.",
+     "url": "https://shanegring.com/fix"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/fix#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How many hours do I get with the Fix?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Fix doesn't sell hours. The $8,000 a month pays for problems getting found and fixed, however long each one takes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I don't know what's wrong?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That's the usual starting point. Finding the problem is part of the work."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I already know exactly what I want built?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Then you want contracting: you bring the spec and Shane builds it. That's quoted separately."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a minimum term?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The Fix runs month to month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happened to the Seat?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Fix replaced it. The Seat was a fractional COO a few days a month with a six-month minimum. The Fix has no schedule and no minimum."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Work with me",
+     "item": "https://shanegring.com/work-with-me"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "The Fix",
+     "item": "https://shanegring.com/fix"
+    }
+   ]
+  }
+ ]
+}

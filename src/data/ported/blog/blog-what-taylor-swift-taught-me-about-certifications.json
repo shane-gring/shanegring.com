@@ -1,0 +1,70 @@
+{
+ "title": "What Taylor Swift taught me about certifications | Shane Gring",
+ "description": "My wife's a Swiftie. The loyalty structure isn't that different from what we're building.",
+ "canonical": "https://shanegring.com/blog/what-taylor-swift-taught-me-about-certifications",
+ "ogType": "article",
+ "ogTitle": "What Taylor Swift taught me about certifications",
+ "ogDescription": "My wife's a Swiftie. The loyalty structure isn't that different from what we're building.",
+ "twitterCard": "summary_large_image",
+ "twitterTitle": "What Taylor Swift taught me about certifications",
+ "twitterDescription": "My wife's a Swiftie. The loyalty structure isn't that different from what we're building.",
+ "ogImage": "https://shanegring.com/images/blog/what-taylor-swift-taught-me-about-certifications.png",
+ "keywords": null,
+ "noindex": false,
+ "extraHead": [
+  "<meta property=\"article:published_time\" content=\"2025-12-17\">",
+  "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"Seeking Certainty\" href=\"/blog/feed.xml\">"
+ ],
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "NewsArticle",
+     "@id": "https://shanegring.com/blog/what-taylor-swift-taught-me-about-certifications#article",
+     "headline": "What Taylor Swift taught me about certifications",
+     "description": "My wife's a Swiftie. The loyalty structure isn't that different from what we're building.",
+     "author": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "publisher": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "datePublished": "2025-12-17",
+     "dateModified": "2025-12-17",
+     "mainEntityOfPage": "https://shanegring.com/blog/what-taylor-swift-taught-me-about-certifications",
+     "image": "https://shanegring.com/images/blog/what-taylor-swift-taught-me-about-certifications.png",
+     "isPartOf": {
+      "@type": "Blog",
+      "@id": "https://shanegring.com/blog/#blog",
+      "name": "Seeking Certainty"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://shanegring.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Newsletter",
+       "item": "https://shanegring.com/blog/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "What Taylor Swift taught me about certifications",
+       "item": "https://shanegring.com/blog/what-taylor-swift-taught-me-about-certifications"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scripts": []
+}

@@ -1,0 +1,136 @@
+---
+// "Live work" slideshow. Markup is server-rendered; behaviour is the vanilla-JS island below.
+// Slides: { src, url, label } x N. Works without JS (first slide + all thumbs visible).
+interface Props {
+  slides: { src: string; url: string; label: string }[];
+  eyebrow?: string;
+  heading?: string;
+}
+const { slides, eyebrow = 'Live work', heading = 'See it running.' } = Astro.props;
+const pad = (n: number) => String(n).padStart(2, '0');
+---
+<section class="section ss-section">
+  <div class="wrap">
+    <div class="ss" data-slideshow aria-roledescription="carousel" aria-label="Live work screenshots">
+      <div class="ss__head">
+        <div class="ss__title">
+          <p class="eyebrow">{eyebrow}</p>
+          <h2 class="h2">{heading}</h2>
+        </div>
+        <div class="ss__controls">
+          <p class="ss__counter" aria-live="polite"><span data-current>{pad(1)}</span> <span class="ss__total">/ {pad(slides.length)}</span></p>
+          <div class="ss__buttons">
+            <button type="button" class="ss__btn ss__btn--prev" data-prev aria-label="Previous screenshot">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" class="ss__btn ss__btn--next" data-next aria-label="Next screenshot">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ss__stage" tabindex="0" aria-label="Screenshot viewer. Use the left and right arrow keys to change slides.">
+        <div class="ss__chrome" aria-hidden="true">
+          <i></i><i></i><i></i>
+          <div class="ss__pillwrap"><span class="ss__pill" data-url>{slides[0].url}</span></div>
+          <span class="ss__chrome-pad"></span>
+        </div>
+        <div class="ss__shots">
+          {slides.map((s, i) => (
+            <img class:list={['ss__shot', i === 0 && 'is-active']} data-slide={i} src={s.src} alt={`${s.label} page screenshot (${s.url})`} width="1200" height="750" loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
+          ))}
+        </div>
+      </div>
+
+      <ul class="ss__thumbs">
+        {slides.map((s, i) => (
+          <li>
+            <button type="button" class:list={['ss__thumb', i === 0 && 'is-active']} data-thumb={i} aria-label={`Show ${s.label}`} aria-pressed={i === 0 ? 'true' : 'false'}>
+              <img src={s.src} alt="" width="374" height="234" loading="lazy" decoding="async" />
+              <span>{s.label}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+  .ss-section { padding-top: 0; }
+  .ss { display: flex; flex-direction: column; gap: 36px; max-width: 1200px; }
+  .ss__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
+  .ss__title { display: flex; flex-direction: column; gap: 16px; }
+  .ss__controls { display: flex; align-items: center; gap: 20px; flex-shrink: 0; }
+  .ss__counter { margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; letter-spacing: .04em; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+  .ss__total { color: #9a9aa0; }
+  .ss__buttons { display: flex; gap: 10px; }
+  .ss__btn { width: 48px; height: 48px; border-radius: 24px; border: 0; display: grid; place-items: center; cursor: pointer; }
+  .ss__btn--prev { background: #fff; color: #9a9aa0; box-shadow: 0 1px 2px rgba(0,0,0,.08), 0 0 0 1px rgba(0,0,0,.06); }
+  .ss__btn--prev:hover { color: var(--color-ink); }
+  .ss__btn--next { background: var(--color-ink); color: #fff; }
+  .ss__btn--next:hover { background: #2a2a2a; }
+
+  .ss__stage { background: #fff; border-radius: 16px; overflow: clip; box-shadow: 0 2px 4px rgba(0,0,0,.06), 0 30px 70px -30px rgba(0,0,0,.38); }
+  .ss__chrome { display: flex; align-items: center; gap: 8px; height: 44px; padding-inline: 18px; background: #f4f4f5; }
+  .ss__chrome i { width: 11px; height: 11px; border-radius: 6px; background: #d9d9dc; flex-shrink: 0; }
+  .ss__pillwrap { flex: 1; display: flex; justify-content: center; min-width: 0; }
+  .ss__pill { display: block; max-width: 100%; height: 26px; line-height: 26px; padding-inline: 16px; background: #fff; border-radius: 13px; font-size: 12px; color: var(--color-ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ss__chrome-pad { width: 49px; flex-shrink: 0; }
+  .ss__shots { position: relative; aspect-ratio: 16 / 10; background: #ececee; }
+  .ss__shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; opacity: 0; transition: opacity .2s ease; }
+  .ss__shot.is-active { opacity: 1; }
+
+  .ss__thumbs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
+  .ss__thumb { display: flex; flex-direction: column; gap: 10px; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; text-align: left; opacity: .55; transition: opacity .2s; font: inherit; }
+  .ss__thumb:hover { opacity: .85; }
+  .ss__thumb img { display: block; width: 100%; aspect-ratio: 187 / 117; object-fit: cover; object-position: top; background: #ececee; border-radius: 8px; }
+  .ss__thumb span { font-size: 12px; line-height: 16px; font-weight: 500; color: var(--color-ink-2); }
+  .ss__thumb.is-active { opacity: 1; }
+  .ss__thumb.is-active img { box-shadow: 0 0 0 2px var(--color-ink); }
+  .ss__thumb.is-active span { font-weight: 600; color: var(--color-ink); }
+
+  @media (max-width: 719px) {
+    .ss__head { flex-direction: column; align-items: flex-start; }
+    .ss__thumbs { display: flex; overflow-x: auto; gap: 12px; padding: 4px 4px 12px; margin-inline: -4px; scroll-snap-type: x proximity; }
+    .ss__thumbs li { flex: 0 0 140px; scroll-snap-align: start; }
+    .ss__chrome { padding-inline: 12px; }
+    .ss__chrome-pad { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { .ss__shot, .ss__thumb { transition: none; } }
+</style>
+
+<script>
+  // Vanilla island: prev/next, thumbs, arrow keys (when focus is inside), URL pill + counter, crossfade via CSS.
+  document.querySelectorAll<HTMLElement>('[data-slideshow]').forEach((root) => {
+    const shots = Array.from(root.querySelectorAll<HTMLImageElement>('[data-slide]'));
+    const thumbs = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-thumb]'));
+    const urls = shots.map((img) => (img.alt.match(/\(([^)]+)\)$/) || [])[1] || '');
+    const counter = root.querySelector<HTMLElement>('[data-current]');
+    const pill = root.querySelector<HTMLElement>('[data-url]');
+    const total = shots.length;
+    let index = 0;
+    const pad = (n: number) => String(n).padStart(2, '0');
+    const go = (n: number, fromThumb = false) => {
+      index = (n + total) % total;
+      shots.forEach((s, i) => s.classList.toggle('is-active', i === index));
+      thumbs.forEach((t, i) => {
+        t.classList.toggle('is-active', i === index);
+        t.setAttribute('aria-pressed', String(i === index));
+      });
+      if (counter) counter.textContent = pad(index + 1);
+      if (pill) pill.textContent = urls[index];
+      const t = thumbs[index];
+      if (t && !fromThumb && t.scrollIntoView) t.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      shots[index].loading = 'eager';
+    };
+    root.querySelector('[data-prev]')?.addEventListener('click', () => go(index - 1));
+    root.querySelector('[data-next]')?.addEventListener('click', () => go(index + 1));
+    thumbs.forEach((t, i) => t.addEventListener('click', () => go(i, true)));
+    root.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(index - 1); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); go(index + 1); }
+    });
+  });
+</script>

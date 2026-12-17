@@ -1,0 +1,74 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://shanegring.com/guides/redesign-wont-fix-it#article",
+   "headline": "Thinking about a website redesign? Read this first.",
+   "description": "Most website redesigns repaint a brochure that was already failing. The alternative is rebuilding the site as an operating surface: machine-readable, runnable by your team, built to compound.",
+   "author": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "publisher": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "datePublished": "2026-07-15",
+   "dateModified": "2026-07-22",
+   "mainEntityOfPage": "https://shanegring.com/guides/redesign-wont-fix-it",
+   "image": "https://shanegring.com/images/guides/redesign-wont-fix-it.png"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/guides/redesign-wont-fix-it#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I know if I need a redesign or a rebuild?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ask what failed. If the story on the site is current and machines can read it but it looks dated, a redesign is enough. If the site describes an old version of the business, can't be updated without a developer, or is invisible to search and AI engines, new paint won't touch the problem — the structure underneath has to change."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is an operating site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A website built as the surface a business runs on rather than a brochure about it: structured data on every page, a content system the team can run without a developer, current offers and prices, and documentation as a deliverable. It's scoped from a Map so the structure matches how the business actually works."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do website redesigns fail so often?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because most redesigns change how the site looks without changing what it says or what it can do. The stale story gets new typography. The unreadable structure gets new colors. Six months later the site is failing in exactly the old ways, plus it cost money."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://shanegring.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Redesign won't fix it",
+     "item": "https://shanegring.com/guides/redesign-wont-fix-it"
+    }
+   ]
+  }
+ ]
+}

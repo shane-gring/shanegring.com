@@ -1,0 +1,34 @@
+[
+ {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "ContactPage",
+    "@id": "https://shanegring.com/contact#webpage",
+    "url": "https://shanegring.com/contact",
+    "name": "Contact | Shane Gring",
+    "about": {
+     "@id": "https://shanegring.com/#person"
+    },
+    "inLanguage": "en-US"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shane Gring",
+      "item": "https://shanegring.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Contact",
+      "item": "https://shanegring.com/contact"
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,46 @@
+---
+// Hero: back link, logo slot (200x48 contain-left), eyebrow, H1, sub, and the
+// right-hand pixel scene (660x554, multiply) positioned like the 1440 Paper frame.
+import H1 from '../H1.astro';
+interface Props {
+  eyebrow: string;
+  h1: { pre: string; u: string; post: string };
+  sub: string;
+  logo: { src: string; alt: string; filter?: string };
+  hero: { src: string; alt: string };
+}
+const { eyebrow, h1, sub, logo, hero } = Astro.props;
+---
+<section class="cs-hero">
+  <div class="wrap cs-hero__frame">
+    <div class="cs-hero__text">
+      <a class="cs-hero__back" href="/work/">← All work</a>
+      <div class="cs-hero__logo"><img src={logo.src} alt={logo.alt} style={logo.filter ? `filter:${logo.filter}` : undefined} height="48" /></div>
+      <p class="eyebrow">{eyebrow}</p>
+      <H1 pre={h1.pre} u={h1.u} post={h1.post} />
+      <p class="cs-hero__sub">{sub}</p>
+    </div>
+    <img class="cs-hero__scene" src={hero.src} alt={hero.alt} width="1240" height="1040" fetchpriority="high" />
+  </div>
+</section>
+
+<style>
+  .cs-hero { position: relative; }
+  .cs-hero__frame { position: relative; display: flex; flex-direction: column; }
+  .cs-hero__text { display: flex; flex-direction: column; align-items: flex-start; gap: 28px; padding-block: 24px 32px; position: relative; z-index: 1; }
+  .cs-hero__back { font-size: 15px; line-height: 18px; color: var(--color-ink-2); text-decoration: none; }
+  .cs-hero__back:hover { text-decoration: underline; }
+  .cs-hero__logo { height: 48px; width: 200px; display: flex; align-items: center; }
+  .cs-hero__logo img { height: 48px; width: auto; max-width: 200px; object-fit: contain; object-position: left center; mix-blend-mode: multiply; }
+  .cs-hero__text :global(.h1) { max-width: 600px; }
+  .cs-hero__sub { margin: 0; max-width: 660px; font-size: 18px; line-height: 28px; color: var(--color-ink-2); }
+  .cs-hero__scene { width: 100%; max-width: 560px; height: auto; aspect-ratio: 660 / 554; mix-blend-mode: multiply; align-self: center; margin-bottom: 32px; pointer-events: none; }
+  @media (min-width: 1024px) {
+    .cs-hero__frame { min-height: 656px; justify-content: center; padding-bottom: 100px; box-sizing: border-box; }
+    .cs-hero__text { padding-block: 30px 0; }
+    .cs-hero__text :global(.h1), .cs-hero__sub { max-width: min(600px, 44vw); }
+    .cs-hero__sub { max-width: min(660px, 46vw); }
+    /* Paper: scene at left 760 / top 100 of a 1440 frame -> hero starts at y=94 */
+    .cs-hero__scene { position: absolute; top: 6px; left: 52.78%; width: 45.83%; max-width: none; margin: 0; align-self: auto; }
+  }
+</style>

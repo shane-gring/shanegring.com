@@ -1,0 +1,22 @@
+---
+interface Props { numbers: { value: string; label: string }[]; }
+const { numbers } = Astro.props;
+---
+<section class="cs-numbers">
+  <div class="wrap">
+    <ul class="cs-numbers__list">
+      {numbers.map((n) => (
+        <li><p class="cs-numbers__value">{n.value}</p><p class="cs-numbers__label">{n.label}</p></li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .cs-numbers { padding-block: 64px; }
+  .cs-numbers__list { list-style: none; margin: 0; padding: 0; display: flex; gap: 48px; }
+  .cs-numbers__list li { flex: 1 1 0; padding-top: 20px; display: flex; flex-direction: column; gap: 8px; }
+  .cs-numbers__value { margin: 0; font-size: clamp(44px, 5vw, 56px); line-height: 1.07; font-weight: 600; letter-spacing: -.025em; color: var(--color-ink); }
+  .cs-numbers__label { margin: 0; font-size: 16px; line-height: 24px; color: var(--color-ink-2); }
+  @media (max-width: 719px) { .cs-numbers { padding-block: 32px; } .cs-numbers__list { flex-direction: column; gap: 8px; } }
+</style>

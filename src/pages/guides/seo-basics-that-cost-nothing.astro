@@ -1,0 +1,220 @@
+---
+import GuideLayout from '../../components/ported/guides/GuideLayout.astro';
+import ld from '../../data/jsonld-guides-seo-basics-that-cost-nothing.json';
+---
+<GuideLayout
+  title={"The search signals that cost nothing (and most expert sites still miss) | Shane Gring"}
+  description={"One H1, honest titles, alt text, real link labels, a sitemap. Seven signals that cost nothing but an afternoon, decide how machines read your site, and fail silently when they're missing."}
+  canonical={"https://shanegring.com/guides/seo-basics-that-cost-nothing"}
+  ogType={"article"}
+  ogTitle={"The search signals that cost nothing (and most expert sites still miss)"}
+  ogDescription={"One H1, honest titles, alt text, real link labels, a sitemap. Seven signals that cost an afternoon and decide how machines read your site."}
+  twitterTitle={"The search signals that cost nothing (and most expert sites still miss)"}
+  twitterDescription={"Seven signals that cost an afternoon and decide how machines read your site."}
+  ogImage={"https://shanegring.com/images/guides/seo-basics-that-cost-nothing.png"}
+  ogImageAlt={"A traveler and a small robot reading the same freshly painted wayfinding post at a crossroads, every path leading somewhere lit"}
+  ogImageWidth={"1456"}
+  ogImageHeight={"816"}
+  twitterImageAlt={"A traveler and a small robot reading the same freshly painted wayfinding post at a crossroads, every path leading somewhere lit"}
+  jsonLd={ld}
+>
+<article>
+  <section class="om-hero">
+    <div class="container">
+      <a href="/guides/" class="cs-back"><span class="btn-arrow">&larr;</span> All guides</a>
+
+      <span class="section-eyebrow">Guide &middot; feeds The Scan</span>
+      <h1 class="cs-hook">The search signals that cost nothing — and most expert sites still miss.</h1>
+
+      <p class="om-lede">
+        Before content strategy, before schema, before anything with a
+        budget, there's a layer of signals that cost nothing but
+        attention: headings, titles, link labels, alt text, a sitemap.
+        They decide how machines read every page you'll ever publish,
+        and they fail silently. Here's the afternoon-long pass that
+        fixes them.
+      </p>
+
+      <img class="om-hero-img" src="/images/guides/seo-basics-that-cost-nothing.png" alt="A traveler and a small robot reading the same freshly painted wayfinding post at a crossroads, every path leading somewhere lit" width="1456" height="816" loading="lazy">
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">Why the boring layer matters</h2>
+
+      <p>
+        Machines don't read your site the way a person does. A person
+        infers — from size, position, design — what matters on a page.
+        <strong>A machine reads labels.</strong> The signals below are the labels. When
+        they're right, every page you publish inherits legibility for
+        free. When they're wrong, every page inherits the same
+        handicap, and nothing downstream — content, schema, ads —
+        performs to its potential.
+      </p>
+      <p>
+        None of this is advanced. That's the point. These are the
+        signals the free tools check first, the ones AI engines lean on
+        when deciding whether your page is usable source material, and
+        the ones that are miscounted on a shocking share of
+        expensive, professionally designed sites — because
+        <strong>they're invisible in a browser and fail without an
+        error message.</strong>
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">The seven signals</h2>
+
+      <ol class="cs-bullets cs-bullets-numbered">
+        <li>
+          <strong>Exactly one H1 per page.</strong> The H1 is the
+          page's one-sentence answer to "what is this?" Zero H1s means
+          the page never answers. Two or more means it answers twice
+          and splits the signal. Check: view source, count the
+          <code>&lt;h1&gt;</code> tags.
+        </li>
+        <li>
+          <strong>Headings that step down in order.</strong> H2s under
+          the H1, H3s under H2s — an outline, not a font-size picker.
+          Machines reconstruct your page's logic from this hierarchy.
+          Design tools that use heading tags for visual size produce
+          pages whose outline reads as gibberish.
+        </li>
+        <li>
+          <strong>A title tag that says what the page is.</strong> The
+          <code>&lt;title&gt;</code> is what shows in the browser tab,
+          the search result, and the AI citation. "Home" is a wasted
+          title. So is the company name alone on every page. Each
+          page's title should say what that page is about, plainly.
+        </li>
+        <li>
+          <strong>A meta description that earns the click.</strong> One
+          or two honest sentences on what the page covers. Machines
+          often display it verbatim under your result — it's ad copy
+          you either wrote or left to chance.
+        </li>
+        <li>
+          <strong>Link text that describes the destination.</strong>
+          Machines read link labels as descriptions of the linked
+          page. A site full of "learn more" and "click here" describes
+          its own pages as nothing. "See what the Map
+          includes" beats "learn more" for machines, for screen-reader
+          users, and honestly for everyone.
+        </li>
+        <li>
+          <strong>Alt text on every image that carries meaning.</strong>
+          To a machine, an image without alt text is a blank space. If
+          the image is decoration, an empty alt is correct. If it
+          carries content — a chart, a pricing table, a headline baked
+          into a graphic — the alt text is the only version the machine
+          gets.
+        </li>
+        <li>
+          <strong>A canonical tag and a current sitemap.xml.</strong>
+          The canonical tag tells machines which URL is the real one
+          when a page is reachable several ways. The sitemap is the
+          index of what you've published, so discovery doesn't depend
+          on crawl luck. Both are one-time setups that quietly rot when
+          nobody owns them — new pages that never enter the sitemap
+          don't fully exist.
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">The afternoon pass</h2>
+
+      <p>
+        This is <strong>checklist work, not judgment work</strong> — which means it can
+        actually get done. One pass, page by page: count the H1s, read
+        the outline, rewrite the titles and descriptions, rename the
+        "learn more" links, fill the alt text, confirm the canonical,
+        regenerate the sitemap. A typical ten-page expert site takes an
+        afternoon.
+      </p>
+      <p>
+        Two things this pass is not. It's not a growth strategy — these
+        signals are <strong>the floor, not the ceiling</strong>; strangers come from
+        <a href="/guides/build-a-content-layer">a content layer</a>
+        answering their questions, and machines learn your business
+        facts from <a href="/guides/schema-for-services">schema</a>.
+        And it's not a one-time achievement — every future page can
+        reintroduce every one of these mistakes, which is why the floor
+        needs an owner, not a memory.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">How to prove the pass worked</h2>
+
+      <p>
+        Don't grade your own homework by eye — the whole problem with
+        these signals is that <strong>eyes can't see them</strong>. Three free checks,
+        five minutes total: view source on your two most important
+        pages and count the H1s yourself; run one page through Google's
+        Rich Results Test, which reports structural problems alongside
+        schema; and load yoursite.com/sitemap.xml to confirm it exists,
+        parses, and contains the page you published most recently.
+      </p>
+      <p>
+        That last check is the one that catches the quiet failure. A
+        sitemap that's missing your newest pages means the generation
+        step broke at some point and nothing complained. It never does.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">Why this is an operations story</h2>
+
+      <p>
+        Here's the pattern behind every one of these misses: the site
+        looked perfect the day it launched, and no one was assigned to
+        the parts a browser doesn't show. The H1s multiplied when
+        someone new edited a template. The sitemap froze when the
+        person who set it up rolled off. The alt text was "phase two."
+      </p>
+      <p>
+        Machine legibility isn't a project. It's a property the site
+        either maintains or loses — the same way
+        <a href="/guides/your-website-was-true-at-launch">a site's
+        truth decays</a> as the business moves. The fix is structural:
+        make the boring layer someone's explicit job, on a rhythm, with
+        a check that runs whether or not anyone remembers.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section om-investment">
+    <div class="container">
+      <h2 class="cs-section-title">See your floor in two minutes</h2>
+
+      <p class="guide-cta-line">
+        <strong>The free Site Readiness Scan counts these exact
+        signals on your site</strong> — H1s, landmarks, alt coverage,
+        weak link text, sitemap, and more — and scores what they add up
+        to, with a report to your inbox.
+      </p>
+
+      <a class="btn-primary" href="/scan">
+        Run the free Scan <span class="btn-arrow">&rarr;</span>
+      </a>
+
+      <p>
+        Want the fixes ranked by what they're actually costing you?
+        That's <a href="/read">the Read</a> ($450): a recorded
+        walkthrough of your site and a memo that orders every fix by
+        effort against impact.
+      </p>
+    </div>
+  </section>
+  </article>
+</GuideLayout>

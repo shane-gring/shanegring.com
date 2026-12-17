@@ -1,0 +1,732 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../components/ported/products/handled/base.css';
+import '../components/ported/products/handled/handled.css';
+import ld from '../data/jsonld-handled.json';
+---
+<BaseLayout
+  title="Handled: I build your site and keep it running | $300 + $200/month"
+  description="A clean single-page site to start, built for you, scanned every week and reported on every month. Each month one prompt adds the next piece: an About page, a place to publish, a services page. $300 to build, $200 a month. Month to month, everything in your name."
+  canonical="https://shanegring.com/handled"
+  canvas="approach"
+  ogTitle={"Handled: I build your site and keep it running"}
+  ogImage={"https://shanegring.com/images/handled-hero.png"}
+  jsonLd={ld}
+>
+  <Fragment slot="head">
+    <link rel="preload" as="image" href="/images/handled-hero.png" fetchpriority="high">
+  </Fragment>
+  <div class="hdl offer-handled hd-page">
+<div class="lg-main">
+  
+  <section class="hd-hero hd-hero-tight">
+    <img class="hd-hero-bg" src="/images/handled-hero.png"
+         alt="A small-town water tower with a maintenance crew at work on its catwalk, the town's rooftops along the horizon, and open sky between"
+         width="1680" height="720" fetchpriority="high">
+    <div class="mo-clouds" aria-hidden="true">
+      <img src="/images/cloud-1.svg" alt="" width="224" height="80"><img src="/images/cloud-2.svg" alt="" width="160" height="48"><img src="/images/cloud-3.svg" alt="" width="96" height="40">
+    </div>
+    <video class="hd-hero-vid" id="hd-hero-vid" muted loop playsinline preload="none"
+           aria-hidden="true" tabindex="-1"></video>
+    <div class="container">
+      <img class="offer-mark" src="/images/icons/handled.png" alt="" width="48" height="48" aria-hidden="true">
+      <h1 class="hd-hook hd-hook-name">
+        <span class="hd-hook-word">Handled.</span>
+        <span class="hd-hook-line">Your small business website, built and kept running by
+        <span class="hd-hook-who"><a href="/">Shane</a> and <a href="#bots">his bots</a>.</span></span>
+      </h1>
+
+      <p class="hd-lede">
+        The bots build fast and scan your site every week. I read what they find, fix what needs fixing, and answer your email.
+        <strong>You never have to open a dashboard.</strong>
+      </p>
+
+      <div class="hd-cta">
+        <a class="btn-primary" data-hd-cta="hero" href="https://checkout.shanegring.com/b/4gM14ma9J3ZSarIcaDfbq08">
+          Get started <span class="btn-arrow">&rarr;</span>
+        </a>
+        <p class="hd-pricetag"><span>$300 to build</span> <span class="hd-pricetag-after">then $200 a month</span></p>
+        
+        <p class="hd-cta-note" id="hd-confirm" hidden></p>
+        <ul class="hd-assure">
+          <li>Month to month</li>
+          <li>Cancel any time</li>
+          <li>Everything in your name</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="trusted" aria-label="Organizations Shane has worked with">
+    <div class="container">
+      <div class="trusted-label">Fifteen years of this work, trusted by</div>
+      <div class="trusted-grid">
+        <div class="trusted-item">
+          <img src="/logos/teambuildr.svg" alt="TeamBuildr" onerror="this.remove()">
+          <span class="trusted-wordmark">TeamBuildr</span>
+        </div>
+        <div class="trusted-item">
+          <img src="/logos/iwbi.svg" alt="International WELL Building Institute" onerror="this.remove()">
+          <span class="trusted-wordmark">IWBI</span>
+        </div>
+        <div class="trusted-item">
+          <img src="/logos/usgbc.png" alt="U.S. Green Building Council" onerror="this.remove()">
+          <span class="trusted-wordmark">USGBC</span>
+        </div>
+        <div class="trusted-item">
+          <img src="/logos/seam.svg" alt="SEAM Certification" onerror="this.remove()">
+          <span class="trusted-wordmark">SEAM Certification</span>
+        </div>
+        <div class="trusted-item">
+          <img src="/logos/drvn-golf.svg" alt="DRVN Golf" onerror="this.remove()">
+          <span class="trusted-wordmark">DRVN Golf</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="hd-section" id="problem">
+    <div class="container">
+      <h2 class="hd-title">Two ways this usually goes. Both leave you stuck.</h2>
+
+      <div class="hd-versus">
+        <div class="hd-versus-card">
+          <h3>You build it yourself</h3>
+          <p>
+            You pay for a plan and a domain, and the tool hands you the work.
+            Weeks later there's a half-finished page you're a little embarrassed
+            by &mdash; and the subscription bills either way.
+          </p>
+          <span class="hd-versus-cost">Costs you the weekend you didn't have.</span>
+        </div>
+        <div class="hd-versus-card">
+          <h3>You hire a freelancer</h3>
+          <p>
+            A couple of thousand for a build, and then they're gone. The site's
+            live, but the moment it needs a change, or breaks, or falls behind,
+            you're on your own. It rots.
+          </p>
+          <span class="hd-versus-cost">Costs you again the day it needs anything.</span>
+        </div>
+      </div>
+
+      <p class="hd-resolve">
+        Each one fails exactly where the other wins.
+        <strong>I do both.</strong> A site built for you &mdash; and kept sharp,
+        watched and handled every week after. For less up front than the freelancer,
+        without the weekend.
+      </p>
+    </div>
+  </section>
+
+  
+  <section class="hd-section" id="what-you-get">
+    <div class="container">
+      <h2 class="hd-title">What &ldquo;handled&rdquo; actually means</h2>
+      <p class="hd-sub">
+        The build is quick by design. The handling is the part a person shows up
+        for, every week, for as long as you want it.
+      </p>
+
+      <ul class="hd-gets">
+        <li><strong>A clean, single-page site to start.</strong> I write and build it from one conversation, in your design direction, using any words and images you already like. It says who you are, what you do, why to trust you and how to reach you. Live in days, not weeks.</li>
+        <li><strong>Scanned every week, reported every month.</strong> My bots scan it weekly for how it's performing and for anything broken. I read what they find and fix it before you run into it. Once a month you get a short report: how the site is doing and what I'd improve.</li>
+        <li><strong>An email that reaches me.</strong> Headline changed, photo swapped, a line rewritten, a price updated. Send it and it's done within one working day. No tickets, no portal, no five-to-seven business days.</li>
+        <li><strong>Analytics and search, set up right.</strong> Google Analytics and Search Console, configured and quietly working, so the site is measured instead of guessed at.</li>
+        <li><strong>Everything in your name, from day one.</strong> The code, the design files, the analytics accounts, and the domain &mdash; which I buy for you, up to $15. Ask and I hand the lot over.</li>
+      </ul>
+    </div>
+  </section>
+
+  
+  <section class="hd-section" id="first-year">
+    <div class="container">
+      <h2 class="hd-title">One prompt a month. You answer it, I build it in.</h2>
+      <p class="hd-sub">
+        The site starts as a single page. Each month I send your report and one prompt &mdash; a few questions, or a short set of steps. Most take about 30 minutes, typed or as a voice note. I turn what you send back into the
+        next piece of your site. Skip a month and nothing breaks: the prompt stays open and the weekly scan carries on. If a month doesn't fit your business, I swap in the next most useful thing.
+      </p>
+
+      <ol class="hd-year">
+        <li>
+          <h3>Your Google Business Profile</h3>
+          <p>I send the steps to claim it and the five fields that matter.
+          You send back the link and five photos. Your hours, map and profile
+          link go on the site.</p>
+        </li>
+        <li>
+          <h3>An About page</h3>
+          <p>Six questions: why you started, who you serve, what you turn
+          down. You answer and send one photo. I build the page.</p>
+        </li>
+        <li>
+          <h3>A way to publish</h3>
+          <p>You tell me what you'll post &mdash; writing, projects or
+          listings &mdash; and send the first one. I wire in a lean CMS, load
+          it, and walk you through it.</p>
+        </li>
+        <li>
+          <h3>Your first post</h3>
+          <p>By now there are three months of search data. I send five topics
+          drawn from what people typed to find you. You write one, or talk it
+          through. I edit and publish it.</p>
+        </li>
+        <li>
+          <h3>Reviews</h3>
+          <p>I send a review link and a short script for asking. You ask five
+          clients. The best replies go on the site.</p>
+        </li>
+        <li>
+          <h3>A services page</h3>
+          <p>Questions on the thing you sell most: who it's for, what it
+          costs, what happens first. I build the page and send your half-year
+          report.</p>
+        </li>
+        <li>
+          <h3>Buyer questions</h3>
+          <p>What five things does every buyer ask before they hire you? You
+          answer. I add them to the site, marked up so search engines and AI
+          tools can read them.</p>
+        </li>
+        <li>
+          <h3>A newsletter</h3>
+          <p>You write a five-line first note and say who should get it. I
+          wire in the signup and set up the first send. Your list is yours,
+          same as your code.</p>
+        </li>
+        <li>
+          <h3>A client story</h3>
+          <p>One job: the problem, what you did, how it ended, a photo. I
+          build it into a proof section.</p>
+        </li>
+        <li>
+          <h3>Listings beyond Google</h3>
+          <p>Steps for Bing Places, Apple Business Connect and one trade
+          directory. You send the links. I tie them to the site.</p>
+        </li>
+        <li>
+          <h3>The contact path</h3>
+          <p>What happens after someone writes to you? I rework the form or
+          booking link around your answer and eleven months of numbers.</p>
+        </li>
+        <li>
+          <h3>The year report</h3>
+          <p>What grew, what didn't, and three questions on what changed in
+          your business. I refresh the page and set next year's prompts.</p>
+        </li>
+      </ol>
+
+      <p class="hd-sub" style="margin-top:1.6rem">
+        All of it is inside the $200 a month. Still month to month: leave at
+        month five and you keep five months of work. Need something that isn't
+        on this list? Email me and we'll talk it through.
+      </p>
+    </div>
+  </section>
+
+  
+  <section class="hd-section" id="examples">
+    <div class="container">
+      <h2 class="hd-title">Sites built and handled the same way yours will be</h2>
+      <p class="hd-sub">Real sites, live right now. Click any of them.</p>
+
+      <div class="hd-shots">
+        <a class="hd-shot" href="https://tedgonder.co" target="_blank" rel="noopener">
+          <img src="/images/handled/tedgonder.webp" alt="Homepage of tedgonder.co" width="1200" height="750" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">Ted Gonder</span><span class="hd-shot-what">Private strategic advisory &middot; tedgonder.co</span></span>
+        </a>
+        <a class="hd-shot" href="https://skylergring.com" target="_blank" rel="noopener">
+          <img src="/images/handled/skylergring.webp" alt="Homepage of skylergring.com" width="1200" height="750" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">Skyler Gring</span><span class="hd-shot-what">Travel agent, Dreamers Do Travels &middot; skylergring.com</span></span>
+        </a>
+        <a class="hd-shot" href="https://earthlight.app" target="_blank" rel="noopener">
+          <img src="/images/handled/earthlight.webp" alt="Homepage of earthlight.app" width="1200" height="750" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">Earthlight</span><span class="hd-shot-what">Circadian lighting ROI &middot; earthlight.app</span></span>
+        </a>
+        <a class="hd-shot" href="https://buckheadrestaurantweek.com" target="_blank" rel="noopener">
+          <img src="/images/handled/1-buckhead-restaurant-week.png" alt="Homepage of buckheadrestaurantweek.com" width="1280" height="713" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">Buckhead Restaurant Week</span><span class="hd-shot-what">Atlanta dining week &middot; buckheadrestaurantweek.com</span></span>
+        </a>
+        <a class="hd-shot" href="https://westmidtownrestaurantweek.com" target="_blank" rel="noopener">
+          <img src="/images/handled/2-west-midtown-restaurant-week.png" alt="Homepage of westmidtownrestaurantweek.com" width="1280" height="713" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">West Midtown Restaurant Week</span><span class="hd-shot-what">Atlanta dining week &middot; westmidtownrestaurantweek.com</span></span>
+        </a>
+        <a class="hd-shot" href="https://seamcertification.com" target="_blank" rel="noopener">
+          <img src="/images/handled/3-seam.png" alt="Homepage of seamcertification.com" width="1280" height="713" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">SEAM</span><span class="hd-shot-what">Social equity certification &middot; seamcertification.com</span></span>
+        </a>
+        <a class="hd-shot" href="https://theforjgroup.com" target="_blank" rel="noopener">
+          <img src="/images/handled/4-forj.png" alt="Homepage of theforjgroup.com" width="1280" height="713" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">FORJ Sports</span><span class="hd-shot-what">Building sports companies &middot; theforjgroup.com</span></span>
+        </a>
+        <a class="hd-shot" href="https://biggerfasterstronger.com" target="_blank" rel="noopener">
+          <img src="/images/handled/5-bfs.png" alt="Homepage of biggerfasterstronger.com" width="1280" height="713" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">BFS</span><span class="hd-shot-what">Weight rooms and leadership &middot; biggerfasterstronger.com</span></span>
+        </a>
+        <a class="hd-shot" href="https://exceltrainingdesigns.com" target="_blank" rel="noopener">
+          <img src="/images/handled/6-excel-training-designs.png" alt="Homepage of exceltrainingdesigns.com" width="1280" height="713" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">Excel Training Designs</span><span class="hd-shot-what">Templates for strength coaches &middot; exceltrainingdesigns.com</span></span>
+        </a>
+        <a class="hd-shot" href="https://drvngolf.com" target="_blank" rel="noopener">
+          <img src="/images/handled/7-drvn.png" alt="Homepage of drvngolf.com" width="1280" height="713" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">DRVN</span><span class="hd-shot-what">The golf performance system &middot; drvngolf.com</span></span>
+        </a>
+        <a class="hd-shot" href="https://albizhubi.com" target="_blank" rel="noopener">
+          <img src="/images/handled/1-albizhubi.png" alt="Homepage of albizhubi.com" width="1280" height="713" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">Albi Zhubi</span><span class="hd-shot-what">Brooklyn and NYC real estate &middot; albizhubi.com</span></span>
+        </a>
+        <a class="hd-shot" href="https://greenstarhomes.org" target="_blank" rel="noopener">
+          <img src="/images/handled/greenstar.webp" alt="Homepage of greenstarhomes.org" width="1200" height="750" loading="lazy">
+          <span class="hd-shot-meta"><span class="hd-shot-name">GreenStar Homes</span><span class="hd-shot-what">Green home certification &middot; greenstarhomes.org</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="hd-section" id="about-shane">
+    <div class="container">
+      <h2 class="hd-title">About Shane</h2>
+
+      <div class="about-layout hd-about">
+        <img class="about-portrait" src="/images/shane-gring.jpg" alt="Shane Gring" width="140" height="140" loading="lazy">
+        <div class="about-text">
+          <p>I'm Shane Gring, a fractional COO in Pittsburgh. For fifteen years
+          I've run websites, analytics and digital operations for founders and
+          for organizations like TeamBuildr, the International WELL Building
+          Institute and the U.S. Green Building Council.</p>
+          <p>Most of my work is bigger than this: I step into founder-led
+          companies and run the operating side. Handled is the same machinery,
+          pointed at one small site. The bots do the building and the weekly scans. I decide what gets fixed, and when you email, you're
+          emailing me.</p>
+          <p><a href="/about">More about me <span aria-hidden="true">&rarr;</span></a></p>
+        </div>
+      </div>
+
+      <div class="hd-bots" id="bots">
+        <h3>And the bots</h3>
+        <p>The bots are a small crew of custom AI agents I built and tuned on client work. Each one has a single job:</p>
+        <ul class="hd-gets">
+          <li><strong>Design and build.</strong> Lays out the page and writes the code.</li>
+          <li><strong>SEO.</strong> Search terms, page titles, schema, and the post topics in month four.</li>
+          <li><strong>The weekly scan.</strong> Speed, broken links, and anything that changed since last week.</li>
+          <li><strong>The monthly report.</strong> Drafts it from your analytics and Search Console.</li>
+        </ul>
+        <p>None of them ships anything alone. I set the direction, read what
+        they make, and approve every change before it goes live. When you
+        email, a person answers.</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="hd-section hd-band" id="price">
+    <div class="container">
+      <h2 class="hd-title">Two numbers. No fine print.</h2>
+
+      <div class="hd-figure">
+        <div class="hd-figure-half hd-figure-lead">
+          <span class="hd-figure-num">$300</span>
+          <span class="hd-figure-what">Charged today. Domain bought for you, up to $15.</span>
+        </div>
+        <div class="hd-figure-half hd-figure-after">
+          <span class="hd-figure-num">$200<span class="hd-figure-per">/month</span></span>
+          <span class="hd-figure-what">Starts 30 days after you sign up. Hosting, the weekly scan, the monthly report, and any change you email.</span>
+        </div>
+      </div>
+
+      <p class="hd-sub">
+        No tiers to decode, no upsells buried in a
+        dashboard, no surprise renewal. <strong>Month to month, cancel any
+        time</strong> &mdash; no minimum, no notice period, no exit fee. One
+        email ends it. If I'm worth keeping, that should show up in the work and
+        not in a contract you can't get out of.
+      </p>
+
+      <div class="hd-cta">
+        <a class="btn-primary" data-hd-cta="band" href="https://checkout.shanegring.com/b/4gM14ma9J3ZSarIcaDfbq08">
+          Get started <span class="btn-arrow">&rarr;</span>
+        </a>
+        <p class="hd-cta-note"><strong>What happens next:</strong> I send a short intake you can type or speak. Your first draft follows within 24 hours of your intake, you get one round of changes, and it goes live.</p>
+        <ul class="hd-assure">
+          <li>Live in days</li>
+          <li>Changes by email</li>
+          <li>Yours to take with you</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  
+  <section class="hd-section" id="questions">
+    <div class="container">
+      <h2 class="hd-title">A few honest answers</h2>
+
+      <div class="hd-qa">
+        <details>
+          <summary>Is this really just for a one-page site?</summary>
+          <p>It starts as one &mdash; on purpose. Most people need one page
+          that's sharp, credible and actually maintained before they need
+          anything else. From there it grows a piece a month: I send one
+          prompt, you answer it, and I build the answer in. An About page in
+          month two, a way to publish in month three, a services page in month
+          six. All of it is inside the $200 a month. There are no priced
+          add-ons; if you need something off the list, email me and we'll talk
+          it through.
+          <a href="#first-year">The first year is laid out here</a>.</p>
+        </details>
+        <details>
+          <summary>Who's actually behind this?</summary>
+          <p>Me, Shane Gring. Fifteen years running websites, analytics and
+          digital operations for founders and companies. When you email,
+          you're emailing me. <a href="#about-shane">More about me here</a>.</p>
+        </details>
+        <details>
+          <summary>What do you need from me to get started?</summary>
+          <p>A conversation, and whatever you already have. For the launch page
+          I handle the domain, the design, the words and the images. If you
+          have a logo, photos or copy you like, send them and I'll use them.
+          If you don't, that's not a task I hand back to you. After launch the
+          rhythm changes: once a month I send a prompt, you answer it, and I
+          shape what you send into the next piece of the site.</p>
+        </details>
+        <details>
+          <summary>How long until it's live?</summary>
+          <p>Days, not weeks. You pay, I send a short intake you can type or speak, and your first draft follows within 24 hours of your intake. You get one round of changes, then it ships. The build is quick by design &mdash; the handling is the part
+          that runs for as long as you want it to.</p>
+        </details>
+        <details>
+          <summary>What counts as a change I can just email you?</summary>
+          <p>A headline, a photo, a rewritten line, a new price, a link that
+          needs fixing. Send it and it's done within one working day &mdash; no ticket, no portal,
+          no &ldquo;please allow 5&ndash;7 business days.&rdquo; Bigger pieces
+          &mdash; a new page, a CMS, a newsletter &mdash; come through the
+          monthly prompts. Anything outside those starts with a
+          conversation.</p>
+        </details>
+        <details>
+          <summary>Is hosting included?</summary>
+          <p>Yes. Hosting is inside the $200 a month, so there's no separate
+          bill. The domain is yours and registered in your name; I buy it for
+          you, up to $15.</p>
+        </details>
+        <details>
+          <summary>I already have a site or a domain. Can you take it over?</summary>
+          <p>Yes. Your domain stays in your name and I point it at the new
+          site. An existing site gets rebuilt the Handled way, and I carry
+          over the words and images worth keeping.</p>
+        </details>
+        <details>
+          <summary>Is email at my domain included?</summary>
+          <p>No. Setting up an address like you@yourdomain.com is a separate
+          project. Email me and we'll talk it through.</p>
+        </details>
+        <details>
+          <summary>What happens in the weekly scan, and what do I see?</summary>
+          <p>My bots check how the site is performing and look for anything broken. I read what they find and fix it before you run into it. That scan is for me; you don't get a weekly email. Once a month you get a short report on how the site is doing and what I'd improve. Google Analytics and Search Console are set up and quietly
+          working underneath that, so your site is measured instead of guessed
+          at.</p>
+        </details>
+        <details>
+          <summary>What do you use to build it?</summary>
+          <p>A set of custom AI agents I built: one for design and code, one for SEO, one for the weekly scan, one for the monthly report. That is why the build takes days and costs $300. <a href="#bots">More on the bots here</a>. I set the
+          direction, write and edit the words, and check every page before it
+          ships. Whether that shows is easy to test:
+          <a href="#examples">click through the sites above</a>.</p>
+        </details>
+        <details>
+          <summary>What if I want to leave?</summary>
+          <p>Whenever you want. No minimum, no notice period, no exit fee
+          &mdash; send one email and it stops at the end of that month. You keep
+          everything, because it was always yours: the code, the design files,
+          the Google Analytics and Search Console accounts, and the domain,
+          which is registered in your name from day one. Anything I'm
+          administering, I transfer wherever you want it, at no charge. It's
+          this easy on purpose: a site you can't leave is worth less than one
+          you can.</p>
+        </details>
+        <details>
+          <summary>Who is this not for?</summary>
+          <p>If you love tinkering with your own site, or you've got more time
+          than money, Squarespace is genuinely the right call. This is for the
+          opposite person: short on time, glad to answer a few questions a
+          month, and happy to leave the building to someone who knows what
+          they're doing.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="hd-final" id="hd-final">
+    <div class="container">
+      <h2 class="hd-title">Your site, handled.</h2>
+      <p class="hd-sub">
+        Stop paying for tools you have to operate yourself. Stop hiring people
+        who vanish. Get a site that's built well and stays that way.
+      </p>
+
+      <p class="hd-pricetag">
+        <span>$300 to build</span>
+        <span class="hd-pricetag-sep" aria-hidden="true">&middot;</span>
+        <span class="hd-pricetag-after">then $200 a month to keep it running</span>
+      </p>
+
+      <div class="hd-cta">
+        <a class="btn-primary" data-hd-cta="final" href="https://checkout.shanegring.com/b/4gM14ma9J3ZSarIcaDfbq08">
+          Get started <span class="btn-arrow">&rarr;</span>
+        </a>
+        <p class="hd-cta-note"><strong>Checkout is open.</strong> $300 today, then $200 a month starting 30 days later.</p>
+        <ul class="hd-assure">
+          <li>One email reaches me</li>
+          <li>One prompt a month</li>
+          <li>Leave any time</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+
+<nav class="hd-rail" id="hd-rail" aria-label="On this page">
+  <ol>
+    <li><a href="#problem">The problem</a></li>
+    <li><a href="#what-you-get">What you get</a></li>
+    <li><a href="#first-year">The first year</a></li>
+    <li><a href="#examples">Examples</a></li>
+    <li><a href="#about-shane">About Shane</a></li>
+    <li><a href="#price">Price</a></li>
+    <li><a href="#questions">Questions</a></li>
+    <li><a href="#hd-final">Get started</a></li>
+  </ol>
+</nav>
+
+<div class="vsl-sticky" id="hd-sticky" aria-hidden="true">
+  <div class="vsl-sticky-inner">
+    <span class="vsl-sticky-price">Handled &middot; $300 + $200/mo</span>
+    <a class="btn-primary" data-hd-cta="sticky" href="https://checkout.shanegring.com/b/4gM14ma9J3ZSarIcaDfbq08" tabindex="-1">
+      Get started <span class="btn-arrow">&rarr;</span>
+    </a>
+  </div>
+</div>
+
+<script is:inline>
+/* ══════════════════════════════════════════════════════════════════════════
+   /handled page behaviour. Four jobs: the post-checkout confirmation, the
+   mobile buy bar, scroll depth, and carrying ad attribution across to
+   Stripe. Everything degrades to a working page with JS off.
+   ══════════════════════════════════════════════════════════════════════════ */
+(function () {
+  'use strict';
+
+  /* ── 0. THE MOVING HERO ──────────────────────────────────────────
+     The still is the LCP element and the permanent fallback; the loop is an
+     upgrade that has to earn its place. It is skipped entirely when the
+     visitor asked for less motion, when the browser reports a saving-data
+     or slow connection, and — by doing nothing — whenever the file is not
+     there, because canplay never fires and .is-playing is never added.
+
+     Drop /images/handled-hero.mp4 in and the hero moves. Remove it and the
+     hero is a still again. No other edit either way. */
+  var HERO_LOOP = '/images/handled-hero.mp4';
+
+  var vid = document.getElementById('hd-hero-vid');
+  var slowConn = (navigator.connection || {});
+  var wantsStill =
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+    slowConn.saveData === true ||
+    /2g/.test(slowConn.effectiveType || '');
+
+  if (vid && HERO_LOOP && !wantsStill) {
+    vid.addEventListener('canplay', function () {
+      vid.classList.add('is-playing');
+      var play = vid.play();
+      /* Safari rejects the promise if the tab is backgrounded. Not an error
+         worth surfacing — the still is already on screen. */
+      if (play && play.catch) play.catch(function () {});
+    }, { once: true });
+    vid.src = HERO_LOOP;
+    vid.load();
+  }
+
+  /* ── 1. BACK FROM CHECKOUT ───────────────────────────────────────────────
+     Stripe Payment Links return buyers to /handled?checkout=success. Turn
+     the param into a confirmation line in the hero, then clean the URL so a
+     refresh or a shared link doesn't claim a purchase that didn't happen. */
+  if (new URLSearchParams(location.search).get('checkout') === 'success') {
+    /* LinkedIn "Handled - purchase" conversion (Campaign Manager, 2026-10-12,
+       $300, 30-day click / 7-day view). Event-specific, not a URL rule: the
+       replaceState below strips ?checkout=success before the async Insight
+       Tag would ever read the address, so a URL rule would miss every sale.
+       lintrk only exists on the production host (the gate in <head>), so
+       local and preview loads never count; until insight.min.js arrives the
+       call sits in the stub's queue. Buyers from /handled/fixes land here
+       too, so this one call covers both pages. */
+    if (window.lintrk) window.lintrk('track', { conversion_id: 31047722 });
+
+    var note = document.getElementById('hd-confirm');
+    if (note) {
+      note.innerHTML = "<strong>You're in.</strong> Payment went through &mdash; watch your inbox for the receipt and next steps.";
+      note.hidden = false;
+    }
+    history.replaceState(null, '', location.pathname);
+  }
+
+  /* ── LINKEDIN: CHECKOUT CLICK ────────────────────────────────────────────
+     Conversion "Handled - checkout click" (ID 31047730), the early signal
+     LinkedIn can optimise on before purchases add up. Matched on the Handled
+     build link, so any other Stripe link added later does not count by
+     accident. lintrk exists only on the production
+     host, so local and preview clicks never count.
+
+     The click leaves the site, which can cut the request off, so a plain
+     left-click waits 250ms for it to go out before following the link.
+     Modified and middle clicks open a new tab and are left alone. href is
+     read at click time, after the attribution script has rewritten it. */
+  document.addEventListener('click', function (e) {
+    if (!window.lintrk) return;
+    var a = e.target && e.target.closest && e.target.closest('a[href*="4gM14ma9J3ZSarIcaDfbq08"]');
+    if (!a) return;
+    window.lintrk('track', { conversion_id: 31047730 });
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    var go = a.getAttribute('href');
+    setTimeout(function () { window.location.href = go; }, 250);
+  });
+
+  /* ── 2. THE STICKY BAR ───────────────────────────────────────────────────
+     Visible between the end of the hero and the start of the final CTA.
+     Hidden from assistive tech and from tab order while off-screen, so it
+     never becomes a focus trap at the bottom of the page. */
+  var sticky = document.getElementById('hd-sticky');
+  var hero = document.querySelector('.hd-hero');
+  var final = document.getElementById('hd-final');
+
+  if (sticky && hero && final && 'IntersectionObserver' in window) {
+    var heroGone = false;
+    var finalHere = false;
+
+    function paint() {
+      var show = heroGone && !finalHere;
+      sticky.classList.toggle('is-visible', show);
+      sticky.setAttribute('aria-hidden', show ? 'false' : 'true');
+      var link = sticky.querySelector('a');
+      if (link) link.setAttribute('tabindex', show ? '0' : '-1');
+    }
+
+    new IntersectionObserver(function (entries) {
+      heroGone = !entries[0].isIntersecting;
+      paint();
+    }, { rootMargin: '0px' }).observe(hero);
+
+    new IntersectionObserver(function (entries) {
+      finalHere = entries[0].isIntersecting;
+      paint();
+    }, { rootMargin: '0px 0px -20% 0px' }).observe(final);
+  }
+
+  /* ── 3. SCROLL DEPTH ─────────────────────────────────────────────────────
+     On a long page bought with ad money, how far people get is the fastest
+     read on whether the traffic matches the offer. Same event name as
+     /get-the-read on purpose — one GTM trigger covers both. */
+  var marks = [25, 50, 75, 90];
+  var hit = {};
+  var ticking = false;
+
+  function depth() {
+    ticking = false;
+    var doc = document.documentElement;
+    var scrollable = doc.scrollHeight - window.innerHeight;
+    if (scrollable <= 0) return;
+    var pct = ((window.pageYOffset || doc.scrollTop) / scrollable) * 100;
+    for (var i = 0; i < marks.length; i++) {
+      var m = marks[i];
+      if (pct >= m && !hit[m]) {
+        hit[m] = true;
+        if (window.sgTrack) window.sgTrack('scroll_depth', { percent_scrolled: m });
+      }
+    }
+  }
+
+  window.addEventListener('scroll', function () {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(depth);
+  }, { passive: true });
+
+  /* ── 4. ATTRIBUTION THROUGH TO STRIPE ────────────────────────────────────
+     Stripe Payment Links accept client_reference_id, and it comes back on
+     the checkout.session.completed event. Without it a sale from an ad is
+     indistinguishable from a sale from the newsletter once the buyer leaves
+     the site. Stripe restricts the value to letters, numbers, hyphen and
+     underscore, max 200 characters, so everything gets scrubbed.
+
+     track.js already fires begin_checkout on these same links, so nothing
+     here needs to touch analytics — this only rewrites the href. */
+  function param(name) {
+    var m = new RegExp('[?&]' + name + '=([^&]*)').exec(window.location.search);
+    return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : '';
+  }
+
+  function clean(s) {
+    return String(s).replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40);
+  }
+
+  var ref = [
+    clean(param('utm_source') || 'direct'),
+    clean(param('utm_campaign') || 'none'),
+    clean(param('utm_content') || param('gclid') || param('fbclid') || 'x')
+  ].join('__').slice(0, 200);
+
+  var links = document.querySelectorAll('a[href*="buy.stripe.com"], a[href*="checkout.shanegring.com"]');
+  for (var j = 0; j < links.length; j++) {
+    var href = links[j].getAttribute('href');
+    links[j].setAttribute(
+      'href',
+      href + (href.indexOf('?') > -1 ? '&' : '?') + 'client_reference_id=' + encodeURIComponent(ref)
+    );
+  }
+
+  /* ── 5. THE SECTION RAIL ─────────────────────────────────────────────────
+     Hidden over the hero, where it would sit on the art, and over the
+     footer, where the page is done. The section whose
+     body crosses the middle of the viewport is the current one. */
+  var rail = document.getElementById('hd-rail');
+  var heroEl = document.querySelector('.hd-hero');
+  if (rail && heroEl && 'IntersectionObserver' in window) {
+    // Off over the hero and again once the footer is on screen.
+    var footEl = document.querySelector('footer');
+    var edges = { hero: true, foot: false };
+    var edgeWatch = new IntersectionObserver(function (entries) {
+      for (var e = 0; e < entries.length; e++) {
+        edges[entries[e].target === heroEl ? 'hero' : 'foot'] = entries[e].isIntersecting;
+      }
+      rail.classList.toggle('is-visible', !edges.hero && !edges.foot);
+    });
+    edgeWatch.observe(heroEl);
+    if (footEl) edgeWatch.observe(footEl);
+
+    var railLinks = rail.querySelectorAll('a');
+    var spy = new IntersectionObserver(function (entries) {
+      for (var k = 0; k < entries.length; k++) {
+        if (!entries[k].isIntersecting) continue;
+        for (var l = 0; l < railLinks.length; l++) {
+          if (railLinks[l].getAttribute('href') === '#' + entries[k].target.id) {
+            railLinks[l].setAttribute('aria-current', 'true');
+          } else {
+            railLinks[l].removeAttribute('aria-current');
+          }
+        }
+      }
+    }, { rootMargin: '-50% 0px -50% 0px' });
+    for (var m = 0; m < railLinks.length; m++) {
+      var target = document.getElementById(railLinks[m].getAttribute('href').slice(1));
+      if (target) spy.observe(target);
+    }
+  }
+})();
+</script>
+  </div>
+</BaseLayout>

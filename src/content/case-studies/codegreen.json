@@ -1,0 +1,110 @@
+{
+  "slug": "codegreen",
+  "client": "CodeGreen",
+  "eyebrow": "Case study · CodeGreen",
+  "h1": {
+    "pre": "Every service, sorted by ",
+    "u": "where the building is in its life",
+    "post": "."
+  },
+  "sub": "CodeGreen is Pinchin's US arm. I reorganized how it presents its services around the life cycle of a building, and how it shows up in local search.",
+  "logo": {
+    "src": "/images/work/codegreen/logo.webp",
+    "alt": "CodeGreen"
+  },
+  "hero": {
+    "src": "/images/work/codegreen/hero.webp",
+    "alt": ""
+  },
+  "numbers": [
+    {
+      "value": "5",
+      "label": "life-cycle phase pages, live on codegreen.com"
+    },
+    {
+      "value": "716",
+      "label": "search clicks in October 2026"
+    },
+    {
+      "value": "262",
+      "label": "files in the Life Cycle logo package"
+    }
+  ],
+  "beforeAfter": {
+    "eyebrow": "The starting point",
+    "heading": "Owners think in building stages. The site listed services.",
+    "body": "Owners come to CodeGreen at a stage in a building's life. The old site made them translate that into a service list.",
+    "beforeLabel": "What it ran on",
+    "beforeBody": "A service list, separate city pages, and Google listings that didn't match the offices.",
+    "afterLabel": "What it runs on now",
+    "afterBody": "A Life Cycle section with five phase pages, a matching mark and graphic, and Google listings kept current by city."
+  },
+  "work": {
+    "eyebrow": "The work",
+    "heading": "Site, brand and local search.",
+    "rows": [
+      {
+        "title": "Life Cycle site",
+        "body": "An overview, five phase pages, a new homepage and navigation, live on codegreen.com."
+      },
+      {
+        "title": "Brand",
+        "body": "A Life Cycle mark and graphic, with a 262-file logo package in seven colourways."
+      },
+      {
+        "title": "Local search",
+        "body": "Google Business listings audited and kept current, with hours and closures handled per city."
+      },
+      {
+        "title": "Regulation guides",
+        "body": "Keyword research for LL97, BERDO, DC BEPS and Miami's 40-year recertification, feeding a guide plan."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "src": "/images/work/codegreen/slide-1.webp",
+      "url": "codegreen.com",
+      "label": "Home"
+    },
+    {
+      "src": "/images/work/codegreen/slide-2.webp",
+      "url": "codegreen.com/phases",
+      "label": "Life cycle"
+    },
+    {
+      "src": "/images/work/codegreen/slide-3.webp",
+      "url": "codegreen.com/phases/acquisition-disposition",
+      "label": "Acquisition"
+    },
+    {
+      "src": "/images/work/codegreen/slide-4.webp",
+      "url": "codegreen.com/phases/renovation-repositioning",
+      "label": "Renovation"
+    },
+    {
+      "src": "/images/work/codegreen/slide-5.webp",
+      "url": "codegreen.com/locations/new-york",
+      "label": "New York"
+    },
+    {
+      "src": "/images/work/codegreen/slide-6.webp",
+      "url": "codegreen.com/energy-performance-sustainability",
+      "label": "Sustainability"
+    }
+  ],
+  "quote": {
+    "text": "Quote needed: CodeGreen on the Life Cycle site.",
+    "name": "CodeGreen",
+    "role": "Name and title pending approval",
+    "placeholder": true
+  },
+  "seo": {
+    "title": "CodeGreen: Every service sorted by where the building is in its life | Shane Gring",
+    "description": "CodeGreen's services now follow the life cycle of a building: five phase pages live on codegreen.com and 716 search clicks in October 2026."
+  },
+  "list": {
+    "tag": "CodeGreen",
+    "summary": "CodeGreen is Pinchin's US arm. I reorganized how it presents its services around the life cycle of a building, and how it shows up in local search."
+  }
+}

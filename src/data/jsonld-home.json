@@ -1,0 +1,242 @@
+[
+ {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "Person",
+    "@id": "https://shanegring.com/#person",
+    "name": "Shane Gring",
+    "givenName": "Shane",
+    "familyName": "Gring",
+    "url": "https://shanegring.com/",
+    "mainEntityOfPage": {
+     "@id": "https://shanegring.com/about#webpage"
+    },
+    "jobTitle": "Fractional Chief Operating Officer",
+    "description": "Shane Gring is a business operator based in Pittsburgh, Pennsylvania. He works as a fractional COO, operator, and consultant to founder-led companies, running an independent operating practice at shanegring.com. He is also the founder of Certainly and Method Lab.",
+    "image": {
+     "@type": "ImageObject",
+     "@id": "https://shanegring.com/#headshot",
+     "url": "https://shanegring.com/images/shane-gring.jpg",
+     "width": 800,
+     "height": 800,
+     "caption": "Shane Gring"
+    },
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pittsburgh",
+     "addressRegion": "PA",
+     "addressCountry": "US"
+    },
+    "alumniOf": {
+     "@type": "CollegeOrUniversity",
+     "name": "Miami University"
+    },
+    "sameAs": [
+     "https://www.linkedin.com/in/shanegring",
+     "https://x.com/ShaneGring",
+     "https://www.instagram.com/shanegring",
+     "https://www.youtube.com/@shanegring",
+     "https://www.usgbc.org/people/shane-gring",
+     "https://share.google/3QZGA2ZCmibHZQKqt"
+    ],
+    "affiliation": [
+     {
+      "@type": "Organization",
+      "name": "Certainly",
+      "url": "https://certainly.coop"
+     }
+    ],
+    "knowsAbout": [
+     "Fractional operations",
+     "Operational systems design",
+     "Founder-led company operations",
+     "Certification and credentialing",
+     "Methodology design",
+     "Worker cooperatives",
+     "Marketing operations"
+    ],
+    "hasOccupation": {
+     "@type": "Occupation",
+     "name": "Fractional Chief Operating Officer",
+     "occupationLocation": {
+      "@type": "Country",
+      "name": "United States"
+     },
+     "skills": "Operations leadership, marketing operations, revenue operations, methodology design, certification system design, governance"
+    },
+    "worksFor": {
+     "@id": "https://shanegring.com/#practice"
+    },
+    "makesOffer": [
+     {
+      "@id": "https://shanegring.com/scan#app"
+     },
+     {
+      "@id": "https://shanegring.com/read#service"
+     },
+     {
+      "@id": "https://shanegring.com/autopilot#service"
+     },
+     {
+      "@id": "https://shanegring.com/#map"
+     },
+     {
+      "@id": "https://shanegring.com/site#service"
+     },
+     {
+      "@id": "https://shanegring.com/fix#service"
+     },
+     {
+      "@id": "https://shanegring.com/install#service"
+     },
+     {
+      "@id": "https://shanegring.com/session#service"
+     },
+     {
+      "@id": "https://shanegring.com/handled#service"
+     }
+    ]
+   },
+   {
+    "@type": "Organization",
+    "@id": "https://shanegring.com/#practice",
+    "name": "Shane Gring",
+    "legalName": "SOEN, LLC",
+    "url": "https://shanegring.com/",
+    "sameAs": [
+     "https://share.google/3QZGA2ZCmibHZQKqt"
+    ],
+    "description": "An independent operating practice serving founder-led companies. Services range from operational diagnostics to embedded fractional operating partnership.",
+    "founder": {
+     "@id": "https://shanegring.com/#person"
+    },
+    "employee": {
+     "@id": "https://shanegring.com/#person"
+    },
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://shanegring.com/apple-touch-icon.png",
+     "width": 180,
+     "height": 180
+    },
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "650 Washington Rd, Suite 205",
+     "addressLocality": "Pittsburgh",
+     "addressRegion": "PA",
+     "postalCode": "15228",
+     "addressCountry": "US"
+    },
+    "contactPoint": {
+     "@type": "ContactPoint",
+     "contactType": "sales",
+     "email": "shane@shanegring.com",
+     "url": "https://shanegring.com/contact",
+     "areaServed": "US",
+     "availableLanguage": "English"
+    },
+    "areaServed": [
+     {
+      "@type": "Country",
+      "name": "United States"
+     },
+     {
+      "@type": "City",
+      "name": "Pittsburgh"
+     },
+     {
+      "@type": "City",
+      "name": "Mt. Lebanon"
+     }
+    ]
+   },
+   {
+    "@type": "Service",
+    "@id": "https://shanegring.com/#map",
+    "name": "The Map",
+    "provider": {
+     "@id": "https://shanegring.com/#person"
+    },
+    "areaServed": {
+     "@type": "Country",
+     "name": "United States"
+    },
+    "serviceType": "Operating clarity engagement",
+    "description": "Three 90-minute working meetings over three weeks that extract the operating logic of a business and put it on paper as the Operating Memo, with a fixed-price build proposal as the memo's final page. The fee credits in full toward a build started within 60 days. Capped at four Maps a month. Pricing is public at shanegring.com/map.",
+    "url": "https://shanegring.com/map"
+   },
+   {
+    "@type": "WebSite",
+    "@id": "https://shanegring.com/#website",
+    "url": "https://shanegring.com/",
+    "name": "Shane Gring",
+    "description": "Personal site for Shane Gring. Operations rebuilds for founder-dependent businesses.",
+    "publisher": {
+     "@id": "https://shanegring.com/#person"
+    },
+    "inLanguage": "en-US"
+   },
+   {
+    "@type": "WebPage",
+    "@id": "https://shanegring.com/#webpage",
+    "url": "https://shanegring.com/",
+    "name": "Shane Gring: Operations for growing businesses, without hiring a COO or CMO",
+    "isPartOf": {
+     "@id": "https://shanegring.com/#website"
+    },
+    "about": {
+     "@id": "https://shanegring.com/#person"
+    },
+    "primaryImageOfPage": "https://shanegring.com/og-social.png",
+    "inLanguage": "en-US",
+    "speakable": {
+     "@type": "SpeakableSpecification",
+     "cssSelector": [
+      ".hero-headline",
+      ".hero-body",
+      ".offer-headline"
+     ]
+    }
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://shanegring.com/#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "What is a Map?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The Map is three 90-minute working meetings over three weeks that extract the operating logic of a business — what it really sells, who it really serves, how the work really happens — and put it on paper as the Operating Memo, with a fixed-price build proposal as the memo's final page. The fee is credited in full toward a build started within 60 days, pricing is public on the Map page, and it's capped at four Maps a month. Every Site build starts with one."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How does Shane Gring work with founder-dependent businesses?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "By going inside the work, the meetings, the calls only the founder can make, the standards only the founder can hold, and turning the way work gets done into something the rest of the company can actually run. Not by hiring a COO or CMO. Not by writing an org chart. Map the calls, write down the method, build the systems that let other people run the work without losing what made it good."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What happens after the Map?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The Map stands alone: you own the Operating Memo and can execute it with your own team or anyone else. If the Map points toward a rebuild, the memo's final page is a fixed-price proposal for the Site build, and the Map fee credits in full toward a build started within 60 days. After a build, the Autopilot keeps the site, the story, and the search and AI presence matched to the business — and the first Partner month is included with every build. The diagnostic steps are priced on their pages; the Site is fixed-price, scoped from the Map."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Where has Shane Gring worked?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Selected engagements include TeamBuildr (fractional marketing & revenue ops consultant), the International WELL Building Institute (technology & marketing partner across a ten-year engagement), SEAM Certification (fractional COO), and DRVN Golf (operations lead). Earlier work includes USGBC and a range of certification, methodology, and operations work inside Certainly."
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

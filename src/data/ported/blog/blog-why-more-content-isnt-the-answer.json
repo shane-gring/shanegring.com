@@ -1,0 +1,70 @@
+{
+ "title": "Why \"more content\" isn't the answer | Shane Gring",
+ "description": "If your cert org is publishing but still not converting, it's probably not a volume problem.",
+ "canonical": "https://shanegring.com/blog/why-more-content-isnt-the-answer",
+ "ogType": "article",
+ "ogTitle": "Why \"more content\" isn't the answer",
+ "ogDescription": "If your cert org is publishing but still not converting, it's probably not a volume problem.",
+ "twitterCard": "summary_large_image",
+ "twitterTitle": "Why \"more content\" isn't the answer",
+ "twitterDescription": "If your cert org is publishing but still not converting, it's probably not a volume problem.",
+ "ogImage": "https://shanegring.com/images/blog/why-more-content-isnt-the-answer.png",
+ "keywords": null,
+ "noindex": false,
+ "extraHead": [
+  "<meta property=\"article:published_time\" content=\"2025-08-19\">",
+  "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"Seeking Certainty\" href=\"/blog/feed.xml\">"
+ ],
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "NewsArticle",
+     "@id": "https://shanegring.com/blog/why-more-content-isnt-the-answer#article",
+     "headline": "Why \"more content\" isn't the answer",
+     "description": "If your cert org is publishing but still not converting, it's probably not a volume problem.",
+     "author": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "publisher": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "datePublished": "2025-08-19",
+     "dateModified": "2025-08-19",
+     "mainEntityOfPage": "https://shanegring.com/blog/why-more-content-isnt-the-answer",
+     "image": "https://shanegring.com/images/blog/why-more-content-isnt-the-answer.png",
+     "isPartOf": {
+      "@type": "Blog",
+      "@id": "https://shanegring.com/blog/#blog",
+      "name": "Seeking Certainty"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://shanegring.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Newsletter",
+       "item": "https://shanegring.com/blog/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Why \"more content\" isn't the answer",
+       "item": "https://shanegring.com/blog/why-more-content-isnt-the-answer"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scripts": []
+}

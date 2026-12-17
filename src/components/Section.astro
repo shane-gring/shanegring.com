@@ -1,0 +1,9 @@
+---
+// Vertical rhythm wrapper: 136px block padding (fluid), content inside the 1200px frame.
+// dark => white text for sections that sit on the dusk end of the canvas.
+interface Props { id?: string; dark?: boolean; class?: string; tight?: 'top' | 'bottom' | 'none'; }
+const { id, dark = false, class: cls = '', tight } = Astro.props;
+---
+<section id={id} class:list={['section', dark && 'on-dark', tight === 'top' && 'section--tight-top', cls]} style={tight === 'bottom' ? 'padding-bottom:0' : tight === 'none' ? 'padding-block:0' : undefined}>
+  <div class="wrap"><slot /></div>
+</section>

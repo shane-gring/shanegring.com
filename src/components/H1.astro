@@ -1,0 +1,7 @@
+---
+// Page title with the single rust-underlined phrase. One per page.
+// Usage: <H1 pre="Every project is the " u="same" post=" move." />
+interface Props { pre?: string; u: string; post?: string; class?: string; }
+const { pre = '', u, post = '', class: cls = '' } = Astro.props;
+---
+<h1 class:list={['h1', cls]}>{pre}<u class="hero-u">{u}</u>{post}</h1>

@@ -1,0 +1,16 @@
+---
+// Heading column (eyebrow + h2) on the left, content on the right.
+// <TwoCol eyebrow="How I work" title="…"> right-hand content </TwoCol>
+// wide => 420px head / 120px gap (home "How I work", About). Slot "head" overrides eyebrow/title.
+interface Props { eyebrow?: string; title?: string; wide?: boolean; bold?: boolean; flush?: boolean; level?: 2 | 1; }
+const { eyebrow, title, wide = false, bold = false, flush = false } = Astro.props;
+---
+<div class:list={['two-col', wide && 'two-col--wide']}>
+  <div class="two-col__head">
+    <slot name="head">
+      {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+      {title && <h2 class:list={['h2', bold && 'h2--bold']}>{title}</h2>}
+    </slot>
+  </div>
+  <div class:list={['two-col__body', flush && 'two-col__body--flush']}><slot /></div>
+</div>

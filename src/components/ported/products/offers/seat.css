@@ -1,0 +1,3 @@
+/* /seat: fractional COO explainer. Comparison rows, bullets and CTAs come from offer-base.css. */
+.offer-seat .om-compare-row p { max-width: 64ch; }
+.offer-seat .om-investment .btn-primary { font-size: 17px; padding: 18px 28px; }

@@ -1,0 +1,107 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://shanegring.com/guides/what-is-a-fractional-coo#article",
+   "headline": "What is a fractional COO? A plain answer, and how to tell if you need one.",
+   "description": "A fractional COO is a part-time chief operating officer who runs a company's operations on a retainer instead of a salary. What the job is, how it differs from an interim COO or an ops manager, and how to tell whether you need one yet.",
+   "author": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "publisher": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "datePublished": "2026-07-27",
+   "dateModified": "2026-07-27",
+   "mainEntityOfPage": "https://shanegring.com/guides/what-is-a-fractional-coo",
+   "image": "https://shanegring.com/images/guides/what-is-a-fractional-coo.png",
+   "about": {
+    "@id": "https://shanegring.com/guides/what-is-a-fractional-coo#term"
+   }
+  },
+  {
+   "@type": "DefinedTerm",
+   "@id": "https://shanegring.com/guides/what-is-a-fractional-coo#term",
+   "name": "Fractional COO",
+   "description": "A part-time chief operating officer who runs a company's operations on a retainer instead of a full-time salary, usually a few days a month, building the systems and decision rules a growing business needs so the work stops routing through the founder."
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/guides/what-is-a-fractional-coo#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is a fractional COO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A fractional COO is a part-time chief operating officer who runs a company's operations on a retainer instead of a full-time salary. They work a few days a month, often across more than one company, building the systems and decision rules a growing business needs so the work stops routing through the founder."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does a fractional COO actually do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They take the operating logic that lives in the founder's head and turn it into systems other people can run: how work is scoped, priced, staffed, reviewed and handed off. In practice that means writing the decision rules, naming who owns what, building the tooling to hold it, and running the weekly and monthly rhythm that keeps it true."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between a fractional COO and an interim COO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A fractional COO is part-time and ongoing — a permanent seat filled a few days a month, indefinitely. An interim COO is full-time but temporary — one person's whole week for a defined stretch, usually covering a departure or leading a transition until a permanent COO is hired."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When do you need a fractional COO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually somewhere between $500K and $10M in revenue, when the business has outgrown the founder's head but cannot yet justify a $200K to $400K executive hire. The clearest signal is not size but routing: if good people wait on you before they can finish their work, the operating logic is still trapped in one place."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When do you not need a fractional COO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If the problem is that you have too little work rather than too little structure, an operator will not fix it — that is a demand problem. If you are under about $500K in revenue with no team, you are still the operations, and that is fine. And if you want someone to do the work rather than build the systems, you want a manager or a contractor, which costs less and fits better."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does a fractional COO cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fractional COO rates typically run $3,000 to $15,000 per month on a retainer, or roughly $150 to $350 per hour, against $200,000 to $400,000-plus all-in for a full-time COO. Most $500K to $10M businesses land in the $3,000 to $8,000 range."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://shanegring.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "What is a fractional COO?",
+     "item": "https://shanegring.com/guides/what-is-a-fractional-coo"
+    }
+   ]
+  }
+ ]
+}

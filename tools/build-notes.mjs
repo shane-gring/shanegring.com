@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * Builds /notes from the LinkedIn posts in notes/_data/posts.json, and
- * refreshes the "Lately" strip on the homepage.
+ * Builds /notes from the LinkedIn posts in public/notes/_data/posts.json,
+ * into the Astro sources (notes-index.json + bodies/notes-index.html).
  *
  *   node tools/build-notes.mjs
  *
@@ -23,19 +23,19 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { writeSource, PUBLIC } from './lib/astro-source.mjs';
 import {
   GTM_HEAD, GTM_BODY, LINKEDIN_HEAD, ANNOUNCE, NAV, footerHtml, subscribeForm, esc,
 } from './chrome.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const DATA = resolve(ROOT, 'notes/_data/posts.json');
-const OUT = resolve(ROOT, 'notes');
+const DATA = resolve(PUBLIC, 'notes/_data/posts.json');
 const SITE = 'https://shanegring.com';
 const LINKEDIN = 'https://www.linkedin.com/in/shanegring/';
 
 // Permalinks and engagement come from Ordinal's analytics endpoint, kept in
 // their own file so refreshing them does not mean rewriting every post body.
-const LINKEDIN_DATA = resolve(ROOT, 'notes/_data/linkedin.json');
+const LINKEDIN_DATA = resolve(PUBLIC, 'notes/_data/linkedin.json');
 const meta = JSON.parse(readFileSync(LINKEDIN_DATA, 'utf8'));
 
 const posts = JSON.parse(readFileSync(DATA, 'utf8')).sort((a, b) =>
@@ -255,98 +255,11 @@ ${posts.map(noteArticle).join('\n\n')}
 ${footerHtml()}
 `;
 
-mkdirSync(OUT, { recursive: true });
-writeFileSync(resolve(OUT, 'index.html'), page);
+// Astro: writes src/data/ported/blog/notes-index.json + bodies/notes-index.html
+// (rendered by src/pages/notes/index.astro). The old public/notes/index.html is gone.
+writeSource('notes-index', page, { md: 'notes/index.md' });
 console.log(`  /notes/  (${posts.length} notes)`);
 
-/* ------------------------------------------------------------------ *
- * Homepage rail
- *
- * Replaces whatever sits between the two marker comments on the homepage,
- * so the strip is regenerated rather than maintained by hand. If the
- * markers are missing the homepage is left alone and this says so, rather
- * than guessing where the block belongs.
- *
- * The rail is the same post card as /notes, cut down: a shorter byline, the
- * opening of the copy, and "see more". Truncation is done in CSS rather than
- * by cutting the string here, so the card never breaks a sentence in a place
- * that changes its meaning, and the full text is in the page for anything
- * reading the markup rather than the render.
- *
- * "See more" goes to the post on /notes rather than expanding the card in
- * place. Expanding one card in a horizontal rail pushes every other card's
- * height and shifts the page under the reader's cursor; the link keeps the
- * rail a fixed size and sends the interested reader to the archive, which is
- * what a homepage strip is for.
- * ------------------------------------------------------------------ */
-
-const RAIL_COUNT = 8;
-
-const HOME = resolve(ROOT, 'index.html');
-const START = '<!-- notes:start -->';
-const END = '<!-- notes:end -->';
-
-if (existsSync(HOME)) {
-  const home = readFileSync(HOME, 'utf8');
-  if (!home.includes(START) || !home.includes(END)) {
-    console.log('  index.html: no notes markers found, homepage left alone');
-  } else {
-    const strip = posts
-      .slice(0, RAIL_COUNT)
-      .map((p) => {
-        const li = meta[p.id];
-
-        const counts = [];
-        if (li?.likes) counts.push(`${li.likes} ${li.likes === 1 ? 'reaction' : 'reactions'}`);
-        if (li?.comments) counts.push(`${li.comments} ${li.comments === 1 ? 'comment' : 'comments'}`);
-
-        const art = p.images.length
-          ? `\n            <img class="home-note-art" src="/images/notes/${p.images[0].asset}.jpg" alt="" width="${p.images[0].w}" height="${p.images[0].h}" loading="lazy">`
-          : '';
-
-        const foot = counts.length
-          ? `\n            <span class="home-note-foot">${counts.join(' &middot; ')}</span>`
-          : '';
-
-        return `        <li>
-          <a class="home-note" href="/notes/#${p.id.slice(0, 8)}">
-            <span class="home-note-head">
-              <img class="home-note-avatar" src="/images/notes/avatar.jpg" alt="" width="40" height="40" loading="lazy">
-              <span class="home-note-who">
-                <span class="home-note-name">Shane Gring</span>
-                <span class="home-note-role">Fractional COO &middot; operations for expert-led businesses</span>
-                <span class="home-note-when"><time datetime="${p.date}">${shortDate(p.date)}</time></span>
-              </span>
-            </span>
-            <div class="home-note-copy">
-${toPlainParagraphs(p.copy, '              ')}
-            </div>
-            <span class="home-note-more">&hellip;see more</span>${art}${foot}
-          </a>
-        </li>`;
-      })
-      .join('\n');
-
-    // The homepage has its own section conventions (section-title, fade-in)
-    // rather than the om- classes the generated sections use.
-    const block = `${START}
-<section class="home-notes fade-in">
-  <div class="container">
-    <span class="section-eyebrow">Lately</span>
-    <h2 class="section-title">Notes from the work.</h2>
-    <ul class="home-note-rail">
-${strip}
-    </ul>
-    <a class="cs-back" href="/notes/">All ${posts.length} notes <span class="btn-arrow">&rarr;</span></a>
-  </div>
-</section>
-${END}`;
-
-    const next = home.replace(
-      new RegExp(`${START}[\\s\\S]*?${END}`),
-      () => block
-    );
-    writeFileSync(HOME, next);
-    console.log('  index.html: Lately strip refreshed');
-  }
-}
+// The homepage is src/pages/index.astro now. The old "Lately" strip refresh
+// (which rewrote index.html between <!-- notes:start/end --> markers) is retired;
+// edit the strip in src/pages/index.astro if it should change.

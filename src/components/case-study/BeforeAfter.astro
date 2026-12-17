@@ -1,0 +1,28 @@
+---
+import Eyebrow from '../Eyebrow.astro';
+import Card from '../Card.astro';
+interface Props {
+  eyebrow: string; heading: string; body: string;
+  beforeLabel: string; beforeBody: string; afterLabel: string; afterBody: string;
+}
+const { eyebrow, heading, body, beforeLabel, beforeBody, afterLabel, afterBody } = Astro.props;
+---
+<section class="section">
+  <div class="wrap cs-ba">
+    <div class="two-col">
+      <div class="two-col__head"><Eyebrow>{eyebrow}</Eyebrow><h2 class="h2">{heading}</h2></div>
+      <div class="two-col__body"><p class="body-xl">{body}</p></div>
+    </div>
+    <div class="cs-ba__cards">
+      <Card class="cs-ba__card"><Eyebrow>{beforeLabel}</Eyebrow><p class="body-lg">{beforeBody}</p></Card>
+      <Card class="cs-ba__card"><Eyebrow>{afterLabel}</Eyebrow><p class="body-lg">{afterBody}</p></Card>
+    </div>
+  </div>
+</section>
+
+<style>
+  .cs-ba { display: flex; flex-direction: column; gap: 72px; }
+  .cs-ba__cards { display: flex; gap: 56px; padding-right: 8px; }
+  :global(.cs-ba__card) { flex: 1 1 0; display: flex; flex-direction: column; gap: 14px; }
+  @media (max-width: 1023px) { .cs-ba { gap: 40px; } .cs-ba__cards { flex-direction: column; gap: 20px; padding-right: 0; } }
+</style>

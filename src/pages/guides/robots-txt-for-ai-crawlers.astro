@@ -1,0 +1,274 @@
+---
+import GuideLayout from '../../components/ported/guides/GuideLayout.astro';
+import ld from '../../data/jsonld-guides-robots-txt-for-ai-crawlers.json';
+---
+<GuideLayout
+  title={"Robots.txt for AI crawlers: the exact lines, plus a minimal llms.txt | Shane Gring"}
+  description={"The exact robots.txt lines to allow or block GPTBot, ClaudeBot, anthropic-ai, PerplexityBot, and Google-Extended — plus a minimal llms.txt. Ten minutes, and your AI crawl policy is stated instead of implied."}
+  canonical={"https://shanegring.com/guides/robots-txt-for-ai-crawlers"}
+  ogType={"article"}
+  ogTitle={"Robots.txt for AI crawlers: the exact lines, plus a minimal llms.txt"}
+  ogDescription={"The exact robots.txt lines to allow or block GPTBot, ClaudeBot, PerplexityBot, and Google-Extended — plus a minimal llms.txt. Ten minutes, stated instead of implied."}
+  twitterTitle={"Robots.txt for AI crawlers: the exact lines, plus a minimal llms.txt"}
+  twitterDescription={"Allow or block GPTBot, ClaudeBot, PerplexityBot, and Google-Extended with the exact lines — plus a minimal llms.txt."}
+  ogImage={"https://shanegring.com/images/guides/robots-txt-for-ai-crawlers.png"}
+  ogImageAlt={"A harbor master at dusk painting clear pictogram rules onto a signboard at the dock gate while a queue of small boats waits on the water"}
+  ogImageWidth={"1456"}
+  ogImageHeight={"816"}
+  twitterImageAlt={"A harbor master at dusk painting clear pictogram rules onto a signboard at the dock gate while a queue of small boats waits on the water"}
+  jsonLd={ld}
+>
+<article>
+  <section class="om-hero">
+    <div class="container">
+      <a href="/guides/" class="cs-back"><span class="btn-arrow">&larr;</span> All guides</a>
+
+      <span class="section-eyebrow">Guide &middot; feeds The Scan</span>
+      <h1 class="cs-hook">Declare your AI crawl policy. Here are the exact lines.</h1>
+
+      <p class="om-lede">
+        Right now your site has an AI crawl policy whether you wrote
+        one or not — silence just means "whatever each bot decides."
+        This guide is the ten-minute fix: the exact robots.txt lines
+        for the AI crawlers that matter, the allow and the block
+        variants, how to check they took, and the minimal llms.txt
+        that goes with them. If you're still deciding <em>whether</em>
+        to open or close the door, start with
+        <a href="/guides/should-i-block-ai-crawlers">the trade behind
+        blocking AI crawlers</a> — this page is for when you've
+        decided and want it written down.
+      </p>
+
+      <img class="om-hero-img" src="/images/guides/robots-txt-for-ai-crawlers.png" alt="A harbor master at dusk painting clear pictogram rules onto a signboard at the dock gate while a queue of small boats waits on the water" width="1456" height="816" loading="lazy">
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">Where the file lives, and how the rules work</h2>
+
+      <p>
+        robots.txt is one plain-text file at the root of your host:
+        <code>yoursite.com/robots.txt</code>. Not in a folder, not
+        one per page — <strong>one file, at the root, per host</strong> (a
+        <code>www</code> and non-<code>www</code> version each read
+        their own).
+      </p>
+      <p>
+        The format is blocks. Each block names an agent, then lists
+        what it may or may not read. A crawler looks for the block
+        that names it; if none does, it falls back to the
+        <code>User-agent: *</code> block; if there's no file at all,
+        everything is allowed by default. That default is why most
+        sites' policy is implied — the bots are reading you because
+        you never said anything.
+      </p>
+      <p>
+        Implied and stated are different things. <strong>A stated policy
+        survives the next developer</strong>, the next replatform, the next
+        security plugin. An implied one lasts until someone pastes a
+        template over it.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">The five agents worth naming</h2>
+
+      <ul class="cs-bullets cs-bullets-rich">
+        <li>
+          <strong>GPTBot</strong> — OpenAI. Feeds model training and
+          the reading ChatGPT does.
+        </li>
+        <li>
+          <strong>ClaudeBot</strong> — Anthropic's crawler, the one
+          that fetches pages.
+        </li>
+        <li>
+          <strong>anthropic-ai</strong> — Anthropic's training
+          token. Name both to cover Anthropic fully.
+        </li>
+        <li>
+          <strong>PerplexityBot</strong> — Perplexity, the answer
+          engine that cites sources.
+        </li>
+        <li>
+          <strong>Google-Extended</strong> — not a crawler but a
+          switch: it controls whether Google may use your content for
+          AI training and AI features. Blocking it does
+          <em>not</em> touch regular Google search — that's
+          Googlebot, a different name, and you almost certainly want
+          it left alone.
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">The open door, written down</h2>
+
+      <p>
+        For most expert-led services businesses — where the site is
+        marketing for judgment you sell in engagements — the right
+        policy is <strong>open, on purpose</strong>. Yes, no rule already means
+        allowed. Writing the allows anyway is the point: the file now
+        says what you decided, and a future template can't silently
+        reverse it without someone noticing the difference.
+      </p>
+
+      <pre class="guide-code"># AI crawlers: allowed, on purpose.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://yoursite.com/sitemap.xml</pre>
+
+      <p>
+        Want the door open but one room private? Rules within a block
+        stack — disallow the directory, allow the rest:
+      </p>
+
+      <pre class="guide-code">User-agent: GPTBot
+Disallow: /members/
+Allow: /</pre>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">The closed door, written down</h2>
+
+      <p>
+        If your content is the product — you sell the words, the
+        data, the course material — the block looks like this. Note
+        what's missing: no <code>User-agent: *</code> disallow, and
+        no Googlebot block. You're turning away AI readers, not
+        leaving search.
+      </p>
+
+      <pre class="guide-code"># AI crawlers: blocked, on purpose.
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /</pre>
+
+      <p>
+        One honest caveat, stated once: robots.txt is a convention.
+        Reputable crawlers honor it; hostile scrapers ignore it. That
+        doesn't weaken the file — the crawlers that decide your
+        visibility are the reputable ones — it just means robots.txt
+        is policy, not security.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">Check it took</h2>
+
+      <p>
+        Open <code>yoursite.com/robots.txt</code> in a browser and
+        read what's actually there. Not what you uploaded — <strong>what the
+        server serves</strong>. On site builders (Wix, Squarespace, Webflow,
+        Shopify) the file is generated from a settings screen, so
+        edit it there, then check the URL again.
+      </p>
+      <p>
+        Three things that quietly break the file: it isn't at the
+        root; the agent name is misspelled (they're case-insensitive,
+        but <code>GPT-Bot</code> matches nothing); or a stray
+        <code>Disallow: /</code> sits under
+        <code>User-agent: *</code> from staging and outranks
+        everything you just wrote. Crawlers refetch the file on their
+        own schedule — figure a day before behavior changes.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">The llms.txt that goes with it</h2>
+
+      <p>
+        robots.txt says who may read. llms.txt says what to read
+        first — a briefing you write so machines stop assembling one
+        from scraps. The minimal version is four parts, plain text,
+        at <code>yoursite.com/llms.txt</code>:
+      </p>
+
+      <pre class="guide-code"># Your Business Name
+
+> One sentence: who you help, and with what.
+
+## Offers
+- [The Assessment](https://yoursite.com/assessment) — what it is, $X.
+- [The Program](https://yoursite.com/program) — what it is, $Y/month.
+
+## Contact
+- Email: you@yourbusiness.com
+- Site: https://yoursite.com</pre>
+
+      <p>
+        Facts, prices, links. No marketing language — machines quote
+        a briefing better than a brochure. An hour of writing, no
+        developer, and it compounds with everything else that makes
+        <a href="/guides/can-ai-read-my-website">your site readable
+        to AI</a>: the same telling-instead-of-guessing that
+        <a href="/guides/seo-basics-that-cost-nothing">the free
+        search signals</a> do page by page.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section om-investment">
+    <div class="container">
+      <h2 class="cs-section-title">Ten minutes, then verify it</h2>
+
+      <p class="guide-cta-line">
+        <strong>The free Site Readiness Scan checks this exact
+        thing</strong> — whether your robots.txt names the AI bots,
+        whether llms.txt exists, whether a leftover disallow is
+        overruling the policy you just wrote — along with the
+        structure and content signals machines read.
+      </p>
+
+      <a class="btn-primary" href="/scan">
+        Run the free Scan <span class="btn-arrow">&rarr;</span>
+      </a>
+
+      <p>
+        If the doors are open and stated but the answers about your
+        business still come back wrong, the problem is deeper than
+        the front door — <a href="/read">the Read</a> ($450) finds
+        where it lives and ranks the fixes.
+      </p>
+    </div>
+  </section>
+  </article>
+</GuideLayout>

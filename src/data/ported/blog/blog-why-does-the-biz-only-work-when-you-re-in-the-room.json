@@ -1,0 +1,70 @@
+{
+ "title": "Why does the biz only work when you're in the room? | Shane Gring",
+ "description": "Why does the biz only work when you're in the room?",
+ "canonical": "https://shanegring.com/blog/why-does-the-biz-only-work-when-you-re-in-the-room",
+ "ogType": "article",
+ "ogTitle": "Why does the biz only work when you're in the room?",
+ "ogDescription": "Why does the biz only work when you're in the room?",
+ "twitterCard": "summary_large_image",
+ "twitterTitle": "Why does the biz only work when you're in the room?",
+ "twitterDescription": "Why does the biz only work when you're in the room?",
+ "ogImage": "https://shanegring.com/og-social.png",
+ "keywords": null,
+ "noindex": false,
+ "extraHead": [
+  "<meta property=\"article:published_time\" content=\"2026-08-20\">",
+  "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"Seeking Certainty\" href=\"/blog/feed.xml\">"
+ ],
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "NewsArticle",
+     "@id": "https://shanegring.com/blog/why-does-the-biz-only-work-when-you-re-in-the-room#article",
+     "headline": "Why does the biz only work when you're in the room?",
+     "description": "Why does the biz only work when you're in the room?",
+     "author": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "publisher": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "datePublished": "2026-08-20",
+     "dateModified": "2026-08-20",
+     "mainEntityOfPage": "https://shanegring.com/blog/why-does-the-biz-only-work-when-you-re-in-the-room",
+     "image": "https://shanegring.com/og-social.png",
+     "isPartOf": {
+      "@type": "Blog",
+      "@id": "https://shanegring.com/blog/#blog",
+      "name": "Seeking Certainty"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://shanegring.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Newsletter",
+       "item": "https://shanegring.com/blog/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Why does the biz only work when you're in the room?",
+       "item": "https://shanegring.com/blog/why-does-the-biz-only-work-when-you-re-in-the-room"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scripts": []
+}

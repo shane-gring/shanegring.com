@@ -1,0 +1,182 @@
+[
+ {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "Person",
+    "@id": "https://shanegring.com/#person",
+    "name": "Shane Gring",
+    "givenName": "Shane",
+    "familyName": "Gring",
+    "url": "https://shanegring.com/",
+    "mainEntityOfPage": {
+     "@id": "https://shanegring.com/about#webpage"
+    },
+    "jobTitle": "Fractional Chief Operating Officer",
+    "description": "Shane Gring is a business operator based in Pittsburgh, Pennsylvania. He works as a fractional COO, operator, and consultant to founder-led companies, running an independent operating practice at shanegring.com. He is also the founder of Certainly and Method Lab.",
+    "image": {
+     "@type": "ImageObject",
+     "@id": "https://shanegring.com/#headshot",
+     "url": "https://shanegring.com/images/shane-gring.jpg",
+     "width": 800,
+     "height": 800,
+     "caption": "Shane Gring"
+    },
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Pittsburgh",
+     "addressRegion": "PA",
+     "addressCountry": "US"
+    },
+    "alumniOf": {
+     "@type": "CollegeOrUniversity",
+     "name": "Miami University"
+    },
+    "worksFor": {
+     "@id": "https://shanegring.com/#practice"
+    },
+    "hasOccupation": {
+     "@type": "Occupation",
+     "name": "Fractional Chief Operating Officer",
+     "occupationLocation": {
+      "@type": "Country",
+      "name": "United States"
+     },
+     "skills": "Operations leadership, marketing operations, revenue operations, methodology design, certification system design, governance"
+    },
+    "knowsAbout": [
+     "Fractional operations",
+     "Operational systems design",
+     "Founder-led company operations",
+     "Certification and credentialing",
+     "Methodology design",
+     "Worker cooperatives",
+     "Marketing operations"
+    ],
+    "sameAs": [
+     "https://www.linkedin.com/in/shanegring",
+     "https://x.com/ShaneGring",
+     "https://www.instagram.com/shanegring",
+     "https://www.youtube.com/@shanegring",
+     "https://www.usgbc.org/people/shane-gring",
+     "https://share.google/3QZGA2ZCmibHZQKqt"
+    ],
+    "affiliation": [
+     {
+      "@type": "Organization",
+      "name": "Certainly",
+      "url": "https://certainly.coop"
+     }
+    ]
+   },
+   {
+    "@type": "Organization",
+    "@id": "https://shanegring.com/#practice",
+    "name": "Shane Gring",
+    "legalName": "SOEN, LLC",
+    "url": "https://shanegring.com/",
+    "sameAs": [
+     "https://share.google/3QZGA2ZCmibHZQKqt"
+    ],
+    "description": "An independent operating practice serving founder-led companies. Services range from operational diagnostics to embedded fractional operating partnership.",
+    "founder": {
+     "@id": "https://shanegring.com/#person"
+    },
+    "employee": {
+     "@id": "https://shanegring.com/#person"
+    },
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://shanegring.com/apple-touch-icon.png",
+     "width": 180,
+     "height": 180
+    },
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "650 Washington Rd, Suite 205",
+     "addressLocality": "Pittsburgh",
+     "addressRegion": "PA",
+     "postalCode": "15228",
+     "addressCountry": "US"
+    },
+    "contactPoint": {
+     "@type": "ContactPoint",
+     "contactType": "sales",
+     "email": "shane@shanegring.com",
+     "url": "https://shanegring.com/contact",
+     "areaServed": "US",
+     "availableLanguage": "English"
+    },
+    "areaServed": [
+     {
+      "@type": "Country",
+      "name": "United States"
+     },
+     {
+      "@type": "City",
+      "name": "Pittsburgh"
+     },
+     {
+      "@type": "City",
+      "name": "Mt. Lebanon"
+     }
+    ]
+   },
+   {
+    "@type": "WebSite",
+    "@id": "https://shanegring.com/#website",
+    "url": "https://shanegring.com/",
+    "name": "Shane Gring",
+    "publisher": {
+     "@id": "https://shanegring.com/#person"
+    },
+    "inLanguage": "en-US"
+   },
+   {
+    "@type": "ProfilePage",
+    "@id": "https://shanegring.com/about#webpage",
+    "url": "https://shanegring.com/about",
+    "dateModified": "2026-08-27",
+    "mainEntity": {
+     "@id": "https://shanegring.com/#person"
+    },
+    "name": "About Shane Gring",
+    "description": "Shane Gring is a fractional COO in Pittsburgh who builds the operating layer founder-led businesses have outgrown. Founder of Certainly and Method Lab.",
+    "isPartOf": {
+     "@id": "https://shanegring.com/#website"
+    },
+    "about": {
+     "@id": "https://shanegring.com/#person"
+    },
+    "primaryImageOfPage": {
+     "@id": "https://shanegring.com/#headshot"
+    },
+    "inLanguage": "en-US",
+    "speakable": {
+     "@type": "SpeakableSpecification",
+     "cssSelector": [
+      ".cs-hook",
+      ".about-descriptor"
+     ]
+    }
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://shanegring.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "About Shane Gring",
+      "item": "https://shanegring.com/about"
+     }
+    ]
+   }
+  ]
+ }
+]

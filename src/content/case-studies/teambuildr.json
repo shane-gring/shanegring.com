@@ -1,0 +1,108 @@
+{
+  "slug": "teambuildr",
+  "client": "TeamBuildr",
+  "eyebrow": "Case study · TeamBuildr",
+  "h1": {
+    "pre": "Marketing work stuck for months is ",
+    "u": "shipping again",
+    "post": "."
+  },
+  "sub": "Marketing operations transition at TeamBuildr, the strength-and-conditioning platform behind 5,500+ organizations.",
+  "logo": {
+    "src": "/images/work/teambuildr/logo.svg",
+    "alt": "TeamBuildr"
+  },
+  "hero": {
+    "src": "/images/work/teambuildr/hero.webp",
+    "alt": ""
+  },
+  "numbers": [
+    {
+      "value": "5,500+",
+      "label": "organizations on the platform"
+    },
+    {
+      "value": "$10M+",
+      "label": "enterprise built without outside capital"
+    },
+    {
+      "value": "3",
+      "label": "threads running in parallel"
+    }
+  ],
+  "beforeAfter": {
+    "eyebrow": "The starting point",
+    "heading": "The team grew organically. The operations didn't.",
+    "body": "Top-of-funnel projects kept getting added and falling off the priority list. Months of backlog accumulated.",
+    "beforeLabel": "What it ran on",
+    "beforeBody": "Marketers trained in from inside the building. A way of working that had grown organically and reached its ceiling.",
+    "afterLabel": "What it runs on now",
+    "afterBody": "A team reorganized around existing skills, with new roles and accountability. AI workflows in production, backlogged work moving, and leadership in active coaching."
+  },
+  "work": {
+    "eyebrow": "The work",
+    "heading": "Three threads, one transition.",
+    "rows": [
+      {
+        "title": "Reshape the team",
+        "body": "Reorganize around what people are genuinely good at, not what their titles say. Flatter architecture, new roles, new accountability structures, done in the first few weeks."
+      },
+      {
+        "title": "Build AI into practice",
+        "body": "AI built into the team's actual workflows, so everyone ships fast inside the brand's design and editorial standards. The backlog that had been stuck is moving again."
+      },
+      {
+        "title": "Coach the new leadership",
+        "body": "Direct coaching of the new leadership tier on setting priorities now that production speed has changed, and on holding standards across AI-assisted work."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "src": "/images/work/teambuildr/slide-1.webp",
+      "url": "exceltrainingdesigns.com",
+      "label": "Excel Training Designs"
+    },
+    {
+      "src": "/images/work/teambuildr/slide-2.webp",
+      "url": "exceltrainingdesigns.com/templates/strength",
+      "label": "ETD templates"
+    },
+    {
+      "src": "/images/work/teambuildr/slide-3.webp",
+      "url": "lockerroom.teambuildr.com",
+      "label": "Locker Room"
+    },
+    {
+      "src": "/images/work/teambuildr/slide-4.webp",
+      "url": "lockerroom.teambuildr.com/audience/college",
+      "label": "Locker Room: college"
+    },
+    {
+      "src": "/images/work/teambuildr/slide-5.webp",
+      "url": "teambuildr.com",
+      "label": "TeamBuildr"
+    },
+    {
+      "src": "/images/work/teambuildr/slide-6.webp",
+      "url": "teambuildr.com/platform-strength",
+      "label": "Strength platform"
+    }
+  ],
+  "quote": {
+    "text": "“We grew our marketing team the same way we grew the business: organically, from the inside. Shane came in to help us make the next leap. The reorg, the AI workflows, the coaching of our new leadership, he's doing all three in parallel, and the team is shipping work that was stuck for months.”",
+    "name": "TeamBuildr leadership",
+    "role": "Name and title pending approval",
+    "placeholder": false
+  },
+  "seo": {
+    "title": "TeamBuildr: The team had outpaced the operations | Shane Gring",
+    "description": "Marketing operations transition at TeamBuildr, the strength-and-conditioning platform behind 5,500+ organizations. Three threads in parallel: reshape the team, build AI into workflows, coach the new leadership layer.",
+    "ogTitle": "TeamBuildr: The team had outpaced the operations",
+    "ogDescription": "A bootstrapped strength-and-conditioning platform whose marketing team had grown organically and reached its ceiling. Three threads in parallel: reshape the team, build AI into workflows, coach the leadership tier."
+  },
+  "list": {
+    "tag": "Marketing operations and AI",
+    "summary": "A bootstrapped strength-and-conditioning platform whose team had outpaced its operations. It powers 5,500+ organizations."
+  }
+}

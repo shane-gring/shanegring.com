@@ -1,0 +1,33 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaseStudy from '../../components/CaseStudy.astro';
+
+export async function getStaticPaths() {
+  const studies = await getCollection('case-studies');
+  return studies.map((e) => ({ params: { slug: e.data.slug }, props: { study: e.data } }));
+}
+const { study } = Astro.props;
+const url = `https://shanegring.com/work/${study.slug}`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://shanegring.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Recent work', item: 'https://shanegring.com/work/' },
+    { '@type': 'ListItem', position: 3, name: study.client, item: url },
+  ],
+};
+---
+<BaseLayout
+  title={study.seo.title}
+  description={study.seo.description}
+  canonical={url}
+  canvas="case"
+  ogType="article"
+  ogTitle={study.seo.ogTitle ?? study.seo.title}
+  ogDescription={study.seo.ogDescription ?? study.seo.description}
+  jsonLd={jsonLd}
+>
+  <CaseStudy study={study} />
+</BaseLayout>

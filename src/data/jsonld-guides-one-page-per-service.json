@@ -1,0 +1,82 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://shanegring.com/guides/one-page-per-service#article",
+   "headline": "One page per service: the simplest fix most expert sites skip",
+   "description": "Why every offer needs its own addressable page, what belongs on a service page that actually sells, and the one case where splitting pages backfires.",
+   "author": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "publisher": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "datePublished": "2026-07-15",
+   "dateModified": "2026-07-22",
+   "mainEntityOfPage": "https://shanegring.com/guides/one-page-per-service",
+   "image": "https://shanegring.com/images/guides/one-page-per-service.png"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/guides/one-page-per-service#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Should each service have its own page?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, if the service is a real offer with its own buyer, outcome, and price. A page is the unit search engines rank, AI engines cite, and buyers share. An offer without its own page is invisible to all three."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should a service page include?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Who it's for, the problem it solves, what you get, how long it takes, what it costs, and what happens next. If the buyer has to book a call to learn the basics, the page isn't doing its job."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I put pricing on service pages?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For productized and fixed-scope services, yes. Public pricing filters out mismatched buyers, builds trust with the right ones, and gives AI engines a fact to cite instead of a guess. Custom work can state a starting point."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When is one page per service a bad idea?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "When the pages would be thin near-duplicates — the same service renamed for five audiences with the nouns swapped. Engines read that as noise. Split by genuinely different offers, not by keyword variations."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://shanegring.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "One page per service",
+     "item": "https://shanegring.com/guides/one-page-per-service"
+    }
+   ]
+  }
+ ]
+}

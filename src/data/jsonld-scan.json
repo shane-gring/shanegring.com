@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://shanegring.com/scan#app",
+      "name": "Site Readiness Scan",
+      "url": "https://shanegring.com/scan",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "A free AI visibility check: enter a URL and get a scored read of what AI engines and LLMs can see, read and quote about the business, what they get wrong, and whether the site can drive its own SEO and content rather than being a brochure you maintain.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://shanegring.com/#person"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Shane Gring",
+          "item": "https://shanegring.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Site Readiness Scan",
+          "item": "https://shanegring.com/scan"
+        }
+      ]
+    }
+  ]
+}

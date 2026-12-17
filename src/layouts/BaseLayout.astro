@@ -1,0 +1,98 @@
+---
+import '../styles/global.css';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+
+export type CanvasVariant = 'home' | 'approach' | 'work' | 'about' | 'contact' | 'case';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Absolute canonical URL, e.g. https://shanegring.com/approach. Optional only when noindex. */
+  canonical?: string;
+  canvas?: CanvasVariant;
+  ogType?: string;
+  ogTitle?: string;
+  ogDescription?: string;
+  twitterTitle?: string;
+  twitterDescription?: string;
+  twitterCard?: 'summary' | 'summary_large_image';
+  ogImage?: string;
+  keywords?: string;
+  noindex?: boolean;
+  /** Full robots content override, e.g. 'noindex, nofollow'. Wins over `noindex`. */
+  robots?: string;
+  /** Alt text for og:image (defaults to the generic site alt) */
+  ogImageAlt?: string;
+  /** One or more JSON-LD objects (copied from the page's old <head>) */
+  jsonLd?: object | object[];
+}
+const {
+  title, description, canonical, canvas = 'home', ogType = 'website',
+  ogTitle = title, ogDescription = description, twitterTitle = ogTitle, twitterDescription = ogDescription,
+  twitterCard = 'summary_large_image', ogImage = 'https://shanegring.com/og-social.png', keywords,
+  noindex = false, robots, ogImageAlt = 'Shane Gring: Operations for growing businesses, without hiring a COO or CMO', jsonLd,
+} = Astro.props;
+const robotsContent = robots ?? (noindex ? 'noindex, follow' : 'index, follow');
+if (!canonical && !(noindex || /noindex/i.test(robotsContent))) throw new Error(`BaseLayout: canonical is required on indexable pages (${title})`);
+const ld = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+---
+<!doctype html>
+<html lang="en">
+<head>
+<script is:inline>(function(w,d,s,l,i){w[l]=w[l]||[];
+var h=w.location.hostname;if(h!=='shanegring.com'&&h!=='www.shanegring.com'&&w.location.search.indexOf('gtm_debug')<0)return;
+w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WHSTF58T');</script>
+<script is:inline>(function(){
+var h=window.location.hostname;if(h!=='shanegring.com'&&h!=='www.shanegring.com'&&window.location.search.indexOf('li_debug')<0)return;
+window._linkedin_partner_id='9807674';
+window._linkedin_data_partner_ids=window._linkedin_data_partner_ids||[];
+window._linkedin_data_partner_ids.push(window._linkedin_partner_id);
+if(!window.lintrk){window.lintrk=function(a,b){window.lintrk.q.push([a,b])};window.lintrk.q=[]}
+var s=document.getElementsByTagName('script')[0],b=document.createElement('script');
+b.type='text/javascript';b.async=true;b.src='https://snap.licdn.com/li.lms-analytics/insight.min.js';
+s.parentNode.insertBefore(b,s);
+})();</script>
+<meta charset="UTF-8" />
+<script is:inline>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("mo")</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{title}</title>
+<meta name="description" content={description} />
+{keywords && <meta name="keywords" content={keywords} />}
+<meta name="author" content="Shane Gring" />
+<meta name="robots" content={robotsContent} />
+{canonical && <link rel="canonical" href={canonical} />}
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<meta name="theme-color" content="#ffffff" />
+<meta property="og:type" content={ogType} />
+<meta property="og:title" content={ogTitle} />
+<meta property="og:description" content={ogDescription} />
+{canonical && <meta property="og:url" content={canonical} />}
+<meta property="og:site_name" content="Shane Gring" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:image" content={ogImage} />
+<meta property="og:image:alt" content={ogImageAlt} />
+<meta name="twitter:card" content={twitterCard} />
+<meta name="twitter:title" content={twitterTitle} />
+<meta name="twitter:description" content={twitterDescription} />
+<meta name="twitter:image" content={ogImage} />
+{ld.map((o) => <script type="application/ld+json" set:html={JSON.stringify(o)} />)}
+<slot name="head" />
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WHSTF58T" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class={`canvas canvas--${canvas}`}>
+  <Nav />
+  <main id="main"><slot /></main>
+</div>
+<Footer />
+<script>import "../scripts/motion.ts";</script>
+<script is:inline src="/track.js" defer></script>
+<script is:inline src="/subscribe.js" defer></script>
+</body>
+</html>

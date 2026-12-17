@@ -1,0 +1,76 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import H1 from '../../components/H1.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+import Section from '../../components/Section.astro';
+import TwoCol from '../../components/TwoCol.astro';
+import { workOrder } from '../../data/work-order';
+import ld from '../../data/jsonld-work.json';
+
+const all = await getCollection('case-studies');
+const studies = workOrder.map((s) => all.find((e) => e.data.slug === s)!.data);
+
+// Update the old 4-item ItemList in the copied JSON-LD to all studies.
+const graph = (ld[0] as any)['@graph'].map((n: any) =>
+  n['@type'] === 'ItemList'
+    ? { ...n, itemListElement: studies.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.client, url: `https://shanegring.com/work/${s.slug}` })) }
+    : n
+);
+const jsonLd = { ...(ld[0] as any), '@graph': graph };
+---
+<BaseLayout
+  title="Recent work: The same job, across very different businesses | Shane Gring"
+  description="Selected engagements: TeamBuildr, the International WELL Building Institute, Citadel EHS, SEAM Certification, DRVN Golf, Wingspan, Bigger Faster Stronger, Pinchin, CodeGreen and Dream Rentals. The same move underneath each one: get the operating logic out of people's heads and build the layer the team runs on."
+  canonical="https://shanegring.com/work/"
+  canvas="work"
+  ogTitle="Recent work: The same job, across very different businesses"
+  ogDescription="Eleven case studies in building the operating layer: get the operating logic out of people's heads and into a system the team runs."
+  twitterDescription="Eleven case studies in building the operating layer."
+  jsonLd={jsonLd}
+>
+  <Section class="hero">
+    <div class="hero__stack">
+      <Eyebrow>Work</Eyebrow>
+      <H1 pre="The same move, across very different " u="businesses" post="." />
+      <p class="lede hero__lede">A strength-and-conditioning platform, a global building standard, a first-of-its-kind certification, a golf methodology. Each time, the operating logic moved out of a few heads and into a system the team runs.</p>
+    </div>
+  </Section>
+
+  <Section>
+    <TwoCol eyebrow="Selected engagements" title="Eleven case studies." flush>
+      <ul class="work-list">
+        {studies.map((s) => (
+          <li>
+            <a class="work-item" href={`/work/${s.slug}`}>
+              <span class="work-item__logo"><img src={s.logo.src} alt="" loading="lazy" style={s.logo.filter ? `filter:${s.logo.filter}` : undefined} /></span>
+              <span class="work-item__text">
+                <span class="eyebrow">{s.list?.tag ?? s.client}</span>
+                <span class="work-item__summary">{s.list?.summary}</span>
+              </span>
+              <span class="work-item__cta">Case study →</span>
+              <span class="visually-hidden">: {s.client}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </TwoCol>
+  </Section>
+</BaseLayout>
+
+<style>
+  .work-list { list-style: none; margin: 0; padding: 0; }
+  .work-item { display: flex; align-items: center; gap: 28px; padding-block: 32px; text-decoration: none; color: inherit; }
+  .work-item__logo { flex: 0 0 130px; height: 40px; display: flex; align-items: center; }
+  .work-item__logo img { max-width: 130px; max-height: 40px; width: auto; height: auto; object-fit: contain; mix-blend-mode: multiply; }
+  .work-item__text { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+  .work-item__summary { font-size: 19px; line-height: 29px; color: var(--color-ink-2); }
+  .work-item__cta { flex: 0 0 100px; text-align: right; font-size: 15px; font-weight: 600; line-height: 18px; color: var(--color-ink); }
+  .work-item:hover .work-item__cta { text-decoration: underline; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  @media (max-width: 719px) {
+    .work-item { flex-wrap: wrap; gap: 12px 16px; padding-block: 24px; }
+    .work-item__text { flex-basis: 100%; order: 2; }
+    .work-item__cta { order: 1; margin-left: auto; }
+  }
+</style>

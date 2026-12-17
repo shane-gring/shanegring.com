@@ -1,0 +1,47 @@
+/* /handled only: trusted-by row, the twelve-month grid, About Shane, the section rail. */
+
+.hdl .trusted { padding-block: clamp(24px, 4vw, 48px); }
+.hdl .trusted-label { margin: 0 0 28px; font-size: 13px; line-height: 16px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-ink-3, #707070); }
+.hdl .trusted-grid { display: flex; flex-wrap: wrap; align-items: center; gap: 28px 56px; }
+.hdl .trusted-item { display: inline-flex; align-items: center; min-height: 40px; font-size: 16px; font-weight: 600; letter-spacing: -0.01em; color: var(--color-ink-2, #404040); }
+.hdl .trusted-item img { display: block; width: auto; height: auto; max-height: 36px; max-width: 160px; filter: grayscale(100%); mix-blend-mode: multiply; opacity: 0.7; transition: opacity 0.2s; }
+.hdl .trusted-item:hover img { opacity: 1; }
+.hdl .trusted-item:has(img) .trusted-wordmark { display: none; }
+
+/* twelve months */
+.hdl .hd-year { counter-reset: hd-month; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; }
+.hdl .hd-year li { counter-increment: hd-month; display: flex; flex-direction: column; gap: 8px; padding: 28px; background: var(--card-bg); border-radius: var(--radius-card, 14px); box-shadow: var(--card-shadow); }
+.hdl .hd-year li::before { content: "Month " counter(hd-month); font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-ink-3, #707070); }
+.hdl .hd-year h3 { margin: 0; font-size: 20px; line-height: 30px; font-weight: 600; letter-spacing: -0.025em; }
+.hdl .hd-year p { margin: 0; font-size: 16px; line-height: 25px; color: var(--color-ink-2, #404040); }
+.hdl #first-year > .container > .hd-sub:last-child { margin: 40px 0 0; }
+
+/* About Shane */
+.hdl .about-layout { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 40px; align-items: start; padding: 40px; background: var(--card-bg); border-radius: var(--radius-card, 14px); box-shadow: var(--card-shadow); }
+.hdl .about-portrait { display: block; width: 140px; height: 140px; object-fit: cover; border-radius: var(--radius-card, 14px); }
+.hdl .about-text p { margin: 0 0 16px; font-size: 18px; line-height: 28px; color: var(--color-ink-2, #404040); max-width: 720px; }
+.hdl .about-text p:last-child { margin-bottom: 0; }
+.hdl .about-text a { color: var(--color-ink, #111); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.hdl .hd-bots { margin-top: 56px; max-width: 920px; }
+.hdl .hd-bots h3 { margin: 0 0 12px; font-size: clamp(24px, 3vw, 30px); line-height: 1.2; font-weight: 600; letter-spacing: -0.025em; }
+.hdl .hd-bots > p { margin: 0 0 24px; font-size: 18px; line-height: 28px; color: var(--color-ink-2, #404040); }
+.hdl .hd-bots > p:last-child { margin: 24px 0 0; }
+
+/* section rail: only where there is clear room beside the 1200px frame */
+.hdl .hd-rail { display: none; }
+@media (min-width: 1700px) {
+  .hdl .hd-rail { display: block; position: fixed; z-index: 80; top: 50%; left: calc(50% - 600px - 216px); width: 184px; padding: 10px; transform: translateY(-50%); background: var(--card-bg-strong); border-radius: var(--radius-card, 14px); box-shadow: var(--card-shadow-lg); opacity: 0; visibility: hidden; transition: opacity 0.25s, visibility 0.25s; }
+  .hdl .hd-rail.is-visible { opacity: 1; visibility: visible; }
+}
+.hdl .hd-rail ol { margin: 0; padding: 0; list-style: none; }
+.hdl .hd-rail a { display: block; padding: 8px 12px; border-radius: 8px; font-size: 14px; line-height: 18px; font-weight: 500; color: var(--color-ink-3, #707070); text-decoration: none; }
+.hdl .hd-rail a:hover { color: var(--color-ink, #111); }
+.hdl .hd-rail a[aria-current] { background: rgba(0, 0, 0, 0.06); font-weight: 600; color: var(--color-ink, #111); }
+@media (prefers-reduced-motion: reduce) { .hdl .hd-rail { transition: none; } }
+
+@media (max-width: 1023px) { .hdl .hd-year { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 719px) {
+  .hdl .hd-year { grid-template-columns: minmax(0, 1fr); }
+  .hdl .about-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 28px; }
+  .hdl .about-portrait { width: 96px; height: 96px; }
+}

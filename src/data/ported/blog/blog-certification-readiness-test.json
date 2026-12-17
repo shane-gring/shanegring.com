@@ -1,0 +1,70 @@
+{
+ "title": "The Certification Readiness Test: 10 Questions to Know If Your IP Can Carry a Credential | Shane Gring",
+ "description": "Before you build anything, answer these 10 questions.",
+ "canonical": "https://shanegring.com/blog/certification-readiness-test",
+ "ogType": "article",
+ "ogTitle": "The Certification Readiness Test: 10 Questions to Know If Your IP Can Carry a Credential",
+ "ogDescription": "Before you build anything, answer these 10 questions.",
+ "twitterCard": "summary_large_image",
+ "twitterTitle": "The Certification Readiness Test: 10 Questions to Know If Your IP Can Carry a Credential",
+ "twitterDescription": "Before you build anything, answer these 10 questions.",
+ "ogImage": "https://shanegring.com/images/blog/certification-readiness-test.png",
+ "keywords": null,
+ "noindex": false,
+ "extraHead": [
+  "<meta property=\"article:published_time\" content=\"2026-02-03\">",
+  "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"Seeking Certainty\" href=\"/blog/feed.xml\">"
+ ],
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "NewsArticle",
+     "@id": "https://shanegring.com/blog/certification-readiness-test#article",
+     "headline": "The Certification Readiness Test: 10 Questions to Know If Your IP Can Carry a Credential",
+     "description": "Before you build anything, answer these 10 questions.",
+     "author": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "publisher": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "datePublished": "2026-02-03",
+     "dateModified": "2026-02-03",
+     "mainEntityOfPage": "https://shanegring.com/blog/certification-readiness-test",
+     "image": "https://shanegring.com/images/blog/certification-readiness-test.png",
+     "isPartOf": {
+      "@type": "Blog",
+      "@id": "https://shanegring.com/blog/#blog",
+      "name": "Seeking Certainty"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://shanegring.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Newsletter",
+       "item": "https://shanegring.com/blog/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "The Certification Readiness Test: 10 Questions to Know If Your IP Can Carry a Credential",
+       "item": "https://shanegring.com/blog/certification-readiness-test"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scripts": []
+}

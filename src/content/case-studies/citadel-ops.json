@@ -1,0 +1,112 @@
+{
+  "slug": "citadel-ops",
+  "client": "Citadel EHS",
+  "eyebrow": "Case study · Citadel EHS",
+  "h1": {
+    "pre": "Site visit to signed report, ",
+    "u": "in one system",
+    "post": "."
+  },
+  "sub": "Citadel's investigators moved each job across paper forms, a photo app and Word documents. Now one platform carries it from the field to the client.",
+  "logo": {
+    "src": "/images/work/citadel-ops/logo.webp",
+    "alt": "Citadel EHS"
+  },
+  "hero": {
+    "src": "/images/work/citadel-ops/hero.webp",
+    "alt": ""
+  },
+  "numbers": [
+    {
+      "value": "5",
+      "label": "apps: Field, Report, Schedule, Ops and Portal"
+    },
+    {
+      "value": "1",
+      "label": "record per job, from site visit to delivered report"
+    },
+    {
+      "value": "75",
+      "label": "field-app issues found and fixed in one sweep"
+    }
+  ],
+  "beforeAfter": {
+    "eyebrow": "The starting point",
+    "heading": "The investigations were sound. The paperwork around them wasn't.",
+    "body": "Field notes, photos, floor plans and reviews lived in different places, so every report was assembled by hand.",
+    "beforeLabel": "What it ran on",
+    "beforeBody": "Paper field forms, a separate photo app, Word reports and a project board.",
+    "afterLabel": "What it runs on now",
+    "afterBody": "Field captures the visit on a phone, Report drafts from it, reviewers and the industrial hygienist sign off in place, and clients get the result in their portal."
+  },
+  "work": {
+    "eyebrow": "The work",
+    "heading": "One job record, start to finish.",
+    "rows": [
+      {
+        "title": "Field",
+        "body": "A phone app for the site visit: rooms, readings, photos with dictated captions, and a required floor plan."
+      },
+      {
+        "title": "Report",
+        "body": "Drafts built from the field data with a fixed phrase bank, then QA/QC review and IH sign-off."
+      },
+      {
+        "title": "Ops",
+        "body": "Jobs, staff access, and an errors page that says whether anything was lost."
+      },
+      {
+        "title": "Portal",
+        "body": "Clients follow progress and download the finished report."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "src": "/images/work/citadel-ops/slide-1.webp",
+      "url": "ops.citadelehs.com",
+      "label": "Ops dashboard"
+    },
+    {
+      "src": "/images/work/citadel-ops/slide-2.webp",
+      "url": "ops.citadelehs.com/jobs",
+      "label": "Jobs"
+    },
+    {
+      "src": "/images/work/citadel-ops/slide-3.webp",
+      "url": "ops.citadelehs.com/field/jobs/2964.1001.0/18-1822",
+      "label": "Field"
+    },
+    {
+      "src": "/images/work/citadel-ops/slide-4.webp",
+      "url": "ops.citadelehs.com/report/jobs/2964.1002.0/A305",
+      "label": "Report"
+    },
+    {
+      "src": "/images/work/citadel-ops/slide-5.webp",
+      "url": "schedule.citadelehs.com",
+      "label": "Schedule"
+    },
+    {
+      "src": "/images/work/citadel-ops/slide-6.webp",
+      "url": "portal.citadelehs.com/c/cl-icac/investigations/2964.1001.0/18-1822",
+      "label": "Client portal"
+    }
+  ],
+  "quote": {
+    "text": "Quote needed: Citadel on the ops platform.",
+    "name": "Citadel EHS",
+    "role": "Name and title pending approval",
+    "placeholder": true
+  },
+  "seo": {
+    "title": "Citadel EHS ops platform: Site visit to signed report in one system | Shane Gring",
+    "description": "Citadel's investigators moved each job across paper forms, a photo app and Word documents. Now one platform of five apps carries it from the field to the client.",
+    "ogTitle": "Citadel EHS ops platform: Site visit to signed report in one system",
+    "ogDescription": "One record per job, from site visit to delivered report, across Field, Report, Schedule, Ops and Portal."
+  },
+  "list": {
+    "tag": "Citadel EHS operations platform",
+    "summary": "Citadel's investigators moved each job across paper forms, a photo app and Word documents."
+  }
+}

@@ -15,8 +15,9 @@
  * contents change, so fresh HTML can never ask for a stale copy. The query
  * string does not affect how Pages serves the file.
  *
- * This runs in CI before deploy (.github/workflows/deploy.yml), so it cannot
- * be forgotten after a CSS edit. --check reports what would change without
+ * This runs as part of `npm run build` on the built output in dist/, so it
+ * cannot be forgotten after a CSS edit. Astro's own _astro/ bundles are already
+ * content-hashed; this covers the unhashed files copied from public/. --check reports what would change without
  * writing, and exits non-zero if anything is stale.
  */
 
@@ -26,7 +27,13 @@ import { dirname, resolve, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { globSync } from 'node:fs';
 
-const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+// Operates on the Astro build output (dist/, or $OUT_DIR), never on sources.
+const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const ROOT = resolve(REPO, process.env.OUT_DIR || 'dist');
+if (!existsSync(ROOT)) {
+  console.error(`version-assets: ${ROOT} does not exist; run \`astro build\` first`);
+  process.exit(1);
+}
 const CHECK = process.argv.includes('--check');
 
 // Only assets that are referenced from a plain, unversioned path in the HTML.

@@ -1,0 +1,112 @@
+{
+  "slug": "citadel-ehs",
+  "client": "Citadel EHS",
+  "eyebrow": "Case study · Citadel EHS",
+  "h1": {
+    "pre": "50 quality leads a month from ",
+    "u": "search",
+    "post": ", three months after launch."
+  },
+  "sub": "A rebuilt marketing site on a modern stack, with every enquiry traced to the channel that produced it.",
+  "logo": {
+    "src": "/images/work/citadel-ehs/logo.webp",
+    "alt": "Citadel EHS"
+  },
+  "hero": {
+    "src": "/images/work/citadel-ehs/hero.webp",
+    "alt": ""
+  },
+  "numbers": [
+    {
+      "value": "#1",
+      "label": "on Google for “ehs consulting firms,” and it held"
+    },
+    {
+      "value": "15th → 7th",
+      "label": "for “environmental health and safety consulting”"
+    },
+    {
+      "value": "+56%",
+      "label": "weekly Google clicks, July to November (107 to 167)"
+    }
+  ],
+  "beforeAfter": {
+    "eyebrow": "The starting point",
+    "heading": "Enquiries arrived with no source.",
+    "body": "Citadel EHS has advised clients on environmental, health, safety and sustainability work since 1993, with offices coast to coast. It is growing by acquisition: Aurora Industrial Hygiene joined in May 2026.",
+    "beforeLabel": "What it ran on",
+    "beforeBody": "A WordPress marketing site, careers listings included. No way to trace an enquiry to the channel that produced it.",
+    "afterLabel": "What it runs on now",
+    "afterBody": "citadelehs.com on Next.js, with service, sector, office and project pages. Careers in one content system. Every enquiry traced to its channel."
+  },
+  "work": {
+    "eyebrow": "The work",
+    "heading": "A new site, and the measurement to run it.",
+    "rows": [
+      {
+        "title": "The site",
+        "body": "Rebuilt citadelehs.com on Next.js with service, sector, office and project pages, and moved the live domain over."
+      },
+      {
+        "title": "Careers",
+        "body": "Moved careers off WordPress into the new content system, so openings are managed in one place."
+      },
+      {
+        "title": "Measurement",
+        "body": "Conversion tracking in Google Tag Manager and GA4 for service inquiries, contact forms, newsletter signups, calls and emails."
+      },
+      {
+        "title": "Search",
+        "body": "Page one for “industrial hygiene Portland, Oregon.” Weekly impressions nearly doubled, from 10.2k to 19.3k."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "src": "/images/work/citadel-ehs/slide-1.webp",
+      "url": "citadelehs.com",
+      "label": "Home"
+    },
+    {
+      "src": "/images/work/citadel-ehs/slide-2.webp",
+      "url": "citadelehs.com/locations",
+      "label": "Locations"
+    },
+    {
+      "src": "/images/work/citadel-ehs/slide-3.webp",
+      "url": "citadelehs.com/services",
+      "label": "Services"
+    },
+    {
+      "src": "/images/work/citadel-ehs/slide-4.webp",
+      "url": "citadelehs.com/services/industrial-hygiene",
+      "label": "Industrial hygiene"
+    },
+    {
+      "src": "/images/work/citadel-ehs/slide-5.webp",
+      "url": "citadelehs.com/projects/rose-bowl-stadium",
+      "label": "Rose Bowl project"
+    },
+    {
+      "src": "/images/work/citadel-ehs/slide-6.webp",
+      "url": "citadelehs.com/about",
+      "label": "About"
+    }
+  ],
+  "quote": {
+    "text": "Quote needed: Citadel on leads from search since the rebuild.",
+    "name": "Citadel EHS",
+    "role": "Name and title pending approval",
+    "placeholder": true
+  },
+  "seo": {
+    "title": "Citadel EHS: 50 quality leads a month from search | Shane Gring",
+    "description": "A rebuilt marketing site on a modern stack, with every enquiry traced to its channel. Number one on Google for “ehs consulting firms” and weekly clicks up 56%.",
+    "ogTitle": "Citadel EHS: 50 quality leads a month from search",
+    "ogDescription": "A rebuilt marketing site on a modern stack, with every enquiry traced to the channel that produced it."
+  },
+  "list": {
+    "tag": "Website and measurement",
+    "summary": "A rebuilt marketing site with every enquiry traced to its channel. #1 on Google for “ehs consulting firms.”"
+  }
+}

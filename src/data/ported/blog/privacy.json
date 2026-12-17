@@ -1,0 +1,54 @@
+{
+ "title": "Privacy | Shane Gring",
+ "description": "What shanegring.com collects, why, and how to reach Shane about your data. Plain language: analytics, visitor identification, the contact form, the newsletter, and the free Scan.",
+ "canonical": "https://shanegring.com/privacy",
+ "ogType": "website",
+ "ogTitle": "Privacy | Shane Gring",
+ "ogDescription": "What shanegring.com collects, why, and how to reach Shane about your data.",
+ "twitterCard": "summary_large_image",
+ "twitterTitle": "Privacy | Shane Gring",
+ "twitterDescription": "What shanegring.com collects, why, and how to reach Shane about your data.",
+ "ogImage": "https://shanegring.com/og-social.png",
+ "keywords": null,
+ "noindex": false,
+ "extraHead": [],
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "PrivacyPolicy",
+     "@id": "https://shanegring.com/privacy#webpage",
+     "url": "https://shanegring.com/privacy",
+     "name": "Privacy | Shane Gring",
+     "about": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "publisher": {
+      "@id": "https://shanegring.com/#practice"
+     },
+     "dateModified": "2026-08-24",
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Shane Gring",
+       "item": "https://shanegring.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Privacy",
+       "item": "https://shanegring.com/privacy"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scripts": []
+}

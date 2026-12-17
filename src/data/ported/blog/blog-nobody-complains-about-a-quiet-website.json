@@ -1,0 +1,70 @@
+{
+ "title": "Nobody complains about a quiet website | Shane Gring",
+ "description": "Three checks you can run on your own site this week",
+ "canonical": "https://shanegring.com/blog/nobody-complains-about-a-quiet-website",
+ "ogType": "article",
+ "ogTitle": "Nobody complains about a quiet website",
+ "ogDescription": "Three checks you can run on your own site this week",
+ "twitterCard": "summary_large_image",
+ "twitterTitle": "Nobody complains about a quiet website",
+ "twitterDescription": "Three checks you can run on your own site this week",
+ "ogImage": "https://shanegring.com/og-social.png",
+ "keywords": null,
+ "noindex": false,
+ "extraHead": [
+  "<meta property=\"article:published_time\" content=\"2026-09-15\">",
+  "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"Seeking Certainty\" href=\"/blog/feed.xml\">"
+ ],
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "NewsArticle",
+     "@id": "https://shanegring.com/blog/nobody-complains-about-a-quiet-website#article",
+     "headline": "Nobody complains about a quiet website",
+     "description": "Three checks you can run on your own site this week",
+     "author": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "publisher": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "datePublished": "2026-09-15",
+     "dateModified": "2026-09-15",
+     "mainEntityOfPage": "https://shanegring.com/blog/nobody-complains-about-a-quiet-website",
+     "image": "https://shanegring.com/og-social.png",
+     "isPartOf": {
+      "@type": "Blog",
+      "@id": "https://shanegring.com/blog/#blog",
+      "name": "Seeking Certainty"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://shanegring.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Newsletter",
+       "item": "https://shanegring.com/blog/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Nobody complains about a quiet website",
+       "item": "https://shanegring.com/blog/nobody-complains-about-a-quiet-website"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scripts": []
+}

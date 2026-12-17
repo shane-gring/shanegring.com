@@ -1,0 +1,110 @@
+{
+  "slug": "pinchin",
+  "client": "Pinchin",
+  "eyebrow": "Case study · Pinchin",
+  "h1": {
+    "pre": "A US site for 19 offices, cut from 294 pages to ",
+    "u": "188",
+    "post": "."
+  },
+  "sub": "Pinchin is a Canadian environmental and engineering consulting firm with a US arm. The US site is in preview, and the work started with what Google could and couldn't read.",
+  "logo": {
+    "src": "/images/work/pinchin/logo.webp",
+    "alt": "Pinchin"
+  },
+  "hero": {
+    "src": "/images/work/pinchin/hero.webp",
+    "alt": ""
+  },
+  "numbers": [
+    {
+      "value": "169",
+      "label": "page titles rewritten and published"
+    },
+    {
+      "value": "19",
+      "label": "US office pages"
+    },
+    {
+      "value": "203 of 278",
+      "label": "sitemap URLs Google couldn't read"
+    }
+  ],
+  "beforeAfter": {
+    "eyebrow": "The starting point",
+    "heading": "Most of the site was invisible to Google.",
+    "body": "203 of 278 sitemap URLs were news posts that only rendered in the browser, and the locations page showed crawlers nothing but \"Loading…\".",
+    "beforeLabel": "What it ran on",
+    "beforeBody": "One site for Canada and the US, page titles that repeated the brand, and US offices without pages of their own.",
+    "afterLabel": "What it runs on now",
+    "afterBody": "169 rewritten titles, and a US site in preview with 188 pages and a page for each of its 19 offices."
+  },
+  "work": {
+    "eyebrow": "The work",
+    "heading": "Search first, then the site.",
+    "rows": [
+      {
+        "title": "Audit",
+        "body": "A crawl of the live site that found what Google couldn't read."
+      },
+      {
+        "title": "Titles",
+        "body": "169 page titles rewritten topic-first and published in approved batches."
+      },
+      {
+        "title": "US site",
+        "body": "Content tagged by region, with US copy for radon, infrastructure and sustainability."
+      },
+      {
+        "title": "Offices",
+        "body": "A page for each of the 19 US offices."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "src": "/images/work/pinchin/slide-1.webp",
+      "url": "pinchin.com",
+      "label": "Home"
+    },
+    {
+      "src": "/images/work/pinchin/slide-2.webp",
+      "url": "pinchin.com/locations",
+      "label": "Locations"
+    },
+    {
+      "src": "/images/work/pinchin/slide-3.webp",
+      "url": "pinchin.com/services",
+      "label": "Services"
+    },
+    {
+      "src": "/images/work/pinchin/slide-4.webp",
+      "url": "pinchin.com/services/environmental-site-assessments",
+      "label": "Site assessments"
+    },
+    {
+      "src": "/images/work/pinchin/slide-5.webp",
+      "url": "pinchin.com/markets",
+      "label": "Markets"
+    },
+    {
+      "src": "/images/work/pinchin/slide-6.webp",
+      "url": "pinchin.com/about",
+      "label": "About"
+    }
+  ],
+  "quote": {
+    "text": "Quote needed: Pinchin on the US work.",
+    "name": "Pinchin",
+    "role": "Name and title pending approval",
+    "placeholder": true
+  },
+  "seo": {
+    "title": "Pinchin: A US site for 19 offices, cut from 294 pages to 188 | Shane Gring",
+    "description": "Pinchin's US site is in preview with 188 pages and a page for each of its 19 offices. 169 page titles were rewritten and published."
+  },
+  "list": {
+    "tag": "Pinchin",
+    "summary": "Pinchin is a Canadian environmental and engineering consulting firm with a US arm. The US site is in preview, and the work started with what Google could and couldn't read."
+  }
+}

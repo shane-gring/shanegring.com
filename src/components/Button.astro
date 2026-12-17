@@ -1,0 +1,6 @@
+---
+// Black 8px-radius button/link. large => hero CTA size.
+interface Props { href: string; large?: boolean; class?: string; }
+const { href, large = false, class: cls = '' } = Astro.props;
+---
+<a href={href} class:list={['btn', large && 'btn--lg', cls]}><slot /></a>

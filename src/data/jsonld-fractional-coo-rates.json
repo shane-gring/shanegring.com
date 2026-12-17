@@ -1,0 +1,95 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shanegring.com/fractional-coo-rates#webpage",
+   "url": "https://shanegring.com/fractional-coo-rates",
+   "name": "Fractional COO Rates: What It Costs, With Real Numbers",
+   "description": "What fractional COO rates actually are, what drives the number, how it compares to a full-time COO hire, and published prices rather than a quote after a discovery call.",
+   "isPartOf": {
+    "@id": "https://shanegring.com/#website"
+   },
+   "about": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "inLanguage": "en-US",
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".cs-hook",
+     ".coo-definition"
+    ]
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/fractional-coo-rates#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How much does a fractional COO cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fractional COO rates typically run $3,000 to $15,000 per month on a retainer, or roughly $150 to $350 per hour. Most founder-led businesses between $500K and $10M in revenue land in the $3,000 to $8,000 a month range. That compares with $200,000 to $400,000-plus in total annual cost for a full-time COO once salary, bonus, benefits, payroll taxes and equity are counted."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a fractional COO salary?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There isn't one. A fractional COO is engaged, not employed - no salary, no benefits load, no payroll taxes, no severance, no long ramp. You pay a retainer or a fixed fee for an operating result, and you can scale the arrangement up or down as the business changes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What drives the price of a fractional COO engagement?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Four things: how many days a month you need, whether the work is building systems or running them, how much of the operating logic is already written down, and whether the operator is accountable for outcomes or only advising. The last two move the number most - undocumented businesses cost more because the first job is extraction."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a fractional COO cheaper than a full-time COO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Materially, for a business that doesn't yet need forty COO-hours a week. A full-time COO is $200,000 to $400,000-plus all-in; a fractional engagement is typically $36,000 to $96,000 a year at the common $3,000 to $8,000 monthly range. The comparison only holds while the business genuinely needs part-time leadership - past that point a full-time hire is the better buy."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should a fractional COO charge hourly or a fixed fee?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hourly is straightforward but rewards spending more hours, which is the opposite of what you want from an operations hire - the job is to make the business need less of them. A fixed price tied to a defined deliverable puts the incentive on the outcome instead of the clock."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Fractional COO Services",
+     "item": "https://shanegring.com/seat"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Rates",
+     "item": "https://shanegring.com/fractional-coo-rates"
+    }
+   ]
+  }
+ ]
+}

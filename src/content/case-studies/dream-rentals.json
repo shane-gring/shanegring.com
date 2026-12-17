@@ -1,0 +1,110 @@
+{
+  "slug": "dream-rentals",
+  "client": "Dream Rentals",
+  "eyebrow": "Case study · Dream Rentals",
+  "h1": {
+    "pre": "40% less spent on ",
+    "u": "systems and staff time",
+    "post": "."
+  },
+  "sub": "Dream Rentals manages about 101 vacation homes, from Chicago to Cabo. Its sites, reviews and owner pitch now run on one system with one owner.",
+  "logo": {
+    "src": "/images/work/dream-rentals/logo.webp",
+    "alt": "Dream Rentals"
+  },
+  "hero": {
+    "src": "/images/work/dream-rentals/hero.webp",
+    "alt": ""
+  },
+  "numbers": [
+    {
+      "value": "101",
+      "label": "homes on one platform"
+    },
+    {
+      "value": "7,460",
+      "label": "guest reviews synced from Airbnb, Vrbo and Booking.com"
+    },
+    {
+      "value": "3",
+      "label": "sites: guests, owners and Plymouth Chicago"
+    }
+  ],
+  "beforeAfter": {
+    "eyebrow": "The starting point",
+    "heading": "A pile of vendors, and no one owning the whole.",
+    "body": "The site, reviews and search sat with different vendors, and the listing data had drifted: a duplicate listing, placeholder prices, and pet tags that contradicted house rules.",
+    "beforeLabel": "What it ran on",
+    "beforeBody": "A WordPress theme with a booking plugin, stale listing data, and separate vendors for the site, reviews and search.",
+    "afterLabel": "What it runs on now",
+    "afterBody": "A rebuilt guest site on live listing data, 7,460 reviews in one place, an owner site at dreamrentalmanagement.com, and a site for Plymouth Chicago."
+  },
+  "work": {
+    "eyebrow": "The work",
+    "heading": "One owner for the whole stack.",
+    "rows": [
+      {
+        "title": "Guest site",
+        "body": "Every home on live listing data from Guesty, organized by city and experience."
+      },
+      {
+        "title": "Reviews",
+        "body": "7,460 reviews from Airbnb, Vrbo and Booking.com, synced from Guesty."
+      },
+      {
+        "title": "Owner site",
+        "body": "dreamrentalmanagement.com, live since December, pitching management to property owners."
+      },
+      {
+        "title": "Tool consolidation",
+        "body": "A cancel-and-replace plan for each tool, so one system replaces the vendor pile."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "src": "/images/work/dream-rentals/slide-1.webp",
+      "url": "dreamrentalmanagement.com",
+      "label": "Owner site"
+    },
+    {
+      "src": "/images/work/dream-rentals/slide-2.webp",
+      "url": "dreamrentalmanagement.com/markets/chicago",
+      "label": "Chicago market"
+    },
+    {
+      "src": "/images/work/dream-rentals/slide-3.webp",
+      "url": "dream-rentals.pages.dev",
+      "label": "Guest site"
+    },
+    {
+      "src": "/images/work/dream-rentals/slide-4.webp",
+      "url": "dream-rentals.pages.dev/destinations",
+      "label": "Destinations"
+    },
+    {
+      "src": "/images/work/dream-rentals/slide-5.webp",
+      "url": "dream-rentals.pages.dev/listing/designer-oasis-sauna-hot-tub-patios-game-room",
+      "label": "Listing"
+    },
+    {
+      "src": "/images/work/dream-rentals/slide-6.webp",
+      "url": "plymouth-chicago.pages.dev",
+      "label": "Plymouth Chicago"
+    }
+  ],
+  "quote": {
+    "text": "Quote needed: Seb on what changed for Dream.",
+    "name": "Sebastian Mysliwiec",
+    "role": "Dream Rentals · pending approval",
+    "placeholder": true
+  },
+  "seo": {
+    "title": "Dream Rentals: 40% less spent on systems and staff time | Shane Gring",
+    "description": "Dream Rentals' 101 vacation homes, 7,460 reviews and three sites now run on one system with one owner."
+  },
+  "list": {
+    "tag": "Dream Rentals",
+    "summary": "Dream Rentals manages about 101 vacation homes, from Chicago to Cabo. Its sites, reviews and owner pitch now run on one system with one owner."
+  }
+}

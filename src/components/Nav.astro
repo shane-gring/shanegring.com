@@ -1,0 +1,59 @@
+---
+// Site nav. Lives inside the canvas so the sky gradient runs behind it.
+const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
+const links = [
+  { href: '/approach', label: 'Approach' },
+  { href: '/work/', label: 'Work', match: '/work' },
+  { href: '/about', label: 'About' },
+];
+const isCurrent = (l: { href: string; match?: string }) => {
+  const m = l.match ?? l.href;
+  return path === m || path.startsWith(m + '/');
+};
+export const BOOK_URL = 'https://cal.com/shane-gring/30min';
+---
+<header class="site-nav">
+  <div class="wrap site-nav__row">
+    <a class="site-nav__brand" href="/" aria-label="Shane Gring, home">
+      <img src="/images/site/portrait-sm.webp" alt="" width="28" height="28" />
+      <span>Shane Gring</span>
+    </a>
+    <nav class="site-nav__links" aria-label="Primary">
+      {links.map((l) => (
+        <a href={l.href} aria-current={isCurrent(l) ? 'page' : undefined}>{l.label}</a>
+      ))}
+      <a class="btn" href="https://cal.com/shane-gring/30min">Book a call</a>
+    </nav>
+    <details class="site-nav__mobile">
+      <summary aria-label="Menu"><span></span><span></span><span></span></summary>
+      <div class="site-nav__panel">
+        {links.map((l) => (
+          <a href={l.href} aria-current={isCurrent(l) ? 'page' : undefined}>{l.label}</a>
+        ))}
+        <a class="btn" href="https://cal.com/shane-gring/30min">Book a call</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<style>
+  .site-nav { position: relative; z-index: 20; }
+  .site-nav__row { display: flex; align-items: center; justify-content: space-between; padding-block: 28px; }
+  .site-nav__brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-size: 17px; line-height: 22px; font-weight: 700; letter-spacing: -.01em; color: var(--color-ink); }
+  .site-nav__brand img { width: 28px; height: 28px; border-radius: 50%; display: block; }
+  .site-nav__links { display: flex; align-items: center; gap: 36px; }
+  .site-nav__links a:not(.btn) { font-size: 15px; line-height: 18px; color: var(--color-nav); text-decoration: none; }
+  .site-nav__links a:not(.btn):hover, .site-nav a[aria-current='page'] { color: var(--color-ink); }
+  .site-nav__mobile { display: none; position: relative; }
+  .site-nav__mobile summary { list-style: none; cursor: pointer; width: 44px; height: 44px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; border-radius: 8px; }
+  .site-nav__mobile summary::-webkit-details-marker { display: none; }
+  .site-nav__mobile summary span { display: block; width: 20px; height: 2px; background: var(--color-ink); }
+  .site-nav__panel { position: absolute; right: 0; top: 52px; min-width: 220px; display: flex; flex-direction: column; gap: 6px; padding: 14px; background: #fff; border-radius: 14px; box-shadow: var(--card-shadow-lg); }
+  .site-nav__panel a:not(.btn) { padding: 10px 8px; font-size: 16px; text-decoration: none; color: var(--color-ink); }
+  .site-nav__panel .btn { margin-top: 6px; }
+  @media (max-width: 719px) {
+    .site-nav__row { padding-block: 16px; }
+    .site-nav__links { display: none; }
+    .site-nav__mobile { display: block; }
+  }
+</style>

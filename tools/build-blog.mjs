@@ -10,21 +10,27 @@
  *
  *   node tools/build-blog.mjs
  *
- * Every page is regenerated from scratch on each run. Do not hand-edit
- * anything in blog/ except _data/posts.json — your edits will be erased.
+ * Astro setup: pages are no longer written as public/blog/*.html. Each issue
+ * becomes src/data/ported/blog/blog-<slug>.json (meta) plus
+ * src/components/ported/blog/bodies/blog-<slug>.html (<main> markup), which
+ * src/pages/blog/[slug].astro renders. The index is blog-index.{json,html}.
+ * feed.xml, urls.json, sitemap.xml, llms.txt and the sitemap page body are
+ * rewritten in public/ and src/. The homepage strip is not touched (index.astro).
+ * Every issue file is regenerated from scratch on each run.
  */
 
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, unlinkSync, existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { writeSource, BODY_DIR, META_DIR, PUBLIC } from './lib/astro-source.mjs';
 import {
   GTM_HEAD, GTM_BODY, LINKEDIN_HEAD, ANNOUNCE, NAV, footerHtml, SUBSCRIBE_URL, subscribeForm, esc,
 } from './chrome.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const DATA = resolve(ROOT, 'blog/_data/posts.json');
-const NOTES = resolve(ROOT, 'blog/_data/notes.json');
-const OUT = resolve(ROOT, 'blog');
+const DATA = resolve(PUBLIC, 'blog/_data/posts.json');
+const NOTES = resolve(PUBLIC, 'blog/_data/notes.json');
+const OUT = resolve(PUBLIC, 'blog');
 
 const SITE = 'https://shanegring.com';
 const PUB_NAME = 'Seeking Certainty';
@@ -300,7 +306,7 @@ function postPage(post, prev, next) {
   // A card image beats the site-wide og-social.png in a feed: it is specific
   // to the piece and it is what the reader already saw on the index.
   const artPath = `images/blog/${slug}.png`;
-  const hasArt = existsSync(resolve(ROOT, artPath));
+  const hasArt = existsSync(resolve(PUBLIC, artPath));
   const shareImage = hasArt ? `${SITE}/${artPath}` : `${SITE}/og-social.png`;
   const title = plain(post.title);
   const desc = plain(post.subtitle) || title;
@@ -425,7 +431,7 @@ function indexPage(posts) {
     .map((p) => {
       const slug = siteSlug(p);
       const art = `images/blog/${slug}.png`;
-      const hasArt = existsSync(resolve(ROOT, art));
+      const hasArt = existsSync(resolve(PUBLIC, art));
       const thumb = hasArt
         ? `\n            <img class="blog-card-thumb" src="/${art}" alt="" width="92" height="92" loading="lazy">`
         : '';
@@ -562,18 +568,14 @@ posts.forEach((post, i) => {
   // Newest first, so the "previous" issue is the next one down the list.
   const prev = posts[i + 1] || null;
   const next = posts[i - 1] || null;
-  const file = resolve(OUT, `${siteSlug(post)}.html`);
-  writeFileSync(file, postPage(post, prev, next));
+  writeSource(`blog-${siteSlug(post)}`, postPage(post, prev, next), { md: `blog/${siteSlug(post)}.md` });
   console.log(`  /blog/${siteSlug(post)}`);
 });
 
-writeFileSync(resolve(OUT, 'index.html'), indexPage(posts));
+writeSource('blog-index', indexPage(posts), { md: 'blog/index.md' });
 console.log(`  /blog/`);
 
-// Refresh the homepage "From the newsletter" strip between its markers, the
-// same way build-notes.mjs refreshes the notes rail. Keeps the three most
-// recent issues on the front door without hand-editing index.html.
-refreshHomeNewsletter(posts);
+// The homepage is src/pages/index.astro now, so the old newsletter strip refresh is gone.
 
 function postExcerpt(p) {
   if (p.subtitle && p.subtitle.trim()) return p.subtitle.trim();
@@ -588,45 +590,17 @@ function postExcerpt(p) {
   return text.slice(0, 140).replace(/\s+\S*$/, '') + '…';
 }
 
-function refreshHomeNewsletter(allPosts) {
-  const HOME = resolve(ROOT, 'index.html');
-  const START = '<!-- newsletter:start -->';
-  const END = '<!-- newsletter:end -->';
-  if (!existsSync(HOME)) return;
-  const home = readFileSync(HOME, 'utf8');
-  if (!home.includes(START) || !home.includes(END)) {
-    console.log('  index.html: no newsletter markers found, homepage left alone');
-    return;
-  }
-  const cards = allPosts
-    .slice(0, 3)
-    .map((p) => {
-      const desc = postExcerpt(p);
-      return `      <li>
-        <a class="home-post" href="/blog/${siteSlug(p)}">
-          <span class="home-post-when"><time datetime="${isoDate(p.published_at)}">${longDate(p.published_at)}</time></span>
-          <span class="home-post-title">${esc(plain(p.title))}</span>${
-            desc ? `\n          <span class="home-post-desc">${esc(desc)}</span>` : ''
-          }
-        </a>
-      </li>`;
-    })
-    .join('\n');
-  const block = `${START}\n    <ul class="home-post-grid">\n${cards}\n    </ul>\n    ${END}`;
-  const next = home.replace(new RegExp(`${START}[\\s\\S]*?${END}`), () => block);
-  writeFileSync(HOME, next);
-  console.log('  index.html: newsletter strip refreshed');
-}
-
 // Writing pages does not remove them. A post that gets unpublished, or one
 // that was built before a slug changed -- or a scheduled issue that a
 // previous run should not have written at all -- would otherwise stay on
 // disk and go on being deployed and indexed.
-const expected = new Set(posts.map((p) => `${siteSlug(p)}.html`).concat('index.html'));
-for (const file of readdirSync(OUT)) {
-  if (!file.endsWith('.html') || expected.has(file)) continue;
-  unlinkSync(resolve(OUT, file));
-  console.log(`  removed /blog/${file.replace(/\.html$/, '')} (no longer published)`);
+const expected = new Set(posts.map((p) => `blog-${siteSlug(p)}`).concat('blog-index'));
+for (const file of readdirSync(BODY_DIR)) {
+  const m = file.match(/^(blog-.+)\.html$/);
+  if (!m || expected.has(m[1])) continue;
+  unlinkSync(resolve(BODY_DIR, file));
+  if (existsSync(resolve(META_DIR, `${m[1]}.json`))) unlinkSync(resolve(META_DIR, `${m[1]}.json`));
+  console.log(`  removed /${m[1].replace('blog-', 'blog/')} (no longer published)`);
 }
 
 console.log(`\n${posts.length} issues built.`);
@@ -744,7 +718,7 @@ function rewrite(file, pattern, replacement, label) {
       )
       .join('\n') + '\n';
 
-  const path = resolve(ROOT, 'sitemap.xml');
+  const path = resolve(PUBLIC, 'sitemap.xml');
   let xml = readFileSync(path, 'utf8');
   xml = xml.replace(
     new RegExp(`  <url>\\s*<loc>${SITE}/blog/[^<]*</loc>[\\s\\S]*?</url>\\n`, 'g'),
@@ -757,7 +731,7 @@ function rewrite(file, pattern, replacement, label) {
 
 // sitemap.html
 rewrite(
-  'sitemap.html',
+  'src/components/ported/blog/bodies/sitemap.html',
   /  <section class="om-section">\s*<div class="container">\s*<h2 class="cs-section-title">Newsletter<\/h2>[\s\S]*?<\/section>\n\n/,
   '  <section class="om-section">\n    <div class="container">\n' +
     '      <h2 class="cs-section-title">Newsletter</h2>\n' +
@@ -780,7 +754,7 @@ rewrite(
 
 // llms.txt
 rewrite(
-  'llms.txt',
+  'public/llms.txt',
   /## Newsletter\n[\s\S]*?(?=## Free tools)/,
   [
     '## Newsletter',

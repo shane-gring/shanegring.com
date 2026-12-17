@@ -1,0 +1,388 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../components/ported/products/offers/offer-base.css';
+import '../components/ported/products/offers/scan.css';
+import ld from '../data/jsonld-scan.json';
+---
+<BaseLayout
+  title="Free AI Visibility Check: what AI engines can read about your site | Shane Gring"
+  description="A free read on how ready your site is for AI: to be found by it, to drive its own SEO and content, and to become a surface you build on rather than a brochure you maintain. Enter a URL, get a scored, sectioned read of your site."
+  canonical="https://shanegring.com/scan"
+  canvas="approach"
+  ogTitle={"Free AI Visibility Check: what AI engines can read about your site"}
+  ogDescription={"A free read on how ready your site is for AI: to be found by it, to drive its own SEO and content, and to become a surface you build on. Enter a URL, get a scored, sectioned read."}
+  twitterDescription={"A free AI visibility check. What AI engines can read about your business, scored. No signup, two minutes."}
+  ogImage={"https://shanegring.com/og-social.png"}
+  jsonLd={ld}
+>
+  <Fragment slot="head">
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:image:alt" content="Site Readiness Scan: How ready is your site for AI?" />
+  </Fragment>
+  <div class="offer offer-scan">
+<div class="offer-main">
+  <section class="om-hero">
+    <div class="container">
+
+      <div class="sr-intro">
+        <div class="sr-intro-col">
+          <img class="offer-mark" src="/images/icons/scan.png" alt="" width="48" height="48" aria-hidden="true">
+          <span class="section-eyebrow">Site Readiness Scan</span>
+          <h1 class="cs-hook">What can AI actually see about your business?</h1>
+
+          <p class="om-lede">
+            <strong>Three things decide it.</strong> Whether AI can read your site and find
+            you. Whether the site can drive its own SEO and content. And
+            whether it could be <strong>a surface you build on, not a brochure
+            you keep patching</strong>. Enter a URL and I'll read yours.
+          </p>
+
+          <form class="sr-form" id="sr-form" aria-label="Run a site readiness scan">
+            <label class="sr-field">
+              <span class="contact-flabel">Your site</span>
+              <input type="text" id="sr-url" name="url" inputmode="url" autocomplete="url" spellcheck="false"
+                     placeholder="yourcompany.com" required>
+            </label>
+            <label class="sr-field">
+              <span class="contact-flabel">Email <em>(I'll send a copy)</em></span>
+              <input type="email" id="sr-email" name="email" autocomplete="email"
+                     placeholder="you@yourcompany.com" required>
+            </label>
+            <button type="submit" class="sr-submit" id="sr-submit">
+              Run the scan <span class="btn-arrow">&rarr;</span>
+            </button>
+            <p class="sr-note">Free. One read per site. Reads the page you enter plus your sitemap, in about half a minute. The Read walks the whole site.</p>
+          </form>
+        </div>
+
+        <aside class="sr-hero-art" aria-hidden="true">
+          <img class="sr-hero-lighthouse" src="/images/scan-lighthouse.png" alt="" width="552" height="864" loading="lazy">
+          <div class="mo-beam"><i class="mo-beam__ray"></i><i class="mo-beam__lamp"></i></div>
+        </aside>
+      </div>
+
+      <div class="sr-status" id="sr-status" role="status" aria-live="polite" hidden></div>
+      <div class="sr-result" id="sr-result" aria-live="polite" hidden></div>
+
+    </div>
+  </section>
+
+  <section class="om-section" id="sr-looks-at">
+    <div class="container">
+      <h2 class="cs-section-title">What the scan looks at</h2>
+
+      <p>Four lenses, applied to your actual site.</p>
+
+      <ul class="cs-bullets cs-bullets-rich">
+        <li>
+          <strong>Can AI read it?</strong> Whether the structure, the
+          markup, and the meta tags make sense to a machine, and
+          whether your real content is in the page or hidden behind code an
+          agent never runs.
+        </li>
+        <li>
+          <strong>Can it drive its own SEO and content?</strong> Whether
+          there's a real content layer underneath or just a brochure, and
+          whether that content could be templated and extended instead of
+          hand-built one page at a time.
+        </li>
+        <li>
+          <strong>Could it be a surface you build on?</strong> How much of
+          the site is reusable parts versus one-off pages: whether
+          you could spin up landing pages and variations fast, or whether
+          everything is brittle and bespoke.
+        </li>
+        <li>
+          <strong>The opportunity.</strong> The one or two highest-leverage
+          moves for your site, named in plain language. What's worth doing,
+          not a forty-step plan.
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">What you get</h2>
+
+      <p>
+        A score for each lens and a short, specific read, written
+        about your site, not a checklist anyone could run. This is
+        what lands in your inbox:
+      </p>
+
+      <div class="sr-email" aria-label="Example scan report, shown as the email you receive">
+        <div class="sr-email-chrome">
+          <p class="sr-email-subject">Your Site Readiness Scan: yoursite.com &mdash; 72/100</p>
+          <div class="sr-email-meta">
+            <span class="sr-email-avatar" aria-hidden="true">SG</span>
+            <span class="sr-email-from"><strong>Shane Gring</strong> &lt;shane@shanegring.com&gt;<br><span class="sr-email-to">to you</span></span>
+            <span class="sr-email-time">just now</span>
+          </div>
+        </div>
+        <div class="sr-example">
+        <div class="sr-example-head">
+          <span class="sr-example-brand">Shane Gring</span>
+          <span class="sr-example-kind">Site Readiness Scan</span>
+        </div>
+        <p class="sr-example-site">Overall readiness of <span>yoursite.com</span></p>
+        <p class="sr-example-score">72<span>&nbsp;/100</span></p>
+        <div class="sr-example-bar"><span style="width:72%"></span></div>
+
+        <div class="sr-example-lens">
+          <div class="sr-example-lens-head">
+            <h3>Can AI read it?</h3>
+            <span class="sr-example-chip sr-chip-good">84</span>
+          </div>
+          <p>The basics are covered: one H1, clean heading order, full alt
+          coverage, and a real llms.txt. Schema is thin &mdash; Organization
+          only, nothing that names what you actually sell. AI agents can read
+          the page; they just won't learn much from it.</p>
+        </div>
+
+        <div class="sr-example-lens">
+          <div class="sr-example-lens-head">
+            <h3>Can it drive its own SEO and content?</h3>
+            <span class="sr-example-chip sr-chip-low">41</span>
+          </div>
+          <p>Your sitemap lists 214 URLs, but the homepage surfaces almost
+          none of them. The content exists &mdash; it's hidden. Nothing here
+          earns a ranking on the search someone types before they know your
+          name.</p>
+        </div>
+
+        <div class="sr-example-start">
+          <p class="sr-example-start-label">Where to start</p>
+          <p class="sr-example-start-title">Surface the content you already have</p>
+          <p>The pages exist; the homepage just never points at them. Internal
+          links and one honest hub page would change what both search engines
+          and AI agents can find.</p>
+          <p class="sr-example-guide"><a href="/guides/build-a-content-layer">Read the guide: Your site needs a content layer, not more blog posts &rarr;</a></p>
+        </div>
+
+        </div>
+        <p class="sr-example-note">An example. Yours is written about your site &mdash; all four lenses, scored, with the moves ranked. It renders here on the page too.</p>
+      </div>
+
+      <p>
+        The scan is the first look. If the read points somewhere worth
+        going, the detailed &ldquo;here's what I'd actually do&rdquo; is the
+        next conversation, not the auto-scan.
+      </p>
+    </div>
+  </section>
+</div>
+
+<script is:inline>
+(function () {
+  var form = document.getElementById('sr-form');
+  var statusEl = document.getElementById('sr-status');
+  var resultEl = document.getElementById('sr-result');
+  var submitBtn = document.getElementById('sr-submit');
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function band(score) {
+    if (score >= 75) return 'Ready';
+    if (score >= 50) return 'Getting there';
+    if (score >= 25) return 'Needs work';
+    return 'Not yet';
+  }
+
+  function ring(score, size, stroke) {
+    var s = Math.max(0, Math.min(100, score));
+    var r = (size - stroke) / 2;
+    var c = 2 * Math.PI * r;
+    var off = c * (1 - s / 100);
+    var ctr = size / 2;
+    return '<svg class="sr-ring" width="' + size + '" height="' + size + '" viewBox="0 0 ' + size + ' ' + size + '" aria-hidden="true">' +
+      '<circle cx="' + ctr + '" cy="' + ctr + '" r="' + r + '" fill="none" stroke="var(--border)" stroke-width="' + stroke + '"/>' +
+      '<circle cx="' + ctr + '" cy="' + ctr + '" r="' + r + '" fill="none" stroke="var(--fg)" stroke-width="' + stroke + '" stroke-linecap="round" stroke-dasharray="' + c.toFixed(2) + '" stroke-dashoffset="' + off.toFixed(2) + '" transform="rotate(-90 ' + ctr + ' ' + ctr + ')"/>' +
+      '</svg>';
+  }
+
+  function lensCard(lens, i) {
+    var score = Math.max(0, Math.min(100, parseInt(lens.score, 10) || 0));
+    var num = ('0' + (i + 1)).slice(-2);
+    return '' +
+      '<div class="sr-lens">' +
+        '<span class="sr-lens-num">' + num + '</span>' +
+        '<div class="sr-lens-body">' +
+          '<h3 class="sr-lens-title">' + esc(lens.title) + '</h3>' +
+          '<p class="sr-lens-read">' + esc(lens.read) + '</p>' +
+        '</div>' +
+        '<div class="sr-gauge sr-gauge-sm">' + ring(score, 62, 5) + '<span class="sr-gauge-num">' + score + '</span></div>' +
+      '</div>';
+  }
+
+  function render(data) {
+    var overall = Math.max(0, Math.min(100, parseInt(data.overall, 10) || 0));
+    var lenses = (data.lenses || []).map(lensCard).join('');
+    var opps = (data.opportunities || []).map(function (o) {
+      var guide = (o.guide && o.guide.url) ?
+        '<a class="sr-opp-guide" href="' + esc(o.guide.url) + '">Read the guide: ' + esc(o.guide.title) + ' <span class="btn-arrow">&rarr;</span></a>' : '';
+      return '<div class="sr-opp">' +
+        '<span class="sr-opp-mark" aria-hidden="true">&rarr;</span>' +
+        '<div class="sr-opp-body"><h4 class="sr-opp-title">' + esc(o.title) + '</h4><p>' + esc(o.detail) + '</p>' + guide + '</div>' +
+      '</div>';
+    }).join('');
+
+    var target = data.url || ('https://' + (data.site || ''));
+    var shot = 'https://s.wordpress.com/mshots/v1/' + encodeURIComponent(target) + '?w=400';
+
+    resultEl.classList.remove('sr-reveal');
+    resultEl.innerHTML = '' +
+      '<div class="sr-hero">' +
+        '<div class="sr-hero-meta">' +
+          '<span class="section-eyebrow">Your site, read</span>' +
+          '<div class="sr-id">' +
+            '<img class="sr-thumb" src="' + shot + '" alt="Screenshot of ' + esc(data.site || '') + '" loading="lazy" width="120" height="80" onerror="this.style.display=\'none\'">' +
+            '<div class="sr-id-text">' +
+              '<p class="sr-site">' + esc(data.site || '') + '</p>' +
+              '<p class="sr-band">' + band(overall) + ' &middot; ' + overall + '/100</p>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="sr-gauge sr-gauge-lg">' + ring(overall, 156, 9) + '<span class="sr-gauge-num">' + overall + '</span></div>' +
+      '</div>' +
+      '<div class="sr-lenses">' + lenses + '</div>' +
+      (opps ? '<div class="sr-opps"><span class="section-eyebrow">Where I’d start</span>' + opps + '</div>' : '') +
+      '<div class="sr-cta">' +
+        '<p>Want my eyes on it instead of a machine’s? The Read: a recorded walkthrough of your site and a ranked memo of fixes, in 2 business days.</p>' +
+        '<a class="btn-primary" href="/read">Get your Read <span class="btn-arrow">&rarr;</span></a>' +
+      '</div>';
+    resultEl.hidden = false;
+    var heroArt = document.querySelector('.sr-hero-art');
+    if (heroArt) heroArt.style.display = 'none';
+    requestAnimationFrame(function () { resultEl.classList.add('sr-reveal'); });
+    resultEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  var loaderTimer = null;
+
+  function siteLabel(u) {
+    try { return new URL(/^https?:\/\//i.test(u) ? u : 'https://' + u).host; }
+    catch (e) { return u; }
+  }
+
+  function startLoader(url) {
+    var steps = [
+      'Fetching the page…',
+      'Reading the structure and markup…',
+      'Checking schema and crawlability…',
+      'Sizing up the content layer…',
+      'Writing the read…'
+    ];
+    statusEl.hidden = false;
+    statusEl.className = 'sr-status sr-status-loading';
+    statusEl.innerHTML = '' +
+      '<div class="sr-loader">' +
+        '<span class="sr-spinner" aria-hidden="true">' +
+          '<svg class="sr-spinner-svg" viewBox="0 0 50 50">' +
+            '<circle class="sr-spinner-track" cx="25" cy="25" r="20" fill="none" stroke-width="4"/>' +
+            '<circle class="sr-spinner-arc" cx="25" cy="25" r="20" fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray="90 126"/>' +
+          '</svg>' +
+        '</span>' +
+        '<span class="sr-loader-meta">' +
+          '<span class="sr-loader-title">Reading <strong>' + esc(siteLabel(url)) + '</strong></span>' +
+          '<span class="sr-loader-step" id="sr-loader-step">' + steps[0] + '</span>' +
+        '</span>' +
+      '</div>' +
+      '<div class="sr-skeleton" aria-hidden="true">' +
+        '<div class="sr-skel-row"><span class="sr-skel-label"></span><span class="sr-skel-gauge"></span></div>' +
+        '<div class="sr-skel-row"><span class="sr-skel-label"></span><span class="sr-skel-gauge"></span></div>' +
+        '<div class="sr-skel-row"><span class="sr-skel-label"></span><span class="sr-skel-gauge"></span></div>' +
+        '<div class="sr-skel-row"><span class="sr-skel-label"></span><span class="sr-skel-gauge"></span></div>' +
+      '</div>';
+    var i = 0;
+    loaderTimer = setInterval(function () {
+      i = Math.min(i + 1, steps.length - 1);
+      var el = document.getElementById('sr-loader-step');
+      if (el) el.textContent = steps[i];
+      if (i >= steps.length - 1) { clearInterval(loaderTimer); loaderTimer = null; }
+    }, 4500);
+  }
+
+  function stopLoader() {
+    if (loaderTimer) { clearInterval(loaderTimer); loaderTimer = null; }
+  }
+
+  function showError(msg) {
+    stopLoader();
+    statusEl.hidden = false;
+    statusEl.className = 'sr-status sr-status-error';
+    statusEl.textContent = msg;
+  }
+
+  // Bare host of whatever they typed, for the scan events. Never the email.
+  function hostOf(url) {
+    try { return new URL(/^https?:\/\//i.test(url) ? url : 'https://' + url).hostname; }
+    catch (e) { return 'unparsed'; }
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var url = document.getElementById('sr-url').value.trim();
+    var email = document.getElementById('sr-email').value.trim();
+    if (!url || !email) return;
+
+    submitBtn.disabled = true;
+    form.classList.add('sr-form-busy');
+    resultEl.hidden = true;
+    startLoader(url);
+    if (window.sgTrack) window.sgTrack('scan_start', { scanned_host: hostOf(url) });
+
+    // Hard client timeout: the server worst-case is ~85s with every retry
+    // firing, so give up at 90s with an honest message and a live form.
+    var ctrl = new AbortController();
+    var killTimer = setTimeout(function () { ctrl.abort(); }, 90000);
+
+    fetch('/api/scan', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ url: url, email: email }),
+      signal: ctrl.signal
+    }).then(function (res) {
+      return res.json().then(function (body) { return { ok: res.ok, body: body }; });
+    }).then(function (r) {
+      clearTimeout(killTimer);
+      submitBtn.disabled = false;
+      form.classList.remove('sr-form-busy');
+      if (!r.ok || !r.body || r.body.error) {
+        showError((r.body && r.body.error) || 'Something went wrong reading that site. Check the URL and try again.');
+        if (window.sgTrack) window.sgTrack('scan_error', { scanned_host: hostOf(url), reason: 'server' });
+        return;
+      }
+      stopLoader();
+      statusEl.hidden = true;
+      render(r.body);
+      if (window.sgTrack) {
+        window.sgTrack('scan_complete', {
+          scanned_host: hostOf(url),
+          scan_score: parseInt(r.body.overall, 10) || 0
+        });
+      }
+    }).catch(function (err) {
+      clearTimeout(killTimer);
+      submitBtn.disabled = false;
+      form.classList.remove('sr-form-busy');
+      if (window.sgTrack) {
+        window.sgTrack('scan_error', {
+          scanned_host: hostOf(url),
+          reason: err && err.name === 'AbortError' ? 'timeout' : 'network'
+        });
+      }
+      showError(err && err.name === 'AbortError'
+        ? 'The scan is taking longer than it should. Give it a minute and try again — or email me and I’ll run it by hand.'
+        : 'Couldn’t reach the scanner. Give it a moment and try again.');
+    });
+  });
+})();
+</script>
+  </div>
+</BaseLayout>

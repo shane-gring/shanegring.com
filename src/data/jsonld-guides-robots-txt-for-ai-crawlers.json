@@ -1,0 +1,82 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://shanegring.com/guides/robots-txt-for-ai-crawlers#article",
+   "headline": "Declare your AI crawl policy: the exact robots.txt lines",
+   "description": "How to state your AI crawl policy explicitly: the robots.txt lines for GPTBot, ClaudeBot, anthropic-ai, PerplexityBot, and Google-Extended, allow and disallow variants, how to check it took, and a minimal llms.txt.",
+   "author": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "publisher": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "datePublished": "2026-07-16",
+   "dateModified": "2026-07-22",
+   "mainEntityOfPage": "https://shanegring.com/guides/robots-txt-for-ai-crawlers",
+   "image": "https://shanegring.com/images/guides/robots-txt-for-ai-crawlers.png"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/guides/robots-txt-for-ai-crawlers#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What robots.txt lines allow AI crawlers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Name each agent and allow it: 'User-agent: GPTBot' then 'Allow: /' — repeated for ClaudeBot, anthropic-ai, PerplexityBot, and Google-Extended. Naming them explicitly states the policy even though most crawlers treat no rule as permission."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I block AI crawlers without hurting Google search?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Disallow the AI agents by name (GPTBot, ClaudeBot, anthropic-ai, PerplexityBot) and Google-Extended, and leave Googlebot untouched. Google-Extended only controls AI training and AI features — blocking it does not remove you from regular search results."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where does robots.txt live and how do I check it took?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "At the root of the host: yoursite.com/robots.txt — one file per host, plain text. Check by opening that URL in a browser and reading it. Changes apply the next time each crawler fetches the file, usually within a day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the minimal llms.txt worth writing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A plain-text file at yoursite.com/llms.txt with the business name, one sentence saying who you help and with what, your offers with prices and links, and how to reach you. Facts, not marketing language — machines quote it best when it reads like a briefing."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://shanegring.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Robots.txt for AI crawlers",
+     "item": "https://shanegring.com/guides/robots-txt-for-ai-crawlers"
+    }
+   ]
+  }
+ ]
+}

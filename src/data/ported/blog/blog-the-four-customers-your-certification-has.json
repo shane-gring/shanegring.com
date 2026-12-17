@@ -1,0 +1,70 @@
+{
+ "title": "The four customers you didn't know your certification has | Shane Gring",
+ "description": "If you're speaking to everyone, you're probably missing the ones who matter most.",
+ "canonical": "https://shanegring.com/blog/the-four-customers-your-certification-has",
+ "ogType": "article",
+ "ogTitle": "The four customers you didn't know your certification has",
+ "ogDescription": "If you're speaking to everyone, you're probably missing the ones who matter most.",
+ "twitterCard": "summary_large_image",
+ "twitterTitle": "The four customers you didn't know your certification has",
+ "twitterDescription": "If you're speaking to everyone, you're probably missing the ones who matter most.",
+ "ogImage": "https://shanegring.com/images/blog/the-four-customers-your-certification-has.png",
+ "keywords": null,
+ "noindex": false,
+ "extraHead": [
+  "<meta property=\"article:published_time\" content=\"2025-09-04\">",
+  "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"Seeking Certainty\" href=\"/blog/feed.xml\">"
+ ],
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "NewsArticle",
+     "@id": "https://shanegring.com/blog/the-four-customers-your-certification-has#article",
+     "headline": "The four customers you didn't know your certification has",
+     "description": "If you're speaking to everyone, you're probably missing the ones who matter most.",
+     "author": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "publisher": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "datePublished": "2025-09-04",
+     "dateModified": "2025-09-04",
+     "mainEntityOfPage": "https://shanegring.com/blog/the-four-customers-your-certification-has",
+     "image": "https://shanegring.com/images/blog/the-four-customers-your-certification-has.png",
+     "isPartOf": {
+      "@type": "Blog",
+      "@id": "https://shanegring.com/blog/#blog",
+      "name": "Seeking Certainty"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://shanegring.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Newsletter",
+       "item": "https://shanegring.com/blog/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "The four customers you didn't know your certification has",
+       "item": "https://shanegring.com/blog/the-four-customers-your-certification-has"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scripts": []
+}

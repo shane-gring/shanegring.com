@@ -1,0 +1,38 @@
+{
+ "title": "Now | Shane Gring",
+ "description": "What Shane Gring is focused on now: his independent operating practice, family in Pittsburgh, coaching kindergarten soccer, and a lake house in Indiana.",
+ "canonical": "https://shanegring.com/now",
+ "ogType": "website",
+ "ogTitle": "Now | Shane Gring",
+ "ogDescription": "What Shane Gring is focused on now: his independent operating practice, family in Pittsburgh, coaching kindergarten soccer, and a lake house in Indiana.",
+ "twitterCard": "summary",
+ "twitterTitle": "Now | Shane Gring",
+ "twitterDescription": "What Shane Gring is focused on now: his independent operating practice, family in Pittsburgh, coaching kindergarten soccer, and a lake house in Indiana.",
+ "ogImage": null,
+ "keywords": null,
+ "noindex": false,
+ "extraHead": [],
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://shanegring.com/now#webpage",
+     "url": "https://shanegring.com/now",
+     "name": "Now | Shane Gring",
+     "description": "What Shane Gring is focused on now: his independent operating practice, family in Pittsburgh, coaching kindergarten soccer, and a lake house in Indiana.",
+     "dateModified": "2026-09-11",
+     "isPartOf": {
+      "@id": "https://shanegring.com/#website"
+     },
+     "about": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "inLanguage": "en-US"
+    }
+   ]
+  }
+ ],
+ "scripts": []
+}

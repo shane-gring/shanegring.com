@@ -1,0 +1,110 @@
+{
+  "slug": "wingspan",
+  "client": "Wingspan",
+  "eyebrow": "Case study · Wingspan",
+  "h1": {
+    "pre": "20 player reports a week, ",
+    "u": "straight from game notes",
+    "post": "."
+  },
+  "sub": "Wingspan scouts basketball players across Europe and Africa. Its scouting ran by hand. Now game notes become reports, and every grade has data behind it.",
+  "logo": {
+    "src": "/images/work/wingspan/logo.webp",
+    "alt": "Wingspan"
+  },
+  "hero": {
+    "src": "/images/work/wingspan/hero.webp",
+    "alt": ""
+  },
+  "numbers": [
+    {
+      "value": "20",
+      "label": "player reports a week from game notes"
+    },
+    {
+      "value": "526",
+      "label": "player profiles"
+    },
+    {
+      "value": "241",
+      "label": "clubs mapped"
+    }
+  ],
+  "beforeAfter": {
+    "eyebrow": "The starting point",
+    "heading": "The scouting was sharp. The process ran by hand.",
+    "body": "Notes from each game became reports one player at a time, with no shared record of who had been seen or graded.",
+    "beforeLabel": "What it ran on",
+    "beforeBody": "Game notes, hand-written reports and memory.",
+    "afterLabel": "What it runs on now",
+    "afterBody": "One platform: note intake, AI-drafted reports, player profiles, shortlists, share links, and a portal where players keep their own profiles current."
+  },
+  "work": {
+    "eyebrow": "The work",
+    "heading": "Every step from note to report.",
+    "rows": [
+      {
+        "title": "Intake",
+        "body": "Game notes and stat sheets go in. Structured player data comes out."
+      },
+      {
+        "title": "Reports",
+        "body": "Career, tournament, team and game reports drafted from the data, ready to edit and export as PDF."
+      },
+      {
+        "title": "Player records",
+        "body": "526 player profiles tied to 241 clubs, with each season's roster on its own record."
+      },
+      {
+        "title": "Shortlists",
+        "body": "Priorities, private notes and share links a club can open without an account."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "src": "/images/work/wingspan/slide-1.webp",
+      "url": "wingspanscouting.com",
+      "label": "Home"
+    },
+    {
+      "src": "/images/work/wingspan/slide-2.webp",
+      "url": "wingspanscouting.com/reports/sample",
+      "label": "Sample report"
+    },
+    {
+      "src": "/images/work/wingspan/slide-3.webp",
+      "url": "wingspanscouting.com/events/nextgen-munich-2027",
+      "label": "Event"
+    },
+    {
+      "src": "/images/work/wingspan/slide-4.webp",
+      "url": "wingspanscouting.com/subscription",
+      "label": "Subscription"
+    },
+    {
+      "src": "/images/work/wingspan/slide-5.webp",
+      "url": "wingspanscouting.com/players",
+      "label": "Players"
+    },
+    {
+      "src": "/images/work/wingspan/slide-6.webp",
+      "url": "wingspanscouting.com/about",
+      "label": "About"
+    }
+  ],
+  "quote": {
+    "text": "Quote needed: Jacq on what changed for Wingspan.",
+    "name": "Jacques Vandescure",
+    "role": "Founder, Wingspan · pending approval",
+    "placeholder": true
+  },
+  "seo": {
+    "title": "Wingspan: 20 player reports a week from game notes | Shane Gring",
+    "description": "Wingspan scouts basketball players across Europe and Africa. Game notes now become reports: 20 a week, 526 player profiles, 241 clubs mapped."
+  },
+  "list": {
+    "tag": "Wingspan",
+    "summary": "Wingspan scouts basketball players across Europe and Africa. Its scouting ran by hand. Now game notes become reports, and every grade has data behind it."
+  }
+}

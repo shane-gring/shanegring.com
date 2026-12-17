@@ -1,0 +1,20 @@
+---
+import PostLayout from '../../components/ported/blog/PostLayout.astro';
+
+export function getStaticPaths() {
+  const metas = import.meta.glob('../../data/ported/blog/blog-*.json', { eager: true, import: 'default' });
+  const bodies = import.meta.glob('../../components/ported/blog/bodies/blog-*.html', { eager: true, query: '?raw', import: 'default' });
+  return Object.keys(metas)
+    .map((k) => k.match(/blog-(.+)\.json$/)![1])
+    .filter((slug) => slug !== 'index')
+    .map((slug) => ({
+      params: { slug },
+      props: {
+        meta: metas[`../../data/ported/blog/blog-${slug}.json`] as Record<string, any>,
+        body: bodies[`../../components/ported/blog/bodies/blog-${slug}.html`] as string,
+      },
+    }));
+}
+const { meta, body } = Astro.props;
+---
+<PostLayout meta={meta} body={body} mode="split" />

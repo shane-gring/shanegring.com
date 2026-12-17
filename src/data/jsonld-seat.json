@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://shanegring.com/seat#webpage",
+      "url": "https://shanegring.com/seat",
+      "name": "Fractional COO Services — What They Are, How They Work",
+      "description": "A pillar guide to fractional COO services: what a fractional COO is, how the role compares to interim, part-time, and outsourced COOs, and who it's for. Mine is the Fix, $8,000 a month.",
+      "isPartOf": {
+        "@id": "https://shanegring.com/#website"
+      },
+      "about": {
+        "@id": "https://shanegring.com/#person"
+      },
+      "primaryImageOfPage": "https://shanegring.com/og-social.png",
+      "inLanguage": "en-US",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".cs-hook",
+          ".coo-definition"
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://shanegring.com/seat#service",
+      "name": "Fractional COO services",
+      "alternateName": "Fractional COO Services",
+      "serviceType": "Fractional Chief Operating Officer",
+      "provider": {
+        "@id": "https://shanegring.com/#person"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Founder-led and expert-led businesses, roughly $500K–$10M in revenue"
+      },
+      "description": "Part-time operations leadership for growing businesses: a fractional COO builds the systems, processes, and operating layer a company has outgrown, on a monthly retainer rather than a full-time executive salary. Hired directly as the Fix, or delivered through the Map and the Autopilot.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "The Fix",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "8000",
+            "priceCurrency": "USD",
+            "unitText": "month"
+          },
+          "description": "Shane Gring works inside your business, finds what is broken, and fixes it. Month to month.",
+          "url": "https://shanegring.com/fix"
+        },
+        {
+          "@id": "https://shanegring.com/#map"
+        },
+        {
+          "@id": "https://shanegring.com/autopilot#service"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://shanegring.com/seat#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a fractional COO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A fractional COO is a part-time chief operating officer who leads a company's operations on a retainer instead of a full-time salary. They build the systems, processes, and decision-making structure a growing business needs, typically working a few days a month across one or several companies, so an owner gets executive-level operations without a full-time executive hire."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a fractional COO cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fractional COO rates usually run $3,000 to $15,000 per month on a retainer, or roughly $150 to $350 per hour, depending on scope and hours. That compares to $200,000 to $400,000-plus in total annual compensation for a full-time COO once salary, bonus, benefits, and equity are counted. Some fractional COOs price by project or productized engagement rather than by the hour."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a fractional COO and an interim COO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A fractional COO is part-time and ongoing — a permanent seat filled a few days a month. An interim COO is full-time but temporary, brought in to cover a gap or lead a transition until a permanent COO is hired. Fractional is about buying a fraction of an executive's time indefinitely; interim is about buying all of their time for a defined stretch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should you hire a fractional COO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When the business has outgrown the founder's ability to run operations in their head but can't justify a full-time COO salary. The signals: everything routes through the owner, the team is waiting on decisions only one person can make, and growth is being capped by operations rather than sales. That's usually somewhere between $500K and $10M in revenue."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many hours does a fractional COO work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most fractional COO engagements run a few days a month to a day or two a week, scaled to what the business needs. The value isn't hours logged — it's the systems installed. A fractional COO is measured by whether the business runs better without them in the room, not by time on the clock."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a fractional COO and a management consultant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A consultant analyzes and recommends; a fractional COO owns and operates. The consultant hands you a deck and leaves. The fractional COO takes a seat on the leadership team, makes operating decisions, and is accountable for whether the systems actually get built and run — which is why the engagement is measured in months and outcomes, not a report."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanegring.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Fractional COO Services",
+          "item": "https://shanegring.com/seat"
+        }
+      ]
+    }
+  ]
+}

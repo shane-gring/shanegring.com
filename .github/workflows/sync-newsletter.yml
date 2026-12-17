@@ -53,14 +53,15 @@ jobs:
           fi
           node tools/sync-beehiiv.mjs
           node tools/build-blog.mjs
-          node tools/version-assets.mjs
-          node tools/build-markdown.mjs
-          node tools/build-routes.mjs
-          if git diff --quiet; then
+          if [ -z "$(git status --porcelain)" ]; then
             echo "No change — archive is already current."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
+            # The generators write Astro sources and public/ data; build the site from them.
+            npm ci
+            npm run build
+            npm test
           fi
 
       - name: Commit
@@ -69,7 +70,7 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           echo "Changed:"
-          git diff --name-only | sed 's|^|  |'
+          git status --porcelain | cut -c4- | sed 's|^|  |'
           git add -A
           git commit -m "Sync newsletter archive from beehiiv
 
@@ -84,4 +85,4 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy . --project-name=shanegring-com --branch=main --commit-dirty=true
+          command: pages deploy dist --project-name=shanegring-com --branch=main --commit-dirty=true

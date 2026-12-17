@@ -1,0 +1,236 @@
+---
+import GuideLayout from '../../components/ported/guides/GuideLayout.astro';
+import ld from '../../data/jsonld-guides-move-content-into-html.json';
+---
+<GuideLayout
+  title={"Your site works in a browser. Machines get a blank page. | Shane Gring"}
+  description={"Client-side rendering ships a nearly empty document and lets the browser build the page. People never notice. AI engines and many crawlers do. The ten-second check, who it happens to, and the fixes ranked by effort."}
+  canonical={"https://shanegring.com/guides/move-content-into-html"}
+  ogType={"article"}
+  ogTitle={"Your site works in a browser. Machines get a blank page."}
+  ogDescription={"Client-side rendering ships an empty document and lets the browser build the page. People never notice. The machines answering your buyers' questions do."}
+  twitterTitle={"Your site works in a browser. Machines get a blank page."}
+  twitterDescription={"Client-side rendering ships an empty document and lets the browser build the page. People never notice. The machines answering your buyers' questions do."}
+  ogImage={"https://shanegring.com/images/guides/move-content-into-html.png"}
+  ogImageAlt={"A finished, warmly lit building at dusk while an architect at a drafting table holds its blueprint up to the lamplight — the sheet completely blank"}
+  ogImageWidth={"1456"}
+  ogImageHeight={"816"}
+  twitterImageAlt={"A finished, warmly lit building at dusk while an architect at a drafting table holds its blueprint up to the lamplight — the sheet completely blank"}
+  jsonLd={ld}
+>
+<article>
+  <section class="om-hero">
+    <div class="container">
+      <a href="/guides/" class="cs-back"><span class="btn-arrow">&larr;</span> All guides</a>
+
+      <span class="section-eyebrow">Guide &middot; feeds The Scan</span>
+      <h1 class="cs-hook">Your site works in a browser. Machines get a blank page.</h1>
+
+      <p class="om-lede">
+        There's a way of building websites where the page your buyers
+        see and the document machines read are two different things —
+        one finished, one nearly empty. Nobody notices, because in a
+        browser the site looks perfect. This guide shows you what
+        client-side rendering is, how to check your site in ten
+        seconds, and the fixes ranked by effort.
+      </p>
+
+      <img class="om-hero-img" src="/images/guides/move-content-into-html.png" alt="A finished, warmly lit building at dusk while an architect at a drafting table holds its blueprint up to the lamplight — the sheet completely blank" width="1456" height="816" loading="lazy">
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">The two versions of your website</h2>
+
+      <p>
+        <strong>Every website is a document first.</strong> When a visitor arrives, your
+        server hands over an HTML file, and everything anyone learns
+        about your business starts from what's in that file.
+      </p>
+      <p>
+        Client-side rendering changes the deal. The server hands over <strong>a
+        nearly empty file</strong> — a shell — plus a load of JavaScript. The
+        visitor's browser runs the JavaScript, and the JavaScript builds
+        the page: the words, the offers, the proof, all painted in after
+        the fact. A person watching the screen sees a finished site. A
+        machine reading the document as delivered sees the scaffolding
+        with the lights off.
+      </p>
+      <p>
+        <strong>Same address, two versions: <strong>the one your buyers see and
+        the one machines read</strong>.</strong> The whole problem — and the
+        whole fix — lives in that gap.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">Who this happens to</h2>
+
+      <p>
+        Not cheap sites. Mostly the opposite. This is the signature of a
+        modern build: React, Vue, and their frameworks render
+        client-side unless someone chose otherwise. Some site builders
+        do it in their app-like modes. Headless setups land here when
+        the "connect the front end" step got done halfway. The
+        businesses affected usually paid well for their sites, and the
+        sites are genuinely good — in a browser.
+      </p>
+      <p>
+        That's why nobody catches it. The founder checks the site: it
+        looks right. The designer checks it: it looks right. Every
+        check happens in a browser, and the browser is the one place
+        the problem doesn't exist. Like the other failures covered in
+        <a href="/guides/can-ai-read-my-website">Can AI read your
+        website?</a>, this one is invisible from the founder's chair.
+        It fails silently, and it fails only where you never look.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">Why this matters more now than last year</h2>
+
+      <p>
+        For years the honest answer was "it mostly works out." Google
+        runs a rendering step that executes JavaScript, so
+        client-rendered pages usually make it into search — later than
+        plain pages, on a budget, but they get there. If Google was the
+        only machine that mattered, you could live with it.
+      </p>
+      <p>
+        Google is no longer the only machine that matters. A growing
+        share of your buyers ask ChatGPT, Claude, or Perplexity the
+        question they used to type into a search box — and the engines
+        assembling those answers mostly read the raw HTML and move on.
+        No rendering step. No second visit. If your words aren't in the
+        document, you aren't in the answer.
+      </p>
+      <p>
+        So a client-rendered site can hold its Google rankings and
+        still be a blank page to the machines your next client asks
+        first. That's the trap in plain terms: <strong>you can pass
+        the old test and fail the new one without anything on your
+        site changing.</strong>
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">The ten-second check</h2>
+
+      <p>
+        Open your site. Right-click, choose <strong>View Page
+        Source</strong>, and search for a sentence from the middle of
+        your page — your own words, something specific. If it's there,
+        your content ships in the document. If it's not — if the source
+        is a short stub full of script tags — your site is
+        client-rendered, and machines reading the raw HTML are getting
+        the empty version.
+      </p>
+      <p>
+        The technical-minded can do the same from a terminal:
+        <code>curl yoursite.com</code> shows exactly what a machine
+        receives. And the free <a href="/scan">Site Readiness Scan</a>
+        checks this among its signals: a page with almost no visible
+        words and a pile of scripts is the fingerprint of a
+        client-rendered site, and the scan will say so.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">The fixes, ranked by effort</h2>
+
+      <ul class="cs-bullets cs-bullets-rich">
+        <li>
+          <strong>1. Flip the switch your framework already has.</strong>
+          Most client-rendering frameworks can render on the server or
+          generate plain pages at build time — Next, Nuxt, Astro, and
+          their peers all do it. For many sites this is a build setting
+          and a deploy, not a rebuild. Ask whoever runs your site one
+          question: "do our pages ship their content in the HTML, and
+          if not, what would server-side rendering take?" The answer
+          tells you whether this is an afternoon or a project.
+        </li>
+        <li>
+          <strong>2. Put a prerenderer in front.</strong> Prerendering
+          services run your JavaScript once, snapshot the finished
+          page, and hand that snapshot to crawlers. It's a patch, not a
+          cure — one more moving part, and the snapshots can drift
+          stale — but it beats being invisible while you plan the real
+          fix.
+        </li>
+        <li>
+          <strong>3. Move the pages that earn buyers into plain
+          HTML.</strong> Often the smartest move is the smallest. Your
+          homepage, your service pages, your pricing, your guides —
+          the pages that answer buyer questions — become plain,
+          fast-loading documents. The app stays an app behind them.
+          Pages that sell should be documents; software can stay
+          software.
+        </li>
+      </ul>
+
+      <p>
+        Whichever path fits, the finish line is the same: <strong>your own
+        sentences visible in View Source</strong>. Once they are, the cheap
+        signals start paying — the <a
+        href="/guides/seo-basics-that-cost-nothing">headings, titles,
+        and labels that cost nothing</a> only work on words machines
+        can actually see.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">When to leave it alone</h2>
+
+      <p>
+        Some things should be client-rendered. A dashboard behind a
+        login. A booking tool. A calculator. Software that people
+        operate — machines don't need to read it, and no buyer decision
+        rides on a crawler seeing your app's interior. The line is
+        simple: <strong>anything a stranger should learn about your
+        business must live in the document; anything a customer
+        operates can live in the app.</strong> If your marketing
+        surface is plain and readable, the app behind it can be as
+        JavaScript-heavy as it wants.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section om-investment">
+    <div class="container">
+      <h2 class="cs-section-title">Find out which version machines get</h2>
+
+      <p class="guide-cta-line">
+        <strong>The free Site Readiness Scan reads your site the way a
+        machine does</strong> — the document as delivered, not the page
+        in a browser. If your content is painted on after, the scan
+        sees the empty shell and says so, along with what else machines
+        can and can't read.
+      </p>
+
+      <a class="btn-primary" href="/scan">
+        Run the free Scan <span class="btn-arrow">&rarr;</span>
+      </a>
+
+      <p>
+        If the scan confirms the gap and you want the fix ranked
+        against everything else your site needs, that's
+        <a href="/read">the Read</a> ($450): a recorded walkthrough and
+        a memo that puts every fix in effort-versus-impact order. It
+        credits in full toward the <a
+        href="/map">Map</a> if you keep going.
+      </p>
+    </div>
+  </section>
+  </article>
+</GuideLayout>

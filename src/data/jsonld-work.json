@@ -1,0 +1,68 @@
+[
+ {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "CollectionPage",
+    "@id": "https://shanegring.com/work/#page",
+    "url": "https://shanegring.com/work/",
+    "name": "Recent work: The same job, across very different businesses",
+    "description": "Selected engagements: TeamBuildr, the International WELL Building Institute, SEAM Certification, and DRVN Golf.",
+    "isPartOf": {
+     "@id": "https://shanegring.com/#website"
+    },
+    "about": {
+     "@id": "https://shanegring.com/#person"
+    },
+    "inLanguage": "en-US"
+   },
+   {
+    "@type": "ItemList",
+    "@id": "https://shanegring.com/work/#list",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "TeamBuildr",
+      "url": "https://shanegring.com/work/teambuildr"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "International WELL Building Institute",
+      "url": "https://shanegring.com/work/iwbi"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "SEAM Certification",
+      "url": "https://shanegring.com/work/seam"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "DRVN Golf",
+      "url": "https://shanegring.com/work/drvn-golf"
+     }
+    ]
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://shanegring.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Recent work",
+      "item": "https://shanegring.com/work/"
+     }
+    ]
+   }
+  ]
+ }
+]

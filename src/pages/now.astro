@@ -1,0 +1,6 @@
+---
+import PostLayout from '../components/ported/blog/PostLayout.astro';
+import meta from '../data/ported/blog/now.json';
+import body from '../components/ported/blog/bodies/now.html?raw';
+---
+<PostLayout meta={meta} body={body} mode="split" />

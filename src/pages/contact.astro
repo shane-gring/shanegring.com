@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import H1 from '../components/H1.astro';
+import Eyebrow from '../components/Eyebrow.astro';
+import Section from '../components/Section.astro';
+import BookingCard from '../components/BookingCard.astro';
+import ld from '../data/jsonld-contact.json';
+---
+<BaseLayout
+  title="Contact | Shane Gring"
+  description="Send Shane a note about what's getting in the way, or grab thirty minutes on his calendar. Replies within a couple of days."
+  canonical="https://shanegring.com/contact"
+  canvas="contact"
+  ogDescription="Send Shane a note about what's getting in the way, or grab thirty minutes on his calendar."
+  twitterDescription="Send Shane a note, or grab thirty minutes on his calendar."
+  jsonLd={ld}
+>
+  <Section class="contact-hero">
+    <div class="contact-hero__row">
+      <div class="hero__stack contact-hero__text">
+        <Eyebrow>Contact</Eyebrow>
+        <H1 pre="Rather send a " u="note" post=" first?" />
+        <p class="lede" style="max-width:560px">Tell me what's getting in the way. The fastest way in is thirty minutes on my calendar.</p>
+        <a class="contact-hero__email" href="mailto:shane@shanegring.com">shane@shanegring.com</a>
+      </div>
+      <BookingCard class="contact-hero__card" />
+    </div>
+  </Section>
+
+  <Section dark>
+    <div class="two-col">
+      <div class="two-col__head"><Eyebrow>Find me</Eyebrow></div>
+      <div class="two-col__body two-col__body--flush">
+        <div class="row" style="padding-block:26px">
+          <p class="eyebrow row__label row__label--sm" style="color:rgba(255,255,255,.6)">LinkedIn</p>
+          <p class="body-lg row__body" style="line-height:30px"><a href="https://www.linkedin.com/in/shanegring">linkedin.com/in/shanegring</a></p>
+        </div>
+        <div class="row" style="padding-block:26px">
+          <p class="eyebrow row__label row__label--sm" style="color:rgba(255,255,255,.6)">Office</p>
+          <p class="body-lg row__body" style="line-height:30px">650 Washington Rd, Suite 205, Pittsburgh (Mt. Lebanon), PA 15228</p>
+        </div>
+      </div>
+    </div>
+  </Section>
+</BaseLayout>
+
+<style>
+  .contact-hero { padding-top: clamp(48px, 8.9vw, 128px); padding-bottom: clamp(64px, 10vw, 144px); }
+  .contact-hero__row { display: flex; align-items: center; gap: 96px; }
+  .contact-hero__text { flex: 1 1 0; }
+  .contact-hero__email { padding-top: 8px; font-size: clamp(22px, 2.8vw, 28px); line-height: 34px; font-weight: 600; letter-spacing: -.025em; color: var(--color-ink); text-decoration: none; overflow-wrap: anywhere; }
+  .contact-hero__email:hover { text-decoration: underline; }
+  :global(.contact-hero__card) { flex: 0 0 480px; width: 480px; }
+  @media (max-width: 1023px) {
+    .contact-hero__row { flex-direction: column; align-items: stretch; gap: 48px; }
+    :global(.contact-hero__card) { flex-basis: auto; width: auto; }
+  }
+</style>

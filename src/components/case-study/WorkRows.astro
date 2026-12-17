@@ -1,0 +1,18 @@
+---
+import Eyebrow from '../Eyebrow.astro';
+interface Props { eyebrow: string; heading: string; rows: { title: string; body: string }[]; }
+const { eyebrow, heading, rows } = Astro.props;
+---
+<section class="section">
+  <div class="wrap two-col">
+    <div class="two-col__head"><Eyebrow>{eyebrow}</Eyebrow><h2 class="h2">{heading}</h2></div>
+    <div class="two-col__body two-col__body--flush">
+      {rows.map((r) => (
+        <div class="row">
+          <h3 class="item-title row__label">{r.title}</h3>
+          <p class="body-md row__body">{r.body}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

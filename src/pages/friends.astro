@@ -1,0 +1,42 @@
+---
+import GuideLayout from '../components/ported/guides/GuideLayout.astro';
+import ld from '../data/jsonld-friends.json';
+---
+<GuideLayout
+  title={"Friends | Shane Gring"}
+  description={"Personal websites by people Shane Gring actually knows."}
+  canonical={"https://shanegring.com/friends"}
+  ogTitle={"Friends | Shane Gring"}
+  ogDescription={"Personal websites by people Shane Gring actually knows."}
+  twitterTitle={"Friends | Shane Gring"}
+  twitterDescription={"Personal websites by people Shane Gring actually knows."}
+  twitterCard={"summary"}
+  twitterSite={"@ShaneGring"}
+  twitterCreator={"@ShaneGring"}
+  card
+  jsonLd={ld}
+>
+<section class="om-hero">
+    <div class="container">
+      <a href="/" class="cs-back"><span class="btn-arrow">&larr;</span> Home</a>
+
+      <span class="section-eyebrow">Friends</span>
+      <h1 class="cs-hook">Sites by people I actually know.</h1>
+
+      <p class="om-lede">
+        A short list, on purpose. When a friend ships a site, it goes here.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <ul class="sitemap-list">
+        <li>
+          <a href="https://skylergring.com" target="_blank" rel="noopener noreferrer">Skyler Gring</a>
+          <span class="sitemap-desc">My wife. Disney, Universal, and cruise travel agent in Pittsburgh &mdash; complimentary planning for family trips</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+</GuideLayout>

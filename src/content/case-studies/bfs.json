@@ -1,0 +1,110 @@
+{
+  "slug": "bfs",
+  "client": "Bigger Faster Stronger",
+  "eyebrow": "Case study · BFS",
+  "h1": {
+    "pre": "1,316 products back on Google Shopping from ",
+    "u": "one clean feed",
+    "post": "."
+  },
+  "sub": "Bigger Faster Stronger sells strength-training equipment and runs a magazine for coaches. I rebuilt the store and the magazine, and fixed what Google sees.",
+  "logo": {
+    "src": "/images/work/bfs/logo.webp",
+    "alt": "Bigger Faster Stronger"
+  },
+  "hero": {
+    "src": "/images/work/bfs/hero.webp",
+    "alt": ""
+  },
+  "numbers": [
+    {
+      "value": "1,316",
+      "label": "products in one Google feed"
+    },
+    {
+      "value": "3,794",
+      "label": "legacy listings removed"
+    },
+    {
+      "value": "10.9 → 8.4",
+      "label": "average Google position, fall 2026"
+    }
+  ],
+  "beforeAfter": {
+    "eyebrow": "The starting point",
+    "heading": "The products were there. Google was reading the wrong list.",
+    "body": "Merchant Center pulled from an old Shopify source full of retired URLs, so Google listed products at addresses the store no longer used.",
+    "beforeLabel": "What it ran on",
+    "beforeBody": "A legacy Shopify feed with 3,794 listings at old URLs, and a magazine archive with no way to search it.",
+    "afterLabel": "What it runs on now",
+    "afterBody": "One feed of 1,316 products at live URLs, a storefront that deploys on every change, and a magazine library you can filter by topic and year."
+  },
+  "work": {
+    "eyebrow": "The work",
+    "heading": "Store, feed and magazine.",
+    "rows": [
+      {
+        "title": "The store",
+        "body": "A Next.js storefront on Shopify, with fixes for the errors crawlers were hitting."
+      },
+      {
+        "title": "The feed",
+        "body": "One product feed for Google, with the legacy sources removed."
+      },
+      {
+        "title": "The magazine",
+        "body": "A searchable library of articles and issues, filterable by topic and year."
+      },
+      {
+        "title": "Search",
+        "body": "Weekly SEO reporting and fixes. Average position went from 10.9 to 8.4."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "src": "/images/work/bfs/slide-1.webp",
+      "url": "biggerfasterstronger.com",
+      "label": "Home"
+    },
+    {
+      "src": "/images/work/bfs/slide-2.webp",
+      "url": "biggerfasterstronger.com/magazine",
+      "label": "Magazine"
+    },
+    {
+      "src": "/images/work/bfs/slide-3.webp",
+      "url": "biggerfasterstronger.com/build",
+      "label": "Build"
+    },
+    {
+      "src": "/images/work/bfs/slide-4.webp",
+      "url": "biggerfasterstronger.com/run/total-program",
+      "label": "Total Program"
+    },
+    {
+      "src": "/images/work/bfs/slide-5.webp",
+      "url": "biggerfasterstronger.com/develop/safety-certification",
+      "label": "Safety certification"
+    },
+    {
+      "src": "/images/work/bfs/slide-6.webp",
+      "url": "biggerfasterstronger.com/about",
+      "label": "About"
+    }
+  ],
+  "quote": {
+    "text": "Quote needed: BFS on the store and the magazine.",
+    "name": "BFS",
+    "role": "Name and title pending approval",
+    "placeholder": true
+  },
+  "seo": {
+    "title": "Bigger Faster Stronger: 1,316 products back on Google Shopping | Shane Gring",
+    "description": "Bigger Faster Stronger sells strength-training equipment and runs a magazine for coaches. One clean feed put 1,316 products back on Google Shopping."
+  },
+  "list": {
+    "tag": "Bigger Faster Stronger",
+    "summary": "Bigger Faster Stronger sells strength-training equipment and runs a magazine for coaches. I rebuilt the store and the magazine, and fixed what Google sees."
+  }
+}

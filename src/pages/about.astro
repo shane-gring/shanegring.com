@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import H1 from '../components/H1.astro';
+import Eyebrow from '../components/Eyebrow.astro';
+import Section from '../components/Section.astro';
+import TwoCol from '../components/TwoCol.astro';
+import ld from '../data/jsonld-about.json';
+
+const career = [
+  ['AmeriCorps', 'At a Habitat for Humanity site in Colorado, I built my first operating systems, the kind that turn good intentions into finished houses.'],
+  ['USGBC', 'Community and program operations at the U.S. Green Building Council. Built a national community development program from the ground up.'],
+  ['IWBI', 'Workforce and platform operations across a ten-year engagement. Turned a 400-page standard into a platform serving 300,000 users in 131 countries.'],
+  ['Now', "Ops, marketing ops and revenue ops inside founder-led and expert-led businesses that need operating infrastructure they don't have yet."],
+];
+---
+<BaseLayout
+  title="About Shane Gring | Fractional COO in Pittsburgh, Pennsylvania"
+  description="Shane Gring is a fractional COO in Pittsburgh who builds the operating layer founder-led businesses have outgrown. Founder of Certainly and Method Lab."
+  canonical="https://shanegring.com/about"
+  canvas="about"
+  ogType="profile"
+  twitterCard="summary"
+  twitterDescription="Shane Gring is a fractional COO in Pittsburgh who builds the operating layer founder-led businesses have outgrown."
+  ogImage="https://shanegring.com/images/shane-gring.jpg"
+  jsonLd={ld}
+>
+  <Section class="about-hero">
+    <div class="about-hero__row">
+      <div class="hero__stack about-hero__text">
+        <Eyebrow>About</Eyebrow>
+        <H1 pre="I build the operating layer founder-led businesses have " u="outgrown" post="." />
+        <p class="lede" style="max-width:600px">Technical operations partner to founder-led and expert-led companies. I live in Pittsburgh and take clients across the United States.</p>
+      </div>
+      <img class="about-hero__portrait" src="/images/site/portrait.webp" alt="Pixel-art portrait of Shane Gring" width="360" height="360" />
+    </div>
+  </Section>
+
+  <Section>
+    <TwoCol eyebrow="The job" title="It is always the same job.">
+      <p class="body-xl">Map how the business actually works. Get the methodology, the standards and the decisions free of the few people who carry them. Build the operating layer the team can run on.</p>
+      <p class="body-xl" style="margin-top:20px">AI is the best tool we have for it, and I use it. The point is whether what the business was built to do keeps happening as it scales.</p>
+    </TwoCol>
+  </Section>
+
+  <Section>
+    <TwoCol eyebrow="The work" title="Same job, at bigger and bigger scale." flush>
+      {career.map(([k, v]) => (
+        <div class="row" style="padding-block:28px">
+          <h3 class="item-title row__label row__label--sm" style="line-height:28px">{k}</h3>
+          <p class="body-md row__body">{v}</p>
+        </div>
+      ))}
+    </TwoCol>
+  </Section>
+
+  <Section dark>
+    <div class="two-col">
+      <div class="two-col__head"><Eyebrow>Off the clock</Eyebrow></div>
+      <div class="two-col__body two-col__body--flush" style="gap:20px">
+        <p class="body-lg" style="color:#fff">I'm an architecture geek who travels to see buildings, a long-suffering Detroit sports fan, and a Miami University grad. I live in Pittsburgh with four daughters under six.</p>
+        <p class="body-lg" style="color:rgba(255,255,255,.75)">a systems challenge in itself</p>
+      </div>
+    </div>
+  </Section>
+</BaseLayout>
+
+<style>
+  .about-hero { padding-top: clamp(48px, 7.8vw, 112px); }
+  .about-hero__row { display: flex; align-items: center; gap: 96px; }
+  .about-hero__text { flex: 1 1 0; }
+  .about-hero__portrait { flex: 0 0 360px; width: 360px; height: 360px; border-radius: 50%; object-fit: cover; }
+  @media (max-width: 1023px) {
+    .about-hero__row { flex-direction: column-reverse; align-items: flex-start; gap: 40px; }
+    .about-hero__portrait { flex-basis: auto; width: min(280px, 100%); height: auto; aspect-ratio: 1; }
+  }
+</style>

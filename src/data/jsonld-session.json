@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://shanegring.com/session#webpage",
+      "url": "https://shanegring.com/session",
+      "name": "The Session — an operator on the thing that's stuck",
+      "description": "A live 60–75 minute working call with Shane Gring to think through a specific operational problem — entity setup, analytics, cooperative formation, the tool stack, first systems. Sold as a single session or a block of four.",
+      "isPartOf": {
+        "@id": "https://shanegring.com/#website"
+      },
+      "about": {
+        "@id": "https://shanegring.com/#person"
+      },
+      "primaryImageOfPage": "https://shanegring.com/og-social.png",
+      "inLanguage": "en-US",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".cs-hook",
+          ".ws-definition"
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://shanegring.com/session#service",
+      "name": "The Session",
+      "serviceType": "Business operations advisory call",
+      "provider": {
+        "@id": "https://shanegring.com/#person"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Founders, consultants, and small-firm owners"
+      },
+      "description": "A live working call to think through a specific operational problem with an operator who has done it — setting up an LLC or cooperative, wiring analytics, choosing tools, building first systems. No build and no retainer.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Single session",
+          "price": "250",
+          "priceCurrency": "USD",
+          "description": "One 60–75 minute working call on the problem in front of you."
+        },
+        {
+          "@type": "Offer",
+          "name": "A block of four",
+          "price": "800",
+          "priceCurrency": "USD",
+          "description": "Four working meetings, used within three months. An operator on call as things come up."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://shanegring.com/session#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the Session?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Session is a live 60–75 minute call where you bring a specific operational problem and we think it through together — the decision, the setup, the next three moves. It's an operator on the thing that's stuck, not a course and not a retainer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can I bring to the Session?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Anything on the operating side of the business: choosing and setting up an LLC or cooperative, wiring up analytics so you can actually see what's happening, picking the tool stack without over-buying, pricing and packaging a service, getting the business out of your own head, or hiring your first operations help. If it's an operational question you'd want a second set of hands on, it fits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does the Session cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A single session is $250 for 60–75 minutes. A block of four is $800, used within three months — for when you'd rather have an operator on call as things come up. No retainer and no long commitment either way."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is this different from hiring you as a fractional COO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Session is the lowest-commitment way to get my thinking: one call, one problem, no build. The Fix is the opposite end: I work inside your business and fix what's broken. Sessions are for thinking something through; the Fix is for handing it off."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanegring.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "The Session",
+          "item": "https://shanegring.com/session"
+        }
+      ]
+    }
+  ]
+}

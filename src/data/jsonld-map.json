@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://shanegring.com/#map",
+      "name": "The Map",
+      "serviceType": "Operating clarity engagement",
+      "provider": {
+        "@id": "https://shanegring.com/#person"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "description": "Three 90-minute working meetings over three weeks that extract the operating logic of a business — what it really sells, who it really serves, how the work really happens — and put it on paper as the Operating Memo, with a fixed-price build proposal as the memo's final page. The fee credits in full toward a build started within 60 days. Capped at four Maps a month.",
+      "offers": {
+        "@type": "Offer",
+        "price": "1999",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://shanegring.com/map"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shanegring.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work with me",
+          "item": "https://shanegring.com/work-with-me"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The Map",
+          "item": "https://shanegring.com/map"
+        }
+      ]
+    }
+  ]
+}

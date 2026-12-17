@@ -1,0 +1,74 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://shanegring.com/guides/why-your-website-isnt-bringing-in-clients#article",
+   "headline": "Why your website isn't bringing in clients (it's rarely the design)",
+   "description": "For founder-led services firms, a quiet website is rarely a design problem. It's a story gap and a machine gap. Five checks to diagnose both.",
+   "author": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "publisher": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "datePublished": "2026-07-15",
+   "dateModified": "2026-07-22",
+   "mainEntityOfPage": "https://shanegring.com/guides/why-your-website-isnt-bringing-in-clients",
+   "image": "https://shanegring.com/images/guides/why-your-website-isnt-bringing-in-clients.png"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/guides/why-your-website-isnt-bringing-in-clients#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why does my website get traffic but no inquiries?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually because the site describes an older version of the business. Visitors can't match what they need to what you say you do, so they leave. The fix is rarely visual: it's making the site carry how the business actually operates today — who you serve, what you sell, what it costs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I redesign my website if it isn't converting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not first. Diagnose before you spend: check whether the story is current, whether machines can read the site, and whether the pages answer the questions buyers actually ask. A redesign that repaints a stale story converts exactly as well as the old site did."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I find out what's actually wrong with my website?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Run the five checks in this guide: the stranger test, the founder-page gap, the AI answer test, the source test, and the price test. For an operator's judgment on what the gaps cost and what to fix first, the Read at shanegring.com/read is a recorded walkthrough plus a ranked memo, delivered in two business days."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://shanegring.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Why your website isn't bringing in clients",
+     "item": "https://shanegring.com/guides/why-your-website-isnt-bringing-in-clients"
+    }
+   ]
+  }
+ ]
+}

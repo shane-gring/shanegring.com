@@ -1,0 +1,6 @@
+---
+// variant: 'soft' (rgba .72 card), 'strong' (.94, used for quotes), 'raised' (white, bordered, booking card)
+interface Props { variant?: 'soft' | 'strong' | 'raised'; class?: string; as?: string; }
+const { variant = 'soft', class: cls = '', as: Tag = 'div', ...rest } = Astro.props;
+---
+<Tag class:list={['card', variant === 'strong' && 'card--strong', variant === 'raised' && 'card--raised', cls]} {...rest}><slot /></Tag>

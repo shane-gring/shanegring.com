@@ -1,0 +1,231 @@
+---
+import GuideLayout from '../../components/ported/guides/GuideLayout.astro';
+import ld from '../../data/jsonld-guides-should-i-block-ai-crawlers.json';
+---
+<GuideLayout
+  title={"Should you block AI crawlers? What robots.txt and llms.txt decide | Shane Gring"}
+  description={"Blocking AI crawlers is a real decision with a real trade. Who should block, who shouldn't, what robots.txt actually controls, and what llms.txt gives the machines you let in."}
+  canonical={"https://shanegring.com/guides/should-i-block-ai-crawlers"}
+  ogType={"article"}
+  ogTitle={"Should you block AI crawlers? What robots.txt and llms.txt decide"}
+  ogDescription={"Blocking AI crawlers is a real decision with a real trade. Who should block, who shouldn't, and what llms.txt gives the machines you let in."}
+  twitterTitle={"Should you block AI crawlers? What robots.txt and llms.txt decide"}
+  twitterDescription={"Who should block AI crawlers, who shouldn't, and what llms.txt gives the machines you let in."}
+  ogImage={"https://shanegring.com/images/guides/should-i-block-ai-crawlers.png"}
+  ogImageAlt={"A half-open harbor gate at dusk, a keeper with a lantern deciding whether to let a fleet of unfamiliar boats in, storm clouds rolling over half the sea"}
+  ogImageWidth={"1456"}
+  ogImageHeight={"816"}
+  twitterImageAlt={"A half-open harbor gate at dusk, a keeper with a lantern deciding whether to let a fleet of unfamiliar boats in, storm clouds rolling over half the sea"}
+  jsonLd={ld}
+>
+<article>
+  <section class="om-hero">
+    <div class="container">
+      <a href="/guides/" class="cs-back"><span class="btn-arrow">&larr;</span> All guides</a>
+
+      <span class="section-eyebrow">Guide &middot; feeds The Scan</span>
+      <h1 class="cs-hook">Should you block AI crawlers? Here's the actual trade.</h1>
+
+      <p class="om-lede">
+        You've seen the advice going both ways: block the bots, they're
+        stealing your work — or open everything, AI is the new front
+        door. Both are right, for different businesses. This guide lays
+        out the trade honestly, shows you what robots.txt and llms.txt
+        actually control, and helps you make the call on purpose
+        instead of by accident.
+      </p>
+
+      <img class="om-hero-img" src="/images/guides/should-i-block-ai-crawlers.png" alt="A half-open harbor gate at dusk, a keeper with a lantern deciding whether to let a fleet of unfamiliar boats in, storm clouds rolling over half the sea" width="1456" height="816" loading="lazy">
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">The trade, stated plainly</h2>
+
+      <p>
+        AI engines read websites for two reasons: to train models, and
+        to answer questions in real time. When someone asks ChatGPT or
+        Perplexity "who helps businesses like mine with X," the answer
+        is assembled from sites the engines were allowed to read.
+      </p>
+      <p>
+        So the decision hangs on one question: <strong>is your content
+        the product, or is it marketing for the product?</strong>
+      </p>
+      <p>
+        If the content is the product — you sell subscriptions to your
+        writing, your data, your course material — letting AI engines
+        ingest and paraphrase it can genuinely cannibalize what people
+        pay you for. Publishers who block have a real case.
+      </p>
+      <p>
+        If the content is marketing for expertise you sell as services,
+        the math flips completely. An AI engine reading your site is
+        <strong>briefing your next buyer</strong>. Blocking it doesn't protect anything —
+        your "secret" is judgment applied in engagements, not the words
+        on your site — it just removes you from answers your
+        competitors stay in. For an expert-led services business,
+        blocking AI crawlers is unilateral disarmament.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">What robots.txt actually controls</h2>
+
+      <p>
+        robots.txt is a plain-text file at yoursite.com/robots.txt that
+        tells crawlers what they may read. It's a convention, not a
+        lock — reputable crawlers honor it, hostile ones ignore it —
+        but the crawlers that matter for visibility are the reputable
+        ones, so it's where the policy lives.
+      </p>
+      <p>
+        The AI agents worth knowing by name: <strong>GPTBot</strong>
+        (OpenAI), <strong>ClaudeBot</strong> and
+        <strong>anthropic-ai</strong> (Anthropic),
+        <strong>PerplexityBot</strong>, and
+        <strong>Google-Extended</strong> — that last one controls
+        whether Google may use your content in AI training and
+        AI-powered features, separately from regular search indexing.
+        Each can be allowed or disallowed individually, which means the
+        policy can be surgical: let answer engines read everything,
+        keep specific directories private, whatever matches your
+        actual position.
+      </p>
+      <p>
+        The point isn't a particular recipe. It's that <strong>this file is a
+        decision</strong>, and someone should have made it on purpose. When
+        you've made yours,
+        <a href="/guides/robots-txt-for-ai-crawlers">the exact lines
+        to write are here</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">The accidental block</h2>
+
+      <p>
+        Here's what the scan data behind this site keeps finding: most
+        businesses that block AI crawlers <strong>never decided to</strong>. The block
+        arrived by accident, in one of three vehicles:
+      </p>
+
+      <ul class="cs-bullets cs-bullets-rich">
+        <li>
+          <strong>A copied robots.txt.</strong> A template from a
+          developer's last project, a "best practices" blocklist from a
+          2023 blog post, pasted and forgotten. The business is
+          invisible to AI engines by its own instruction, and nobody
+          remembers writing it.
+        </li>
+        <li>
+          <strong>A security plugin's defaults.</strong> Bot-protection
+          tools that ship with "block AI scrapers" toggled on, sold as
+          protection, functioning as a gag order.
+        </li>
+        <li>
+          <strong>A blanket disallow left over from staging.</strong>
+          The <code>Disallow: /</code> that kept the unfinished site
+          out of Google in build week, still there three years later.
+        </li>
+      </ul>
+
+      <p>
+        The check takes one minute: open yoursite.com/robots.txt and
+        read what it says. If GPTBot, ClaudeBot, or a blanket disallow
+        appears and you didn't put it there deliberately, you've found
+        money on the floor.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">llms.txt: writing the machine's briefing yourself</h2>
+
+      <p>
+        robots.txt decides <em>whether</em> machines read you. llms.txt
+        decides <em>what they read first</em>. It's a plain-text file
+        at yoursite.com/llms.txt that gives AI systems a clean, current
+        summary of the business: who you are, what you sell, what it
+        costs, who it's for, where to read more.
+      </p>
+      <p>
+        Without one, an AI engine assembles its briefing from whatever
+        it can piece together across your pages — plus whatever the
+        rest of the internet says about you, current or not. With one,
+        you wrote the briefing. Every fact is yours, dated, and linked
+        to its source page.
+      </p>
+      <p>
+        What belongs in it: the one-paragraph description of the
+        business you wish every answer engine used. Your offers with
+        prices and links. Who you serve. How to reach you. What doesn't
+        belong: marketing language. It's a briefing document, not a
+        brochure — machines quote it best when it reads like facts.
+      </p>
+      <p>
+        If you allow AI crawlers at all, this file is the cheapest
+        visibility improvement available. It's an hour of writing, it
+        requires no developer, and it compounds with everything else —
+        structure, schema, content — that makes
+        <a href="/guides/can-ai-read-my-website">your site readable to
+        AI</a> in the first place. (Schema does the same telling-vs-guessing
+        work inside each page — covered in
+        <a href="/guides/schema-for-services">schema for service
+        businesses</a>.)
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section">
+    <div class="container">
+      <h2 class="cs-section-title">Make it a policy, not an accident</h2>
+
+      <p>
+        The end state is small and boring, which is what good
+        infrastructure looks like: a robots.txt that says what you
+        decided, an llms.txt that says what you'd want repeated, and a
+        calendar note to re-read both when the business changes. Ten
+        lines of plain text, holding the front door.
+      </p>
+      <p>
+        The businesses that get this wrong aren't careless. The files
+        are just invisible from the founder's chair — the site looks
+        identical in a browser either way. That's exactly why it
+        belongs on a checklist a machine runs, not a memory a human
+        keeps.
+      </p>
+    </div>
+  </section>
+
+  <section class="om-section om-investment">
+    <div class="container">
+      <h2 class="cs-section-title">Check your doors in two minutes</h2>
+
+      <p class="guide-cta-line">
+        <strong>The free Site Readiness Scan checks this exact
+        thing</strong> — whether robots.txt names AI bots, whether
+        llms.txt exists, whether a blanket disallow is hiding you —
+        along with the structure and content signals machines read.
+      </p>
+
+      <a class="btn-primary" href="/scan">
+        Run the free Scan <span class="btn-arrow">&rarr;</span>
+      </a>
+
+      <p>
+        If the doors are open but the answers about your business are
+        still wrong, that's a legibility problem —
+        <a href="/read">the Read</a> ($450) finds where it lives and
+        ranks the fixes.
+      </p>
+    </div>
+  </section>
+  </article>
+</GuideLayout>

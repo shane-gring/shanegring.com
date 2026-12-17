@@ -1,0 +1,82 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://shanegring.com/guides/claude-in-chrome-stop-screenshots#article",
+   "headline": "Stop Claude in Chrome from driving by screenshots",
+   "description": "Why Claude in Chrome defaults to screenshotting the page to find where to click, the accessibility-tree tools that make screenshots unnecessary, and the exact standing rule to paste into your global CLAUDE.md so every session drives by element refs instead.",
+   "author": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "publisher": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "datePublished": "2026-07-28",
+   "dateModified": "2026-07-28",
+   "mainEntityOfPage": "https://shanegring.com/guides/claude-in-chrome-stop-screenshots",
+   "image": "https://shanegring.com/images/guides/claude-in-chrome-stop-screenshots.png"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/guides/claude-in-chrome-stop-screenshots#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why does Claude in Chrome take so many screenshots?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The computer tool Claude uses to click describes itself as a screenshot-and-coordinates tool, so without a standing rule Claude follows that default: screenshot, guess pixel coordinates, click, screenshot again. Each screenshot is a full round-trip, and coordinates go stale the moment the page reflows."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I stop Claude Code from screenshotting in the browser?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Add a standing rule to your global instructions file at ~/.claude/CLAUDE.md telling Claude to locate elements with the find tool or read_page (the accessibility tree), click by element ref instead of coordinates, and never screenshot to figure out where to click. Claude Code loads that file into every session, so the rule holds without re-prompting."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is CLAUDE.md?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A plain-text Markdown file of standing instructions that Claude Code reads at the start of every session. The global version lives at ~/.claude/CLAUDE.md and applies to every project on the machine; a per-project version lives in the project folder. Rules written there override a tool's own default behavior."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are element refs better than screenshot coordinates?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A ref from the find or read_page tool points at the element itself in the page's accessibility tree, so the click lands wherever that element currently sits — even after the page reflows. Coordinates from a screenshot are a guess at a pixel position that breaks whenever the layout shifts, and each screenshot costs a full round-trip."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://shanegring.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Stop Claude in Chrome from driving by screenshots",
+     "item": "https://shanegring.com/guides/claude-in-chrome-stop-screenshots"
+    }
+   ]
+  }
+ ]
+}

@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SOURCE = readFileSync(resolve(ROOT, 'track.js'), 'utf8');
+const SOURCE = readFileSync(resolve(ROOT, 'public/track.js'), 'utf8');
 
 function loadTrackJs() {
   const listeners = { message: [], click: [] };

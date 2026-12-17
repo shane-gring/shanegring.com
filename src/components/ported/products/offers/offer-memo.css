@@ -1,0 +1,33 @@
+/* Illustrative memo pages (read, map). Paper sheets floating on the canvas. */
+.offer .memo-spread { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: 40px 0 28px; align-items: stretch; }
+.offer .memo-spread-two { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 760px; }
+.offer .memo-page { margin: 0; display: flex; flex-direction: column; }
+.offer .memo-paper { flex: 1; min-height: 340px; padding: 22px 24px; background: #fff; border-radius: 8px; box-shadow: var(--card-shadow-lg); overflow: hidden; }
+.offer .memo-page figcaption { margin-top: 14px; font-size: 14px; line-height: 20px; color: var(--color-ink-3); text-align: center; }
+.offer .memo-kicker { display: block; font-size: 10px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--color-ink-3); }
+.offer .memo-h { margin: 6px 0 14px; font-size: 16px; line-height: 1.2; font-weight: 600; letter-spacing: -.01em; color: var(--color-ink); }
+.offer .memo-toc { list-style: none; margin: 0; padding: 0; font-size: 11px; line-height: 1.5; color: var(--color-ink-2); }
+.offer .memo-toc li { display: flex; justify-content: space-between; gap: 8px; padding: 4px 0; border-bottom: 1px dotted rgba(0, 0, 0, .12); }
+.offer .memo-toc-last { font-weight: 600; color: var(--color-ink); border-bottom: 0 !important; }
+.offer .memo-pg { color: var(--color-ink-3); flex-shrink: 0; }
+.offer .memo-lines { display: flex; flex-direction: column; gap: 5px; margin: 8px 0; }
+.offer .memo-line { display: block; height: 5px; border-radius: 2px; background: rgba(0, 0, 0, .08); }
+.offer .memo-line-short { width: 62%; }
+.offer .memo-line-dark { background: rgba(0, 0, 0, .16); }
+.offer .memo-callout { margin: 10px 0; padding: 9px 11px; border-radius: 6px; background: rgba(0, 0, 0, .04); display: flex; flex-direction: column; gap: 5px; }
+.offer .memo-callout-label { margin-bottom: 2px; font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--color-ink); }
+.offer .memo-table { width: 100%; margin-top: 10px; border-collapse: collapse; font-size: 10.5px; }
+.offer .memo-table td { padding: 5px 4px; border-bottom: 1px solid rgba(0, 0, 0, .07); color: var(--color-ink-2); }
+.offer .memo-table td:first-child { color: var(--color-ink); font-weight: 500; }
+.offer .memo-table-quote td:last-child { text-align: right; }
+.offer .memo-table-rank th { padding: 0 4px 5px; text-align: left; font-size: 9px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--color-ink-3); border-bottom: 1px solid rgba(0, 0, 0, .14); }
+.offer .memo-table-rank td:not(:first-child) { text-align: right; }
+.offer .memo-flag { color: var(--color-rust) !important; font-weight: 600; }
+.offer .memo-total { display: flex; justify-content: space-between; align-items: baseline; margin-top: 12px; padding-top: 9px; border-top: 2px solid var(--color-ink); font-size: 11px; color: var(--color-ink); }
+.offer .memo-total strong { font-size: 16px; }
+.offer .memo-foot { margin: 9px 0 0 !important; font-size: 9px !important; line-height: 1.4 !important; color: var(--color-ink-3) !important; }
+.offer .memo-note { max-width: 760px; font-size: 16px !important; line-height: 25px !important; color: var(--color-ink-3) !important; }
+.offer .memo-note strong { color: var(--color-ink); }
+@media (max-width: 768px) {
+  .offer .memo-spread, .offer .memo-spread-two { grid-template-columns: 1fr; max-width: 340px; margin-inline: auto; }
+}

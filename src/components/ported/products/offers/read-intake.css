@@ -1,0 +1,4 @@
+/* /read-intake: Tally embed on the canvas. */
+.offer-intake .om-section iframe { display: block; width: 100%; max-width: 760px; border: 0; }
+.offer-intake .om-hero { padding-bottom: 0; }
+.offer-intake .om-section { padding-top: clamp(32px, 4vw, 56px); }

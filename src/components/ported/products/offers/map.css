@@ -1,0 +1,53 @@
+/* /map: three-week calendar, fit split, not-a-redesign note. Memo sheets come from offer-memo.css. */
+.offer-map .not-a-redesign { max-width: 640px; margin: 36px 0 0; padding: 20px 24px; background: var(--card-bg); border-radius: var(--radius-card); box-shadow: var(--card-shadow); font-size: 16px; line-height: 25px; color: var(--color-ink-2); }
+.offer-map .not-a-redesign strong { display: block; color: var(--color-ink); font-weight: 600; }
+.offer-map .not-a-redesign a { color: var(--color-ink-2); text-underline-offset: 3px; }
+.offer-map .not-a-redesign a:hover { color: var(--color-ink); }
+.offer-map .om-investment .btn-primary { font-size: 17px; padding: 18px 28px; }
+
+/* calendar */
+.offer-map .cal-cal { display: flex; flex-direction: column; gap: 8px; margin: 32px 0 20px; padding: 16px; background: var(--card-bg); border-radius: var(--radius-card); box-shadow: var(--card-shadow); }
+.offer-map .cal-head, .offer-map .cal-row { display: grid; grid-template-columns: 130px repeat(5, minmax(0, 1fr)); gap: 8px; }
+.offer-map .cal-head span { padding: 4px 12px; font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--color-ink-3); }
+.offer-map .cal-wk { padding: 14px 12px; display: flex; flex-direction: column; gap: 3px; }
+.offer-map .cal-wk-n { font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--color-ink-3); }
+.offer-map .cal-wk-t { font-size: 15px; font-weight: 600; line-height: 1.3; color: var(--color-ink); }
+.offer-map .cal-cell { padding: 14px 14px 16px; min-height: 118px; border-radius: 10px; background: rgba(255, 255, 255, .55); }
+.offer-map .cal-cell p { margin: 8px 0 0 !important; max-width: none !important; font-size: 13px !important; line-height: 1.5 !important; color: var(--color-ink-2); }
+.offer-map .cal-pip { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 10.5px; line-height: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.offer-map .cal-live { background: var(--card-bg-strong); box-shadow: 0 1px 2px rgba(0, 0, 0, .06), 0 10px 24px -14px rgba(0, 0, 0, .28); }
+.offer-map .cal-live .cal-pip { background: var(--color-ink); color: #fff; }
+.offer-map .cal-live p { color: var(--color-ink) !important; }
+.offer-map .cal-async .cal-pip { background: rgba(0, 0, 0, .07); color: var(--color-ink-2); }
+.offer-map .cal-internal { background: repeating-linear-gradient(-45deg, rgba(255, 255, 255, .25), rgba(255, 255, 255, .25) 7px, rgba(0, 0, 0, .03) 7px, rgba(0, 0, 0, .03) 14px); }
+.offer-map .cal-internal .cal-pip { background: rgba(0, 0, 0, .05); color: var(--color-ink-3); }
+.offer-map .cal-internal p { color: var(--color-ink-3) !important; }
+.offer-map .cal-after { min-height: 0; display: flex; align-items: center; }
+.offer-map .cal-after p { margin: 0 !important; font-size: 15px !important; color: var(--color-ink-2); }
+.offer-map .cal-after strong { color: var(--color-ink); }
+.offer-map .cal-key { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0 0 24px; font-size: 14px; color: var(--color-ink-3); }
+.offer-map .cal-keyitem { display: inline-flex; align-items: center; gap: 8px; }
+.offer-map .cal-swatch { width: 14px; height: 14px; border-radius: 4px; }
+.offer-map .cal-swatch-live { background: var(--color-ink); }
+.offer-map .cal-swatch-async { background: rgba(0, 0, 0, .12); }
+.offer-map .cal-swatch-internal { background: repeating-linear-gradient(-45deg, rgba(0, 0, 0, .04), rgba(0, 0, 0, .04) 3px, rgba(0, 0, 0, .2) 3px, rgba(0, 0, 0, .2) 6px); }
+@media (max-width: 900px) {
+  .offer-map .cal-head { display: none; }
+  .offer-map .cal-row { grid-template-columns: 1fr; }
+  .offer-map .cal-cell, .offer-map .cal-after { min-height: 0; }
+  .offer-map .cal-cell[style] { grid-column: auto !important; }
+  .offer-map .cal-wk { flex-direction: row; align-items: baseline; gap: 10px; padding-bottom: 4px; }
+}
+
+/* fit split */
+.offer-map .fit-split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin: 32px 0 24px; }
+.offer-map .fit-col { padding: 32px; background: var(--card-bg); border-radius: var(--radius-card); box-shadow: var(--card-shadow); }
+.offer-map .fit-yes { background: var(--card-bg-strong); box-shadow: var(--card-shadow-lg); }
+.offer-map .fit-title { margin: 0 0 20px; font-size: 13px; line-height: 16px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--color-ink-3); }
+.offer-map .fit-yes .fit-title { color: var(--color-ink); }
+.offer-map .fit-col ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.offer-map .fit-col li { position: relative; padding-left: 26px; font-size: 16px; line-height: 25px; color: var(--color-ink-2); }
+.offer-map .fit-col li::before { position: absolute; left: 0; top: 0; font-weight: 700; }
+.offer-map .fit-yes li::before { content: "+"; color: var(--color-ink); }
+.offer-map .fit-no li::before { content: "\2013"; color: var(--color-ink-3); }
+@media (max-width: 768px) { .offer-map .fit-split { grid-template-columns: 1fr; } }

@@ -1,0 +1,82 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://shanegring.com/guides/build-a-content-layer#article",
+   "headline": "Your site needs a content layer, not more blog posts",
+   "description": "What a content layer is, why brochure sites stall, and how an expert-led business builds one from the knowledge it already has — without hiring a content team.",
+   "author": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "publisher": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "datePublished": "2026-07-15",
+   "dateModified": "2026-07-22",
+   "mainEntityOfPage": "https://shanegring.com/guides/build-a-content-layer",
+   "image": "https://shanegring.com/images/guides/build-a-content-layer.png"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/guides/build-a-content-layer#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is a content layer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The set of pages on your site that answer the questions your buyers ask before they know your name — one real question per page, answered with your actual judgment. It sits on top of your brochure pages and does the finding work a brochure can't."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a content layer the same as a blog?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. A blog is organized by date and usually written for people who already found you. A content layer is organized by question and written for people who haven't. A dated post decays; an answer page compounds."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many pages does a content layer need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fewer than you think. Five to ten pages that each answer one real buyer question deeply will outwork fifty thin posts. Start with the questions you answer on every sales call."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a content team to build one?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The raw material already exists in your sales calls, proposals, and delivery work. The job is extraction and structure, not invention — which is why an operator can build the first version faster than a content team can."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://shanegring.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Build a content layer",
+     "item": "https://shanegring.com/guides/build-a-content-layer"
+    }
+   ]
+  }
+ ]
+}

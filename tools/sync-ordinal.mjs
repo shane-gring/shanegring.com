@@ -27,8 +27,8 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const DATA = resolve(ROOT, 'notes/_data');
-const IMG = resolve(ROOT, 'images/notes');
+const DATA = resolve(ROOT, 'public/notes/_data');
+const IMG = resolve(ROOT, 'public/images/notes');
 
 const BASE = 'https://app.tryordinal.com/api/v1';
 // Shane's personal LinkedIn profile in the Ordinal workspace. Stable; the

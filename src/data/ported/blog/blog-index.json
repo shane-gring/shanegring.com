@@ -1,0 +1,159 @@
+{
+ "title": "Seeking Certainty: the newsletter archive | Shane Gring",
+ "description": "Every issue of Seeking Certainty: what Shane Gring is working on, what broke, and how he fixed it. Certification work, and the digital systems around it.",
+ "canonical": "https://shanegring.com/blog/",
+ "ogType": "website",
+ "ogTitle": "Seeking Certainty: the newsletter archive",
+ "ogDescription": "Every issue of Seeking Certainty — what I'm working on, what broke, and how I fixed it.",
+ "twitterCard": "summary_large_image",
+ "twitterTitle": "Seeking Certainty | Shane Gring",
+ "twitterDescription": "Every issue of Seeking Certainty — what I'm working on, what broke, and how I fixed it.",
+ "ogImage": "https://shanegring.com/og-social.png",
+ "keywords": null,
+ "noindex": false,
+ "extraHead": [
+  "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"Seeking Certainty\" href=\"/blog/feed.xml\">"
+ ],
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Blog",
+     "@id": "https://shanegring.com/blog/#blog",
+     "name": "Seeking Certainty",
+     "description": "What I'm working on, what broke, and how I fixed it. Certification work, and the digital systems around it.",
+     "url": "https://shanegring.com/blog/",
+     "author": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "publisher": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "blogPost": [
+      {
+       "@type": "NewsArticle",
+       "headline": "You've read about AI",
+       "url": "https://shanegring.com/blog/you-ve-read-about-ai",
+       "datePublished": "2026-10-13"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "Nobody complains about a quiet website",
+       "url": "https://shanegring.com/blog/nobody-complains-about-a-quiet-website",
+       "datePublished": "2026-09-15"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "The Slingshot: No roof and no plan",
+       "url": "https://shanegring.com/blog/the-slingshot-no-roof-and-no-plan",
+       "datePublished": "2026-09-08"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "Why does the biz only work when you're in the room?",
+       "url": "https://shanegring.com/blog/why-does-the-biz-only-work-when-you-re-in-the-room",
+       "datePublished": "2026-08-20"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "Seeking Certainty is changing",
+       "url": "https://shanegring.com/blog/seeking-certainty-is-changing",
+       "datePublished": "2026-08-12"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "Early recognition is often borrowed (and that's okay)",
+       "url": "https://shanegring.com/blog/early-recognition-is-borrowed",
+       "datePublished": "2026-03-27"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "The Certification Readiness Test: 10 Questions to Know If Your IP Can Carry a Credential",
+       "url": "https://shanegring.com/blog/certification-readiness-test",
+       "datePublished": "2026-02-03"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "From Course to Credential: What We're Learning About Go-to-Market Strategy",
+       "url": "https://shanegring.com/blog/from-course-to-credential",
+       "datePublished": "2026-01-20"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "What Taylor Swift taught me about certifications",
+       "url": "https://shanegring.com/blog/what-taylor-swift-taught-me-about-certifications",
+       "datePublished": "2025-12-17"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "Your website is a product, not a poster",
+       "url": "https://shanegring.com/blog/your-website-is-a-product-not-a-poster",
+       "datePublished": "2025-11-12"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "You're Not Starting From Zero: The 70% Rule for Certification",
+       "url": "https://shanegring.com/blog/the-70-percent-rule-for-certification",
+       "datePublished": "2025-10-22"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "Want to build a certification that actually matters?",
+       "url": "https://shanegring.com/blog/certification-that-actually-matters",
+       "datePublished": "2025-10-08"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "When \"good enough\" websites cost you more than you think",
+       "url": "https://shanegring.com/blog/good-enough-websites-cost-more",
+       "datePublished": "2025-09-23"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "The four customers you didn't know your certification has",
+       "url": "https://shanegring.com/blog/the-four-customers-your-certification-has",
+       "datePublished": "2025-09-04"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "Why \"more content\" isn't the answer",
+       "url": "https://shanegring.com/blog/why-more-content-isnt-the-answer",
+       "datePublished": "2025-08-19"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "Is your website pulling its weight?",
+       "url": "https://shanegring.com/blog/is-your-website-pulling-its-weight",
+       "datePublished": "2025-08-05"
+      },
+      {
+       "@type": "NewsArticle",
+       "headline": "The one thing I tell every certification leader",
+       "url": "https://shanegring.com/blog/the-one-thing-i-tell-every-certification-leader",
+       "datePublished": "2025-07-22"
+      }
+     ]
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://shanegring.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Newsletter",
+       "item": "https://shanegring.com/blog/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scripts": []
+}

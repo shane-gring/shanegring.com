@@ -1,0 +1,113 @@
+{
+  "slug": "iwbi",
+  "client": "IWBI",
+  "eyebrow": "Case study · IWBI",
+  "h1": {
+    "pre": "300,000 people apply the WELL standard ",
+    "u": "on their own",
+    "post": "."
+  },
+  "sub": "A decade inside IWBI, turning the 400-page WELL Building Standard into a global system.",
+  "logo": {
+    "src": "/images/work/iwbi/logo.svg",
+    "alt": "IWBI",
+    "filter": "brightness(0)"
+  },
+  "hero": {
+    "src": "/images/work/iwbi/hero.webp",
+    "alt": ""
+  },
+  "numbers": [
+    {
+      "value": "5.1B",
+      "label": "square feet in WELL programs"
+    },
+    {
+      "value": "26,000+",
+      "label": "projects across 131 countries"
+    },
+    {
+      "value": "20,000+",
+      "label": "credentialed WELL APs"
+    }
+  ],
+  "beforeAfter": {
+    "eyebrow": "The starting point",
+    "heading": "The standard was admired, not adopted.",
+    "body": "Project registrations surged 300% in the first eighteen months. Fewer than 5% of architects and engineers had any training in occupant health. Demand was outrunning capacity.",
+    "beforeLabel": "What it ran on",
+    "beforeBody": "A 400-page document in PDFs, email threads, and the heads of a small group of internal experts. Hundreds of inquiries a month.",
+    "afterLabel": "What it runs on now",
+    "afterBody": "A modular, searchable, version-controlled knowledge base and a cloud certification platform. Submission, payments and tracking are self-service, with 10,000+ monthly active users."
+  },
+  "work": {
+    "eyebrow": "The work",
+    "heading": "The same move at every layer.",
+    "rows": [
+      {
+        "title": "The credential",
+        "body": "Twelve competency domains, an exam blueprint, and 600+ items written with 150+ subject-matter experts. WELL AP went from idea to credential in under eighteen months."
+      },
+      {
+        "title": "The workforce",
+        "body": "20,000+ WELL APs in 120+ countries, with 92%+ renewal compliance."
+      },
+      {
+        "title": "The faculty network",
+        "body": "500+ WELL Faculty across 40+ countries, extending IWBI's reach without adding internal headcount."
+      },
+      {
+        "title": "The digital platform",
+        "body": "A certification operating system replacing manual review, spreadsheet tracking and email submission."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "src": "/images/work/iwbi/slide-1.webp",
+      "url": "wellcertified.com",
+      "label": "Home"
+    },
+    {
+      "src": "/images/work/iwbi/slide-2.webp",
+      "url": "v2.wellcertified.com",
+      "label": "WELL v2"
+    },
+    {
+      "src": "/images/work/iwbi/slide-3.webp",
+      "url": "v2.wellcertified.com/en/v/overview",
+      "label": "v2 overview"
+    },
+    {
+      "src": "/images/work/iwbi/slide-4.webp",
+      "url": "wellcertified.com/ratings",
+      "label": "Ratings"
+    },
+    {
+      "src": "/images/work/iwbi/slide-5.webp",
+      "url": "wellcertified.com/why-well",
+      "label": "Why WELL"
+    },
+    {
+      "src": "/images/work/iwbi/slide-6.webp",
+      "url": "wellcertified.com/certification/v2",
+      "label": "Certification"
+    }
+  ],
+  "quote": {
+    "text": "“He'd sit in a strategy session and see the org chart we'd need three years out, then walk into the next meeting and ship the thing we needed Friday.”",
+    "name": "Lindsay Jacobs",
+    "role": "Chief Marketing Officer, International WELL Building Institute",
+    "placeholder": false
+  },
+  "seo": {
+    "title": "IWBI / WELL: A standard becomes infrastructure | Shane Gring",
+    "description": "A decade inside IWBI: building the credential, workforce, platform, and governance layers that turned the WELL Building Standard from a 400-page document into a global system. 20,000+ WELL APs, 300,000+ platform users, 5.1B sq ft in 131 countries.",
+    "ogTitle": "IWBI / WELL: A standard becomes infrastructure",
+    "ogDescription": "A decade inside IWBI: credential, workforce, platform, and governance: turning the WELL Building Standard from a 400-page document into a global system serving 300,000+ users across 131 countries."
+  },
+  "list": {
+    "tag": "Workforce, platform and governance",
+    "summary": "A 400-page building standard turned into a self-service platform for 300,000 users in 131 countries."
+  }
+}

@@ -1,0 +1,133 @@
+/* Ambient motion. Quiet, stepped, compositor-only (transform / translate / opacity, plus a mask on reveals).
+   Everything is gated on html.mo, which a tiny inline head script sets only when
+   prefers-reduced-motion is not "reduce". Without it the page is fully static.
+   src/scripts/motion.ts adds .is-in (first view) and .mo-on (in view) via IntersectionObserver. */
+
+:root {
+  /* Bayer 8x8 dither tiles, 7 coverage levels (1/8 .. 7/8). 64px tiles drawn at 32px so each cell is a crisp 4px block. */
+--mo-f1:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAQAAAAAYLlVAAAAS0lEQVR42u3YwQoAEABEweX//5mzkyRRZu7qndiUtIxK1myer7lMgAABAPPX+/BecBULEGAPAA/sAf8DAgTYA4A94H9AgAB7APhdByHcCD1cBEUCAAAAAElFTkSuQmCC");
+--mo-f2:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAQAAAAAYLlVAAAAQ0lEQVR42u3WoREAIBADwYT+ewYNnkGw637enEwzs+txX/6PPCZAgACA2gMCBNgDgD1gDwgQYA8A9oA9IECAPQB8bwHarRA9JDatsgAAAABJRU5ErkJggg==");
+--mo-f3:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAQAAAAAYLlVAAAAY0lEQVR42u3YSwqAMAwFwMT73zmutVAJKHEx2fUHAw9CaEbFtfK2/vj8iOECAADIZaceb+yr+V4EAAA/6APmAQAAfaBbL88LIgAAMA+IAADA/4AIAADMAyIAAPA/IAIAgHHACRFOGHcGc5rTAAAAAElFTkSuQmCC");
+--mo-f4:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAQAAAAAYLlVAAAAWElEQVR42u3WOQoAIRBFwW7vf2eNtWMXsMzGSQqEx8/oMZ9cvjf/b3H5AAAAZLk53AVPAADwQAfsAQAAHbAHAAB0wB4AANABewAAQAfsAQAAHbAHAAB+Bwzg5CB1SynNxgAAAABJRU5ErkJggg==");
+--mo-f5:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAQAAAAAYLlVAAAAYklEQVR42u3Y0QoAEAwF0M3//zPvPC2KcrwhdWpNt2X0qK2c9pvvW1xeAAAAuZz0Yt9v3isBAMAD/0C1rw/nBSUAAJAHlAAA4ME8YD4AACAPyAMAAPKA+QAAgDwgDwAA/AYYRbcac2O1K1kAAAAASUVORK5CYII=");
+--mo-f6:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAQAAAAAYLlVAAAAV0lEQVR42u3WMQoAIAwDwOj//1wf4OAiVPA6WoeDQshIpXVmAgAA0Dtje6nDj8t7JwAAeCAH9AEAADmgDwAAyAF9AABADugDAAByQB8AAJAD+gAAwO+ABbtLFHFLDB0+AAAAAElFTkSuQmCC");
+--mo-f7:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAQAAAAAYLlVAAAAX0lEQVR42u3YQQsAEAwG0E3+/1/mzkFKzeG5EfXqq1nLGFG6WgQAAEDt6scbuexv68bhvQgAAMoBqR8AAFAHtpPH/70IAAD0AyIAADAfMB8AANAPiAAAwHxABAAA3wMmZKUMeWtrYgsAAAAASUVORK5CYII=");
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+/* ---------- pause anything that is off-screen ---------- */
+html.mo .mo-watch:not(.mo-on),
+html.mo .mo-watch:not(.mo-on) * { animation-play-state: paused; }
+
+/* ---------- dissolve reveal + idle float ----------
+   Keep this selector list in sync with REVEAL in src/scripts/motion.ts. */
+html.mo .cs-hero__scene:not(.is-in),
+html.mo .om-hero-img:not(.is-in),
+html.mo .about-hero__portrait:not(.is-in),
+html.mo [data-mo-reveal]:not(.is-in) {
+  -webkit-mask-image: linear-gradient(#0000, #0000); mask-image: linear-gradient(#0000, #0000);
+}
+html.mo .cs-hero__scene.is-in,
+html.mo .om-hero-img.is-in,
+html.mo .about-hero__portrait.is-in,
+html.mo [data-mo-reveal].is-in {
+  -webkit-mask-size: 32px 32px; mask-size: 32px 32px;
+  -webkit-mask-repeat: repeat; mask-repeat: repeat;
+  mask-clip: no-clip;
+  animation: mo-dissolve .7s steps(1, end) forwards, mo-float 3s steps(3, end) .7s infinite alternate;
+}
+/* If the script never loads, do not leave the art hidden. */
+html.mo:not(.mo-ready) .cs-hero__scene,
+html.mo:not(.mo-ready) .om-hero-img,
+html.mo:not(.mo-ready) .about-hero__portrait,
+html.mo:not(.mo-ready) [data-mo-reveal] { animation: mo-failsafe 0s 3s forwards; }
+
+@keyframes mo-dissolve {
+  0%    { -webkit-mask-image: var(--mo-f1); mask-image: var(--mo-f1); }
+  12.5% { -webkit-mask-image: var(--mo-f2); mask-image: var(--mo-f2); }
+  25%   { -webkit-mask-image: var(--mo-f3); mask-image: var(--mo-f3); }
+  37.5% { -webkit-mask-image: var(--mo-f4); mask-image: var(--mo-f4); }
+  50%   { -webkit-mask-image: var(--mo-f5); mask-image: var(--mo-f5); }
+  62.5% { -webkit-mask-image: var(--mo-f6); mask-image: var(--mo-f6); }
+  75%   { -webkit-mask-image: var(--mo-f7); mask-image: var(--mo-f7); }
+  87.5%, 100% { -webkit-mask-image: none; mask-image: none; }
+}
+@keyframes mo-failsafe { to { -webkit-mask-image: none; mask-image: none; } }
+@keyframes mo-float { from { translate: 0 0; } to { translate: 0 -3px; } }
+
+/* ---------- two-frame bob (step icons, offer marks) ---------- */
+html.mo .step__icon { animation: mo-bob 2.8s steps(1, end) infinite; transition: transform .16s steps(2, end); }
+html.mo .step:nth-child(2) .step__icon { animation-delay: -.5s; }
+html.mo .step:nth-child(3) .step__icon { animation-delay: -1.1s; }
+html.mo .step:nth-child(4) .step__icon { animation-delay: -1.7s; }
+html.mo .step:nth-child(5) .step__icon { animation-delay: -2.2s; }
+html.mo .step:hover .step__icon { transform: translateY(-3px); }
+html.mo .offer-mark { animation: mo-bob 3.6s steps(1, end) infinite; }
+@keyframes mo-bob { 0%, 50% { translate: 0 0; } 50.01%, 100% { translate: 0 -2px; } }
+
+/* ---------- drifting clouds (home hero, /handled sky) ---------- */
+html.mo .home-hero .cloud { animation: mo-drift-vw var(--dur, 100s) steps(220, end) var(--dl, 0s) infinite; }
+html.mo .cloud--a { --dur: 110s; --dl: -34s; --x: 4.17vw; }
+html.mo .cloud--b { --dur: 75s;  --dl: -52s; --x: 52.8vw; }
+html.mo .cloud--c { --dur: 95s;  --dl: -8s;  --x: 86.8vw; }
+@keyframes mo-drift-vw {
+  from { transform: translateX(calc(-1 * var(--x) - 200px)); }
+  to   { transform: translateX(calc(100vw - var(--x) + 40px)); }
+}
+.mo-clouds { display: none; }
+html.mo .mo-clouds { display: block; grid-area: art; justify-self: center; width: min(calc(100% - 2 * var(--gutter, 16px)), 1200px); position: relative; overflow: hidden; border-radius: var(--radius-card, 14px); pointer-events: none; container-type: size; }
+html.mo .mo-clouds img { position: absolute; left: 0; display: block; height: auto; image-rendering: pixelated; opacity: .75; animation: mo-drift-cq var(--dur, 100s) steps(150, end) var(--dl, 0s) infinite; }
+html.mo .mo-clouds img:nth-child(1) { top: 7%;  width: 17%; --dur: 120s; --dl: -30s; }
+html.mo .mo-clouds img:nth-child(2) { top: 20%; width: 12%; --dur: 80s;  --dl: -62s; }
+html.mo .mo-clouds img:nth-child(3) { top: 33%; width: 8%;  --dur: 100s; --dl: -85s; }
+@keyframes mo-drift-cq { from { transform: translateX(-25cqw); } to { transform: translateX(105cqw); } }
+
+/* ---------- Scan lighthouse beam ---------- */
+.mo-beam { display: none; }
+html.mo .mo-beam { display: block; position: absolute; left: 0; top: 0; width: 280px; max-width: 100%; aspect-ratio: 552 / 864; overflow: hidden; border-radius: var(--radius-card, 14px); pointer-events: none; }
+html.mo .mo-beam__ray { position: absolute; right: 17.6%; top: 11.8%; width: 80%; height: 13%; transform-origin: 100% 50%; opacity: 0;
+  clip-path: polygon(100% 44%, 0 0, 0 100%, 100% 56%);
+  background: linear-gradient(to left, rgba(255, 228, 150, .62), rgba(255, 228, 150, .12) 80%, rgba(255, 228, 150, 0));
+  animation: mo-sweep 8s steps(24, end) infinite; }
+html.mo .mo-beam__lamp { position: absolute; left: 76%; top: 14.6%; width: 12%; height: 7.6%; background: #ffe7a8; opacity: 0; animation: mo-lamp 8s steps(1, end) infinite; }
+@keyframes mo-sweep {
+  0%   { transform: rotate(-30deg); opacity: 0; }
+  15%  { opacity: .9; }
+  50%  { transform: rotate(-12deg); opacity: .9; }
+  85%  { opacity: 0; }
+  100% { transform: rotate(0deg); opacity: 0; }
+}
+@keyframes mo-lamp { 0%, 10% { opacity: 0; } 12.5%, 87.5% { opacity: .28; } 90%, 100% { opacity: 0; } }
+
+/* ---------- Footer skyline ---------- */
+html.mo .site-footer__art { position: relative; }
+.ft-fx { display: none; }
+html.mo .ft-fx { display: block; position: absolute; top: 0; height: 100%; aspect-ratio: 1584 / 672; left: 50%; translate: -50% 0; pointer-events: none; overflow: hidden;
+  --pw: .5%; --ph: 1.19%; /* ~5 art px of the 1584x672 skyline (8 on narrow screens so they stay visible), as % of the box */
+  -webkit-mask-image: linear-gradient(to bottom, #000 61%, rgba(0,0,0,.4) 85%, rgba(0,0,0,0) 100%); mask-image: linear-gradient(to bottom, #000 61%, rgba(0,0,0,.4) 85%, rgba(0,0,0,0) 100%); }
+@media (min-width: 1024px) { html.mo .ft-fx { left: 0; width: 100%; translate: none; --pw: .3157%; --ph: .744%; } }
+.ft-l { position: absolute; width: var(--pw); height: var(--ph); translate: -50% -50%; background: var(--c); opacity: 0; }
+html.mo .ft-l--d { animation: ft-off var(--dur) steps(1, end) var(--dl) infinite; }
+html.mo .ft-l--g { box-shadow: 0 0 3px var(--c); animation: ft-glow var(--dur) steps(1, end) var(--dl) infinite; }
+@keyframes ft-off  { 0%, 40% { opacity: 0; } 40.1% { opacity: .5; } 41.5% { opacity: .9; } 56% { opacity: .9; } 56.5% { opacity: .45; } 58%, 100% { opacity: 0; } }
+@keyframes ft-glow { 0%, 22% { opacity: 0; } 22.1% { opacity: .45; } 24% { opacity: .75; } 44% { opacity: .75; } 44.5% { opacity: .4; } 46%, 100% { opacity: 0; } }
+html.mo .ft-beacon { position: absolute; width: var(--pw); height: var(--ph); translate: -50% -50%; background: #ff4a3d; box-shadow: 0 0 4px #ff4a3d; opacity: 0; animation: ft-blink 3.2s steps(1, end) infinite; }
+@keyframes ft-blink { 0% { opacity: .95; } 22% { opacity: .1; } 100% { opacity: .1; } }
+.ft-water { position: absolute; inset: 0; overflow: hidden; }
+html.mo .ft-water__l { position: absolute; left: 0; top: 0; height: 100%; width: calc(100% + var(--tw)); opacity: var(--o);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='28' shape-rendering='crispEdges'%3E%3Cg fill='%23bff0ee'%3E%3Crect x='6' y='3' width='14' height='1'/%3E%3Crect x='52' y='3' width='6' height='1'/%3E%3Crect x='30' y='10' width='10' height='1'/%3E%3Crect x='76' y='10' width='12' height='1'/%3E%3Crect x='12' y='17' width='8' height='1'/%3E%3Crect x='58' y='17' width='16' height='1'/%3E%3Crect x='38' y='24' width='6' height='1'/%3E%3Crect x='84' y='24' width='8' height='1'/%3E%3C/g%3E%3C/svg%3E") 0 0 / var(--tw) 28px repeat;
+  animation: ft-slide-a var(--sd) steps(var(--st), end) infinite; }
+html.mo .ft-water__l--b { --tw: 144px; --o: .1; --sd: 26s; --st: 18; animation-name: ft-slide-b; top: 3px; }
+html.mo .ft-water__l--a { --tw: 96px; --o: .16; --sd: 14s; --st: 12; }
+@keyframes ft-slide-a { from { transform: translateX(0); } to { transform: translateX(-96px); } }
+@keyframes ft-slide-b { from { transform: translateX(-144px); } to { transform: translateX(0); } }
+.ft-water { display: none; }
+html.mo .ft-water { display: block; }
+
+/* ---------- slideshow settle ---------- */
+html.mo .ss__shot.is-active { animation: mo-settle .4s steps(4, end); }
+@keyframes mo-settle { from { transform: scale(1.01); } to { transform: scale(1); } }
+
+}
+@media (prefers-reduced-motion: no-preference) { html.mo .sr-hero-art { position: relative; } }

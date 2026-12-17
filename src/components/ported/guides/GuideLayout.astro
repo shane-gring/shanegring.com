@@ -1,0 +1,48 @@
+---
+// Shared layout for the ported long-form and offer pages (guides, install, site, fix, ...).
+// Wraps BaseLayout and restyles the pages' original HTML (kept verbatim in the slot)
+// through ./legacy.css, scoped under .lg.
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import './legacy.css';
+
+interface Props {
+  title: string;
+  description: string;
+  canonical: string;
+  ogType?: string;
+  ogTitle?: string;
+  ogDescription?: string;
+  twitterTitle?: string;
+  twitterDescription?: string;
+  twitterCard?: 'summary' | 'summary_large_image';
+  ogImage?: string;
+  ogImageAlt?: string;
+  ogImageWidth?: string;
+  ogImageHeight?: string;
+  twitterImageAlt?: string;
+  twitterSite?: string;
+  twitterCreator?: string;
+  noindex?: boolean;
+  jsonLd?: object | object[];
+  /** old <body class>, e.g. offer-site */
+  bodyClass?: string;
+  /** wider column for card grids and tables (offer pages) */
+  wide?: boolean;
+  /** put the whole body on one soft card (very short pages) */
+  card?: boolean;
+  canvas?: 'home' | 'approach' | 'work' | 'about' | 'contact' | 'case';
+}
+const { bodyClass = '', wide = false, card = false, canvas = 'approach', ogImageAlt, ogImageWidth, ogImageHeight, twitterImageAlt, twitterSite, twitterCreator, ...seo } = Astro.props;
+---
+<BaseLayout {...seo} {ogImageAlt} canvas={canvas}>
+  <Fragment slot="head">
+    {ogImageWidth && <meta property="og:image:width" content={ogImageWidth} />}
+    {ogImageHeight && <meta property="og:image:height" content={ogImageHeight} />}
+    {twitterImageAlt && <meta name="twitter:image:alt" content={twitterImageAlt} />}
+    {twitterSite && <meta name="twitter:site" content={twitterSite} />}
+    {twitterCreator && <meta name="twitter:creator" content={twitterCreator} />}
+  </Fragment>
+  <div class:list={['lg', bodyClass, wide && 'lg--wide']}>
+    {card ? <div class="lg__card"><slot /></div> : <slot />}
+  </div>
+</BaseLayout>

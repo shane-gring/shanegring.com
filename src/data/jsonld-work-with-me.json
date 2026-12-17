@@ -1,0 +1,127 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shanegring.com/work-with-me#webpage",
+   "url": "https://shanegring.com/work-with-me",
+   "name": "Work with me: what to do about the digital side of your business",
+   "description": "Eight offers on two lists: what you need someone for, and what you want to walk away with. Everything credits forward.",
+   "isPartOf": {
+    "@id": "https://shanegring.com/#website"
+   },
+   "about": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "inLanguage": "en-US"
+  },
+  {
+   "@type": "OfferCatalog",
+   "@id": "https://shanegring.com/work-with-me#catalog",
+   "name": "Working with Shane Gring",
+   "itemListElement": [
+    {
+     "@type": "Offer",
+     "name": "The Scan",
+     "price": "0",
+     "priceCurrency": "USD",
+     "url": "https://shanegring.com/scan",
+     "itemOffered": {
+      "@id": "https://shanegring.com/scan#app"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "The Read",
+     "price": "450",
+     "priceCurrency": "USD",
+     "url": "https://shanegring.com/read",
+     "itemOffered": {
+      "@id": "https://shanegring.com/read#service"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "The Session",
+     "price": "250",
+     "priceCurrency": "USD",
+     "url": "https://shanegring.com/session",
+     "itemOffered": {
+      "@id": "https://shanegring.com/session#service"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "The Autopilot",
+     "price": "950",
+     "priceCurrency": "USD",
+     "url": "https://shanegring.com/autopilot",
+     "itemOffered": {
+      "@id": "https://shanegring.com/autopilot#service"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "The Install",
+     "price": "5000",
+     "priceCurrency": "USD",
+     "url": "https://shanegring.com/install",
+     "itemOffered": {
+      "@id": "https://shanegring.com/install#service"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "The Map",
+     "price": "1999",
+     "priceCurrency": "USD",
+     "url": "https://shanegring.com/map",
+     "itemOffered": {
+      "@id": "https://shanegring.com/#map"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "The Site",
+     "priceSpecification": {
+      "@type": "PriceSpecification",
+      "minPrice": "30000",
+      "maxPrice": "75000",
+      "priceCurrency": "USD"
+     },
+     "url": "https://shanegring.com/site",
+     "itemOffered": {
+      "@id": "https://shanegring.com/site#service"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "The Fix",
+     "price": "8000",
+     "priceCurrency": "USD",
+     "url": "https://shanegring.com/fix",
+     "itemOffered": {
+      "@id": "https://shanegring.com/fix#service"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Work with me",
+     "item": "https://shanegring.com/work-with-me"
+    }
+   ]
+  }
+ ]
+}

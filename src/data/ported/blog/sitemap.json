@@ -1,0 +1,56 @@
+{
+ "title": "Sitemap: every page on shanegring.com | Shane Gring",
+ "description": "Every page on shanegring.com in one list — the eight offers, the three ways in, recent work, and every guide.",
+ "canonical": "https://shanegring.com/sitemap",
+ "ogType": "website",
+ "ogTitle": "Sitemap: every page on shanegring.com",
+ "ogDescription": "Every page on shanegring.com in one list — the eight offers, the three ways in, recent work, and every guide.",
+ "twitterCard": "summary_large_image",
+ "twitterTitle": "Sitemap: every page on shanegring.com",
+ "twitterDescription": "Every page on shanegring.com in one list.",
+ "ogImage": "https://shanegring.com/og-social.png",
+ "keywords": null,
+ "noindex": false,
+ "extraHead": [],
+ "jsonLd": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://shanegring.com/sitemap#webpage",
+     "url": "https://shanegring.com/sitemap",
+     "name": "Sitemap: every page on shanegring.com",
+     "description": "Every page on shanegring.com in one list.",
+     "isPartOf": {
+      "@id": "https://shanegring.com/#website"
+     },
+     "about": {
+      "@id": "https://shanegring.com/#person"
+     },
+     "inLanguage": "en-US"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://shanegring.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Sitemap",
+       "item": "https://shanegring.com/sitemap"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scripts": [
+  "\n/* The /work-with-me router. Progressive enhancement: the quiz markup is\n   hidden until this runs, so a reader without JS gets the page exactly as\n   it was — three buckets, the table, and the comparisons below. */\n(function () {\n  var quiz = document.getElementById('quiz');\n  if (!quiz) return;\n  quiz.hidden = false;\n\n  var steps = quiz.querySelectorAll('.quiz-step');\n  var restart = quiz.querySelector('.quiz-restart');\n\n  function show(id) {\n    for (var i = 0; i < steps.length; i++) {\n      steps[i].hidden = steps[i].getAttribute('data-step') !== id;\n    }\n    var now = quiz.querySelector('[data-step=\"' + id + '\"]');\n    if (!now) return;\n    restart.hidden = id === 'q1';\n\n    /* Move focus to the new question so the keyboard and a screen reader\n       follow the same path the mouse does. */\n    /* Questions take focus so the keyboard follows the mouse. Results do\n       not: a heading is not a control, and focusing it drew a ring on tap.\n       The container is aria-live, so the answer is announced instead. */\n    if (!now.classList.contains('quiz-result')) {\n      var h = now.querySelector('h3');\n      if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }\n    }\n\n    if (now.classList.contains('quiz-result') && window.sgTrack) {\n      window.sgTrack('router_result', { recommended: now.querySelector('.quiz-r-name').textContent });\n    }\n  }\n\n  quiz.addEventListener('click', function (e) {\n    var opt = e.target.closest ? e.target.closest('.quiz-opt') : null;\n    if (opt) { show(opt.getAttribute('data-next')); return; }\n    if (e.target.id === 'quiz-restart') show('q1');\n  });\n})();\n"
+ ]
+}

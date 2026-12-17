@@ -20,7 +20,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const DATA = resolve(ROOT, 'blog/_data/posts.json');
+const DATA = resolve(ROOT, 'public/blog/_data/posts.json');
 
 const PUBLICATION_ID = 'pub_032815a3-09de-4fe3-8ddd-29887c80a61d'; // Seeking Certainty
 const API = 'https://api.beehiiv.com/v2';

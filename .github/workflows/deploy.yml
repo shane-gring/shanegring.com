@@ -29,38 +29,30 @@ jobs:
         with:
           node-version: '22'
 
-      # Pages serves HTML fresh but static assets with a four-hour cache, and
-      # ignores Cache-Control set in _headers for them. Stamping a content
-      # hash onto the asset URLs means fresh HTML can never request a stale
-      # stylesheet. Runs here rather than by hand so a CSS edit cannot ship
-      # without it. `continue-on-error` keeps a bad stamp from blocking a
-      # deploy — the site is still correct without it, just cacheable.
-      - name: Version asset URLs
-        continue-on-error: true
-        run: node tools/version-assets.mjs
+      - name: Install
+        run: npm ci
 
-      # Regenerate the Markdown page siblings and the route manifest that the
-      # edge middleware (functions/_middleware.js) reads, so a new or renamed
-      # page can never ship without its .md variant or a manifest entry — which
-      # would soft-404 it or hide it from Accept: text/markdown. Unlike asset
-      # versioning, these are load-bearing, so a failure here must stop the
-      # deploy rather than ship a stale 404 layer.
-      - name: Build Markdown variants
-        run: node tools/build-markdown.mjs
+      # `npm run build` is `astro build`, then tools/version-assets.mjs (stamps a
+      # content hash on the unhashed public/ assets, since Pages caches static
+      # assets for four hours), then tools/build-routes.mjs (regenerates
+      # functions/routes.json from dist/ for the edge middleware; fails in CI
+      # if a built page has no .md twin). All three are load-bearing, so any
+      # failure stops the deploy. The .md twins in public/ are hand-written.
+      - name: Build
+        run: npm run build
 
-      - name: Build route manifest
-        run: node tools/build-routes.mjs
-
-      # Gate the deploy on the middleware and converter unit tests.
+      # Gate the deploy on the middleware and converter unit tests. Runs after
+      # the build because negotiation.test.mjs reads the generated routes.json.
       - name: Test
-        run: node --test tests/*.test.mjs
+        run: npm test
 
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy . --project-name=shanegring-com --branch=main --commit-dirty=true
+          # Run from the repo root so wrangler compiles ./functions alongside dist.
+          command: pages deploy dist --project-name=shanegring-com --branch=main --commit-dirty=true
 
       # Tell Bing which pages just changed, rather than waiting for it to come
       # round again — it last crawled the sitemap three weeks late. Bing feeds

@@ -1,0 +1,104 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "@id": "https://shanegring.com/guides/#page",
+   "name": "Guides",
+   "description": "Plain-English guides on the questions expert-led businesses ask about their websites and operations.",
+   "url": "https://shanegring.com/guides/",
+   "author": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "hasPart": [
+    {
+     "@type": "Article",
+     "headline": "Can AI read your website? How to find out in ten minutes",
+     "url": "https://shanegring.com/guides/can-ai-read-my-website"
+    },
+    {
+     "@type": "Article",
+     "headline": "Why your website isn't bringing in clients (it's rarely the design)",
+     "url": "https://shanegring.com/guides/why-your-website-isnt-bringing-in-clients"
+    },
+    {
+     "@type": "Article",
+     "headline": "Everything in your business still runs through you. Here's how that ends.",
+     "url": "https://shanegring.com/guides/everything-runs-through-you"
+    },
+    {
+     "@type": "Article",
+     "headline": "What is a fractional COO? A plain answer, and how to tell if you need one.",
+     "url": "https://shanegring.com/guides/what-is-a-fractional-coo"
+    },
+    {
+     "@type": "Article",
+     "headline": "Thinking about a website redesign? Read this first.",
+     "url": "https://shanegring.com/guides/redesign-wont-fix-it"
+    },
+    {
+     "@type": "Article",
+     "headline": "Your website was true the day it launched. Then the business moved.",
+     "url": "https://shanegring.com/guides/your-website-was-true-at-launch"
+    },
+    {
+     "@type": "Article",
+     "headline": "Your site needs a content layer, not more blog posts",
+     "url": "https://shanegring.com/guides/build-a-content-layer"
+    },
+    {
+     "@type": "Article",
+     "headline": "One page per service: the simplest fix most expert sites skip",
+     "url": "https://shanegring.com/guides/one-page-per-service"
+    },
+    {
+     "@type": "Article",
+     "headline": "Schema markup for service businesses, in plain English",
+     "url": "https://shanegring.com/guides/schema-for-services"
+    },
+    {
+     "@type": "Article",
+     "headline": "Should you block AI crawlers? What robots.txt and llms.txt actually decide",
+     "url": "https://shanegring.com/guides/should-i-block-ai-crawlers"
+    },
+    {
+     "@type": "Article",
+     "headline": "Declare your AI crawl policy: the exact robots.txt lines",
+     "url": "https://shanegring.com/guides/robots-txt-for-ai-crawlers"
+    },
+    {
+     "@type": "Article",
+     "headline": "The search signals that cost nothing (and most expert sites still miss)",
+     "url": "https://shanegring.com/guides/seo-basics-that-cost-nothing"
+    },
+    {
+     "@type": "Article",
+     "headline": "Your site works in a browser. Machines get a blank page.",
+     "url": "https://shanegring.com/guides/move-content-into-html"
+    },
+    {
+     "@type": "Article",
+     "headline": "Stop Claude in Chrome from driving by screenshots",
+     "url": "https://shanegring.com/guides/claude-in-chrome-stop-screenshots"
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://shanegring.com/guides/"
+    }
+   ]
+  }
+ ]
+}

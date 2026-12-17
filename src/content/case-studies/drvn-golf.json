@@ -1,0 +1,113 @@
+{
+  "slug": "drvn-golf",
+  "client": "DRVN Golf",
+  "eyebrow": "Case study · DRVN Golf",
+  "h1": {
+    "pre": "A founder's method, now taught by ",
+    "u": "20 certified Pros",
+    "post": "."
+  },
+  "sub": "Built the certification, curriculum, partner network and platform behind DRVN's method.",
+  "logo": {
+    "src": "/images/work/drvn-golf/logo.svg",
+    "alt": "DRVN Golf",
+    "filter": "brightness(0)"
+  },
+  "hero": {
+    "src": "/images/work/drvn-golf/hero.webp",
+    "alt": ""
+  },
+  "numbers": [
+    {
+      "value": "20",
+      "label": "founding DRVN Certified Pros"
+    },
+    {
+      "value": "15",
+      "label": "founding partner facilities live"
+    },
+    {
+      "value": "86",
+      "label": "modules across 12 sections"
+    }
+  ],
+  "beforeAfter": {
+    "eyebrow": "The bottleneck",
+    "heading": "The problem wasn't proof. It was scale.",
+    "body": "DRVN works. Hundreds of thousands of golfers have used the app to improve their performance through progressive strength training. But a methodology in one founder's head isn't a business other coaches can build their practice on. Without that, growth meant either more of Michael's time or a diluted brand.",
+    "beforeLabel": "What it ran on",
+    "beforeBody": "A PGA Professional's methodology and an app golfers self-direct. Every prospective Pro had to learn from Michael directly, or from the app, with no way to verify they could deliver the method as designed.",
+    "afterLabel": "What it runs on now",
+    "afterBody": "A 12-section curriculum of 86 modules and 40+ applied videos, on a platform that runs onboarding, course, knowledgebase, reporting, and renewals."
+  },
+  "work": {
+    "eyebrow": "What got built",
+    "heading": "Every layer is a transfer move.",
+    "rows": [
+      {
+        "title": "The curriculum",
+        "body": "12 sections, 86 modules, 40+ applied videos. Body-first and progressive, a decision system rather than a content library."
+      },
+      {
+        "title": "The certification",
+        "body": "DRVN Certified Pro. Competency-based, verified on real golfers, with renewal cycles to keep the credential current."
+      },
+      {
+        "title": "The partner network",
+        "body": "15 founding partner facilities live at launch, with a structure to grow without growing the founder's calendar."
+      },
+      {
+        "title": "The platform",
+        "body": "Onboarding, course delivery, knowledgebase, reporting, and automations, built by one operator with AI."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "src": "/images/work/drvn-golf/slide-1.webp",
+      "url": "drvngolf.com",
+      "label": "Home"
+    },
+    {
+      "src": "/images/work/drvn-golf/slide-2.webp",
+      "url": "drvngolf.com/certification",
+      "label": "Certification"
+    },
+    {
+      "src": "/images/work/drvn-golf/slide-3.webp",
+      "url": "drvngolf.com/assess",
+      "label": "Assess"
+    },
+    {
+      "src": "/images/work/drvn-golf/slide-4.webp",
+      "url": "drvngolf.com/train",
+      "label": "Train"
+    },
+    {
+      "src": "/images/work/drvn-golf/slide-5.webp",
+      "url": "drvngolf.com/methodology",
+      "label": "Methodology"
+    },
+    {
+      "src": "/images/work/drvn-golf/slide-6.webp",
+      "url": "drvngolf.com/golf-pros",
+      "label": "Golf pros"
+    }
+  ],
+  "quote": {
+    "text": "“We had hundreds of thousands of people using our app successfully. But when someone gets certified to represent DRVN, they're not just learning a methodology. They're building their business on our brand. We needed infrastructure that protected both the coach and the golfer, and Shane is the operator who built it.”",
+    "name": "Michael Dennington",
+    "role": "Founder, DRVN, PGA Professional",
+    "placeholder": false
+  },
+  "seo": {
+    "title": "DRVN: Took a coaching method out of one founder's head | Shane Gring",
+    "description": "DRVN had a proven methodology and a PGA Professional founder. Built the certification, curriculum, partner network, and platform that turned it into a business other coaches could run. 20 founding Pros, 15 partner facilities, 86 modules.",
+    "ogTitle": "DRVN: Took a coaching method out of one founder's head",
+    "ogDescription": "A working methodology, a PGA Professional founder, and the certification + curriculum + partner network + platform that turned it into a business other coaches could run."
+  },
+  "list": {
+    "tag": "DRVN Golf",
+    "summary": "Built the certification, curriculum, partner network and platform behind DRVN's method."
+  }
+}

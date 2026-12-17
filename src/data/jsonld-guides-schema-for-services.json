@@ -1,0 +1,82 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://shanegring.com/guides/schema-for-services#article",
+   "headline": "Schema markup for service businesses, in plain English",
+   "description": "What schema markup is, the five types that matter for an expert service business, the myths around it, and how to check your own site in five minutes.",
+   "author": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "publisher": {
+    "@id": "https://shanegring.com/#person"
+   },
+   "datePublished": "2026-07-15",
+   "dateModified": "2026-07-22",
+   "mainEntityOfPage": "https://shanegring.com/guides/schema-for-services",
+   "image": "https://shanegring.com/images/guides/schema-for-services.png"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shanegring.com/guides/schema-for-services#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is schema markup?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A small block of code (usually JSON-LD) that states facts about a page in a vocabulary machines share: this is a business, this is a service, this is the price, these are the FAQs. It's the difference between a machine inferring what you do and being told."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does schema markup improve rankings?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not directly — it isn't a ranking hack. What it does is make your pages eligible for richer results and give search and AI engines confident facts to repeat: your price, your FAQ answers, your service definitions. Accuracy compounds into visibility."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which schema types does a service business need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Five cover most of it: Organization or Person for who you are, Service for each offer, Offer for the price, FAQPage for the questions buyers ask, and Article plus BreadcrumbList on guide content. More than that is usually decoration."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I check my site's schema?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Paste any page into Google's Rich Results Test or validator.schema.org. Both are free and take a minute per page. No detected items means machines are inferring everything about your business."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shanegring.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://shanegring.com/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Schema for service businesses",
+     "item": "https://shanegring.com/guides/schema-for-services"
+    }
+   ]
+  }
+ ]
+}

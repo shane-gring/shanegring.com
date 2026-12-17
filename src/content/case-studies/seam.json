@@ -1,0 +1,108 @@
+{
+  "slug": "seam",
+  "client": "SEAM",
+  "eyebrow": "Case study · SEAM",
+  "h1": {
+    "pre": "From idea-phase nonprofit to a working business in ",
+    "u": "three months",
+    "post": "."
+  },
+  "sub": "Fractional COO engagement. The 330-page standard is now a searchable digital tool.",
+  "logo": {
+    "src": "/images/work/seam/logo.svg",
+    "alt": "SEAM"
+  },
+  "hero": {
+    "src": "/images/work/seam/hero.webp",
+    "alt": ""
+  },
+  "numbers": [
+    {
+      "value": "3",
+      "label": "months from idea-phase nonprofit to working business"
+    },
+    {
+      "value": "330",
+      "label": "pages digitized into a searchable tool"
+    },
+    {
+      "value": "3",
+      "label": "new product tiers"
+    }
+  ],
+  "beforeAfter": {
+    "eyebrow": "The bottleneck",
+    "heading": "The standard was rigorous and stuck.",
+    "body": "A 330-page PDF. Certifications and program adoption were low. Every potential customer had to go through the founder, and every entry point was a full certification.",
+    "beforeLabel": "What it ran on",
+    "beforeBody": "A 330-page PDF, a bootstrapped budget, word-of-mouth and the founder's personal effort. No smaller offer to start with.",
+    "afterLabel": "What it runs on now",
+    "afterBody": "Three new product tiers, a new brand and site, and the full standard as a digital tool the public can search and learn from."
+  },
+  "work": {
+    "eyebrow": "The work",
+    "heading": "What got built in three months.",
+    "rows": [
+      {
+        "title": "Lower-ticket offers",
+        "body": "Activity-level and concept-level certification programs on top of the full standard. Prospects start at a smaller commitment, learn the methodology and graduate into full certification."
+      },
+      {
+        "title": "New brand and site",
+        "body": "The website rebuilt from scratch with AI as the build collaborator. New brand identity, new positioning, and ICP profiles for each buyer segment with their own messaging and outreach assets."
+      },
+      {
+        "title": "The standard, digitized",
+        "body": "The 330-page PDF is now a searchable, navigable digital tool. AI did the scraping, organizing and structuring."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "src": "/images/work/seam/slide-1.webp",
+      "url": "seamcertification.org",
+      "label": "Home"
+    },
+    {
+      "src": "/images/work/seam/slide-2.webp",
+      "url": "standard.seamcertification.org",
+      "label": "The standard"
+    },
+    {
+      "src": "/images/work/seam/slide-3.webp",
+      "url": "seamcertification.org/certification",
+      "label": "Certification"
+    },
+    {
+      "src": "/images/work/seam/slide-4.webp",
+      "url": "seamcertification.org/directory",
+      "label": "Directory"
+    },
+    {
+      "src": "/images/work/seam/slide-5.webp",
+      "url": "standard.seamcertification.org/social-impact",
+      "label": "Social impact"
+    },
+    {
+      "src": "/images/work/seam/slide-6.webp",
+      "url": "seamcertification.org/ap-credential",
+      "label": "AP credential"
+    }
+  ],
+  "quote": {
+    "text": "“I'd been running SEAM as a one-person mission for five years. Shane came in for three months and gave me a business: new offers, a new site, the standard digitized, and the tools to actually reach the people who need this work. I'm still doing the standard. I'm no longer doing it alone.”",
+    "name": "SEAM co-founder",
+    "role": "Name and title pending approval",
+    "placeholder": false
+  },
+  "seo": {
+    "title": "SEAM: A founder's five-year mission, given a business in three months | Shane Gring",
+    "description": "Fractional COO engagement that moved SEAM from idea-phase nonprofit to working business in three months: new lower-ticket offers, rebuilt brand and site, the 330-page social-impact certification standard digitized into a searchable tool.",
+    "ogTitle": "SEAM: A founder's five-year mission, given a business in three months",
+    "ogDescription": "A first-of-its-kind, GRESB-recognized social-impact certification stuck in a 330-page PDF and a founder's calendar. Three-month fractional COO engagement to turn it into a working business with new offers, new site, and the standard digitized."
+  },
+  "list": {
+    "tag": "SEAM",
+    "summary": "Fractional COO engagement. The 330-page standard is now a searchable digital tool."
+  }
+}

@@ -1,0 +1,18 @@
+---
+// Renders one case-study content entry. Used by src/pages/work/[slug].astro.
+import type { CollectionEntry } from 'astro:content';
+import CaseStudyHero from './case-study/CaseStudyHero.astro';
+import KeyNumbers from './case-study/KeyNumbers.astro';
+import BeforeAfter from './case-study/BeforeAfter.astro';
+import WorkRows from './case-study/WorkRows.astro';
+import Slideshow from './case-study/Slideshow.astro';
+import Quote from './case-study/Quote.astro';
+interface Props { study: CollectionEntry<'case-studies'>['data']; }
+const { study: s } = Astro.props;
+---
+<CaseStudyHero eyebrow={s.eyebrow} h1={s.h1} sub={s.sub} logo={s.logo} hero={s.hero} />
+<KeyNumbers numbers={s.numbers} />
+<BeforeAfter {...s.beforeAfter} />
+<WorkRows {...s.work} />
+<Slideshow slides={s.slides} />
+<Quote {...s.quote} />

@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../components/ported/products/handled/base.css';
+import '../components/ported/products/handled/intake.css';
+---
+<BaseLayout
+  title="Your Handled intake | Shane Gring"
+  description="Everything Shane needs to build your page. Saves as you go."
+  canonical="https://shanegring.com/handled-intake"
+  canvas="approach"
+  ogTitle={"Your Handled intake"}
+  ogDescription={"Everything Shane needs to build your page. About fifteen minutes, and it saves as you go — leave and come back whenever."}
+  twitterDescription={"Everything Shane needs to build your page. About fifteen minutes, and it saves as you go."}
+  ogImage={"https://shanegring.com/og-social.png"}
+  robots="noindex, nofollow"
+>
+  <Fragment slot="head">
+    <meta name="referrer" content="same-origin">
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:image:alt" content="Shane Gring" />
+  </Fragment>
+  <div class="hdl hi-body">
+<div class="lg-main">
+  
+  <div id="hi-app" class="hi-app" data-state="loading">
+    <section class="om-hero">
+      <div class="container">
+        <p class="hi-boot">Opening your intake…</p>
+      </div>
+    </section>
+  </div>
+
+  <noscript>
+    <section class="om-hero">
+      <div class="container">
+        <span class="section-eyebrow">Handled</span>
+        <h1 class="cs-hook">This form needs JavaScript.</h1>
+        <p class="om-lede">
+          It saves every answer as you type so you can leave and come back,
+          and that needs scripting switched on. Turn it on and reload, or
+          email <a href="mailto:shane@shanegring.com">shane@shanegring.com</a>
+          and we'll do this over email instead.
+        </p>
+      </div>
+    </section>
+  </noscript>
+</div>
+
+<script is:inline type="module" src="/assets/handled/app.js?v=83a1c565"></script>
+  </div>
+</BaseLayout>
