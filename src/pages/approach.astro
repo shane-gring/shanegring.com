@@ -1,88 +1,175 @@
 ---
+// Approach (Paper A2 — "neither of us knows yet").
 import BaseLayout from '../layouts/BaseLayout.astro';
-import H1 from '../components/H1.astro';
-import Eyebrow from '../components/Eyebrow.astro';
 import Section from '../components/Section.astro';
-import TwoCol from '../components/TwoCol.astro';
-import Card from '../components/Card.astro';
+import SkyClouds from '../components/SkyClouds.astro';
 import ld from '../data/jsonld-approach.json';
 
+const clouds = [
+  { shape: 'a', x: 5, y: 40, s: 1, dur: 110, dl: -34, m: true },
+  { shape: 'b', x: 85, y: 70, s: 1, dur: 75, dl: -52, m: true },
+  { shape: 'b', x: 14, y: 270, s: 1, dur: 88, dl: -40 },
+  { shape: 'a', x: 80, y: 300, s: 1, dur: 95, dl: -8 },
+  { shape: 'b', x: 44, y: 18, s: 0.7, dur: 130, dl: -70 },
+  { shape: 'a', x: 30, y: 440, s: 0.8, dur: 120, dl: -20 },
+] as const;
 const steps = [
-  ['01', 'Map what you run on', 'Every system, file and habit, including the ones nobody wrote down.'],
-  ['02', 'Ask the right questions', 'They surface what will break in the move before it breaks.'],
-  ['03', 'Make the call', "Weigh the options on their merits and decide, so the work doesn't stall."],
-  ['04', 'Build it and move it', 'Your site, your internal tools and the data between them.'],
-  ['05', 'Hand it over', 'Your team runs it from here, and I step out.'],
+  ['Map what you run on', 'Every system, file and habit, including the ones nobody wrote down.'],
+  ['Ask the right questions', 'They surface what will break in the move before it breaks.'],
+  ['Make the call', "Weigh the options on their merits and decide, so the work doesn't stall."],
+  ['Build it and move it', 'Your site, your internal tools and the data between them.'],
+  ['Hand it over', 'Your team runs it from here, and I step out.'],
 ];
-const principles = [
-  ['From your operating logic, not a theme', 'The site holds the real thing, so it stays true as the business moves.'],
-  ['Found by machines because the substance is there', 'Search and AI engines quote you because the content is real and structured.'],
-  ['A surface you build on', 'Componentized enough to spin up pages and variations fast.'],
-  ['Yours to run', 'I move the operating layer out of a few heads and hand it to your team.'],
+const audience = [
+  ['Founders', 'whose business has outgrown the tools they set up themselves, and who are still the ones holding it together.'],
+  ['Business leaders', 'running a team inside a company whose systems were built for a smaller version of it.'],
+  ['Groups', ', like boards, associations and partnerships, that have to agree on a direction before anyone builds anything.'],
+];
+// Portraits are AI-drawn in the style of Shane's avatar (Paper, A2). Logo w/h are display px.
+const people = [
+  { photo: 'kristina-krissakova', name: 'Kristina Krissakova', role: 'VP of Marketing, Citadel EHS',
+    logo: '/images/home/logos/citadel-ehs.png', alt: 'Citadel EHS', w: 128, h: 17,
+    quote: 'Thank you for helping me bring the design to life, building everything behind it, and still being there as we keep making the site better. I’m really proud of what we built together.' },
+  { photo: 'lindsay-jacobs', name: 'Lindsay Jacobs', role: 'CMO, International WELL Building Institute',
+    logo: '/images/home/logos/well.svg', alt: 'WELL', w: 56, h: 14,
+    quote: 'He’d sit in a strategy session and see the org chart we’d need three years out, then walk into the next meeting and ship the thing we needed Friday.' },
+  { photo: 'prateek-khanna', name: 'Prateek Khanna', role: 'COO, International WELL Building Institute',
+    logo: '/images/home/logos/well.svg', alt: 'WELL', w: 56, h: 14,
+    quote: 'You can hire strategy. You can hire execution. Shane is the rare person who holds both at the same time.' },
+  { photo: 'hewitt-tomlin', name: 'Hewitt Tomlin', role: 'CEO, TeamBuildr',
+    logo: '/images/home/logos/teambuildr.svg', alt: 'TeamBuildr', w: 112, h: 18,
+    quote: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.' },
+  { photo: 'jennifer-easton', name: 'Jennifer Easton', role: 'U.S. Green Building Council',
+    logo: '/images/home/logos/usgbc.png', alt: 'U.S. Green Building Council', w: 30, h: 30,
+    quote: 'Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.' },
+  { photo: 'jacques-vandescure', name: 'Jacques Vandescure', role: 'Founder, Wingspan',
+    logo: '/images/home/logos/wingspan.png', alt: 'Wingspan', w: 120, h: 12,
+    quote: 'Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.' },
+];
+const outcomes = [
+  ['A clear direction', 'What we chose, what we ruled out and why, written down.'],
+  ['The first pieces built', 'I build what we decide, with specialists where a piece needs one.'],
+  ['Your team running it', 'The work moves out of a few heads and into systems your team owns.'],
+  ['The next calls, ranked', 'A short list of what to decide after I step back, in order.'],
 ];
 ---
 <BaseLayout
-  title="My approach: A website you run the business from | Shane Gring"
-  description="Most companies build a website to be looked at. I build it to be run from: the place the business actually runs, where the operating layer becomes public and proves it left people's heads."
+  title="My approach: We figure out the answer together | Shane Gring"
+  description="A partner for founders, business leaders and groups working out their digital strategy for the next stage of growth. Over three or four months we make the big calls together, then I help you build it."
   canonical="https://shanegring.com/approach"
-  canvas="approach"
-  ogTitle="My approach: A website you run the business from"
-  twitterDescription="Most companies build a website to be looked at. I build it to be run from: the place the business actually runs from."
+  canvas="sky"
+  ogTitle="I don't know the answer yet. Neither do you."
+  twitterDescription="A partner for founders, business leaders and groups working out their digital strategy for the next stage of growth."
   ogImage="https://shanegring.com/images/approach-station.png"
   jsonLd={ld}
 >
-  <Section class="hero">
-    <div class="hero__stack">
-      <Eyebrow>My approach</Eyebrow>
-      <H1 pre="Every project is the " u="same" post=" move." />
-      <p class="lede hero__lede">Your business runs on a website, a CRM, a stack of spreadsheets, a report someone builds by hand. At some point it stops keeping up. I move it onto a system that fits and set your team up to run it.</p>
+  <section class="sky-hero">
+    <SkyClouds clouds={[...clouds]} />
+    <div class="wrap sky-hero__col">
+      <p class="eyebrow">My approach</p>
+      <h1 class="h1 sky-hero__h1">I don't know the answer <u class="hero-u">yet</u>.<br />Neither do you.</h1>
+      <p class="lede sky-hero__lede">I'm a partner for founders, business leaders and groups working out their digital strategy for the next stage of growth. We figure out the answer together, then I help you build it.</p>
     </div>
-  </Section>
+  </section>
 
   <Section>
     <div class="stack" style="gap:64px">
-      <TwoCol wide eyebrow="How I work" title="I won't walk in with the answer.">
-        <p class="body-xl">Sometimes there isn't a clean one, and you don't know it yet either. I bring the reps to ask the right questions and the technical depth to make the call, so you get there sooner and spend less.</p>
-      </TwoCol>
+      <div class="ap-split ap-split--wide">
+        <div class="ap-split__head">
+          <p class="eyebrow">What I bring</p>
+          <h2 class="h2">What I do have is the experience to get you through the big decisions.</h2>
+        </div>
+        <p class="body-xl ap-split__body" style="color:#404040">Fifteen years building the systems under growing businesses, the technical depth to build what we decide, and a Swiss Army knife approach: strategy in the morning, a data migration in the afternoon. Over three or four months we make the big calls together.</p>
+      </div>
       <ol class="step-grid" style="list-style:none;margin:0;padding:0">
-        {steps.map(([n, t, b]) => (
-          <li class="step"><p class="step__n">{n}</p><h3 class="step__title">{t}</h3><p class="body-sm">{b}</p></li>
+        {steps.map(([t, b], i) => (
+          <li class="step">
+            <img class="step__icon" src={`/images/site/step-${i + 1}.webp`} alt="" width="44" height="44" loading="lazy" />
+            <p class="step__n">0{i + 1}</p>
+            <h3 class="step__title">{t}</h3>
+            <p class="body-sm" style="color:#404040">{b}</p>
+          </li>
         ))}
       </ol>
-      <dl class="terms" style="margin:0">
-        <div><dt>Length</dt><dd>Three to six months</dd></div>
-        <div><dt>Who does the work</dt><dd>Me, with specialists where a piece needs one</dd></div>
-        <div><dt>Scope and price</dt><dd>Set together on the first call</dd></div>
-      </dl>
     </div>
   </Section>
 
-  <Section>
-    <div class="stack" style="gap:72px">
-      <TwoCol eyebrow="Looked at vs. run from" title="Most companies build a website to be looked at. I build it to be run from.">
-        <p class="body-lg">A brochure points at the business from the outside. Then the business keeps moving and the site doesn't. Inside a year it describes a company that no longer exists.</p>
-        <p class="body-lg" style="margin-top:20px">When the site holds the real thing, sales points to it, new hires onboard off it, and the team aligns to one version instead of seven.</p>
-      </TwoCol>
-      <div class="ba-cards">
-        <Card class="ba-card"><Eyebrow>Before</Eyebrow><p class="ba-card__t">Looked at</p><p class="body-lg">The site sits off to the side. The work is scattered.</p></Card>
-        <Card class="ba-card"><Eyebrow>After</Eyebrow><p class="ba-card__t">Run from</p><p class="body-lg">The website is at the center and everything runs from it.</p></Card>
+  <Section tight="top">
+    <div class="stack" style="gap:clamp(72px, 9vw, 120px)">
+      <div class="ap-split">
+        <div class="ap-split__head">
+          <p class="eyebrow">Who it's for</p>
+          <h2 class="h2">Whoever has to make the call on what comes next.</h2>
+        </div>
+        <div class="ap-split__body ap-who">
+          {audience.map(([who, rest]) => <p class="body-lg"><b>{who}</b>{rest.startsWith(',') ? '' : ' '}{rest}</p>)}
+        </div>
+      </div>
+      <div class="stack" style="gap:32px">
+        <h2 class="eyebrow">People I've worked with</h2>
+        <ul class="people">
+          {people.map((p) => (
+            <li class="person">
+              <img class="person__photo" src={`/images/people/${p.photo}.webp`} alt={`Illustrated portrait of ${p.name}`} width="760" height="760" loading="lazy" />
+              <span class="person__logo"><img src={p.logo} alt={p.alt} width={p.w} height={p.h} style={`width:${p.w}px;height:${p.h}px`} loading="lazy" /></span>
+              <blockquote class="person__quote">“{p.quote}”</blockquote>
+              <p class="person__who"><b>{p.name}</b><br />{p.role}</p>
+            </li>
+          ))}
+        </ul>
       </div>
     </div>
   </Section>
 
-  <Section>
-    <TwoCol eyebrow="How I'd approach it" title="Software automates the jobs. I'd start underneath them." flush>
-      {principles.map(([t, b]) => (
-        <div class="principle"><h3 class="item-title">{t}</h3><p class="body-md">{b}</p></div>
-      ))}
-    </TwoCol>
-  </Section>
+  <section class="section dusk on-dark">
+    <div class="wrap">
+      <div class="ap-split">
+        <div class="ap-split__head">
+          <p class="eyebrow">Where we end up</p>
+          <h2 class="h2">Decisions you can defend, and the systems to run them.</h2>
+        </div>
+        <ul class="ap-split__body ap-ends">
+          {outcomes.map(([t, b]) => <li><h3>{t}</h3><p>{b}</p></li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
 </BaseLayout>
 
 <style>
-  .ba-cards { display: flex; gap: 56px; padding-right: 8px; }
-  :global(.ba-card) { flex: 1 1 0; display: flex; flex-direction: column; gap: 14px; }
-  .ba-card__t { margin: 0; font-size: 32px; line-height: 38px; font-weight: 600; letter-spacing: -.025em; color: var(--color-ink); }
-  .principle { display: flex; flex-direction: column; gap: 6px; padding-block: 26px; }
-  @media (max-width: 1023px) { .ba-cards { flex-direction: column; gap: 20px; padding-right: 0; } }
+  .sky-hero { position: relative; padding-block: clamp(48px, 8vw, 120px) clamp(24px, 5vw, 72px); overflow: clip; }
+  .sky-hero__col { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px; }
+  .sky-hero__h1 { max-width: 1100px; font-size: clamp(36px, 4.6vw, 64px); line-height: 1.1; }
+  .sky-hero__lede { max-width: 680px; }
+
+  /* Heading left, body right (A2 uses a 420px head for "What I bring", 360px elsewhere). */
+  .ap-split { display: flex; gap: 80px; }
+  .ap-split__head { flex: 0 0 360px; display: flex; flex-direction: column; gap: 16px; }
+  .ap-split--wide { gap: 120px; }
+  .ap-split--wide .ap-split__head { flex-basis: 420px; }
+  .ap-split__body { flex: 1 1 0; min-width: 0; margin: 0; padding-top: 34px; }
+  .ap-who { display: flex; flex-direction: column; gap: 20px; }
+  .ap-who p { color: #404040; }
+  .ap-who b { font-weight: 600; color: var(--color-ink); }
+
+  .people { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 72px 40px; }
+  .person { display: flex; flex-direction: column; gap: 20px; }
+  .person__photo { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 14px; }
+  .person__logo { display: flex; align-items: center; height: 30px; }
+  .person__quote { margin: 0; font-size: 19px; line-height: 28px; font-weight: 500; letter-spacing: -.01em; color: var(--color-ink); }
+  .person__who { margin: 0; font-size: 14px; line-height: 20px; color: #555; }
+  .person__who b { font-weight: 600; color: var(--color-ink); }
+
+  .ap-ends { list-style: none; display: flex; flex-direction: column; padding-top: 8px; }
+  .ap-ends li { display: flex; flex-direction: column; gap: 6px; padding-block: 26px; }
+  .ap-ends h3 { margin: 0; font-size: 20px; line-height: 30px; font-weight: 600; letter-spacing: -.025em; color: #fff; }
+  .ap-ends p { margin: 0; font-size: 18px; line-height: 28px; color: rgba(255,255,255,.78); }
+
+  @media (max-width: 1023px) {
+    .ap-split, .ap-split--wide { flex-direction: column; gap: 20px; }
+    .ap-split__head, .ap-split--wide .ap-split__head { flex-basis: auto; }
+    .ap-split__body { padding-top: 0; }
+    .people { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px 28px; }
+  }
+  @media (max-width: 599px) { .people { grid-template-columns: minmax(0, 1fr); } }
 </style>

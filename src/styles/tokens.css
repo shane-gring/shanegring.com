@@ -43,6 +43,8 @@
   --canvas-work: linear-gradient(to bottom, #d9e7f2 0, #eaf1f7 5.44%, #f8fafc 11.54%, #fffbf6 18.39%, #fdf3e9 25.17%, #faeadd 31.94%, #f6e2d6 38.05%, #efdbd3 42.81%, #e5d7d4 55.17%, #d6d2d6 62.1%, #c4c5ce 66.42%, #98a2b5 71.78%, #6c7a92 77.14%, #4a5a73 83.54%, #33435b 91.06%, #1d2c41 100%);
   --canvas-about: linear-gradient(to bottom, #d9e7f2 0, #eaf1f7 7.07%, #f8fafc 14.14%, #fffbf6 24.03%, #fdf3e9 33.92%, #faeadd 42.42%, #f6e2d6 70.71%, #e5d7d4 73.11%, #c4c5ce 78.62%, #98a2b5 82.07%, #6c7a92 85.52%, #4a5a73 89.98%, #33435b 94.82%, #1d2c41 100%);
   --canvas-contact: linear-gradient(to bottom, #d9e7f2 0, #eaf1f7 4.62%, #f8fafc 9.24%, #fffbf6 15.7%, #fdf3e9 22.17%, #faeadd 27.64%, #f6e2d6 46.11%, #e5d7d4 53.81%, #c4c5ce 59.97%, #98a2b5 65.36%, #6c7a92 70.75%, #4a5a73 78.44%, #33435b 88.45%, #1d2c41 100%);
+  /* Sky: light only. Pages that use it end in a .dusk section that carries its own ramp to night. */
+  --canvas-sky: linear-gradient(to bottom, #d9e7f2 0, #eaf1f7 7%, #f8fafc 16%, #fffbf6 27%, #fdf3e9 42%, #faeadd 58%, #f6e2d6 76%, #efdbd3 100%);
   /* Case studies: white hero zone, then percentages */
   --canvas-case: linear-gradient(to bottom, #fff 0, #fff 750px, #fffbf6 27.48%, #fdf3e9 38.91%, #faeadd 50.45%, #f6e2d6 60.89%, #efdbd3 69.06%, #e5d7d4 75.7%, #d6d2d6 79.5%, #c4c5ce 81.83%, #98a2b5 84.71%, #6c7a92 87.62%, #4a5a73 91.08%, #33435b 95.13%, #1d2c41 100%);
 }

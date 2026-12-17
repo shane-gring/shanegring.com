@@ -1,0 +1,19 @@
+---
+// Drifting pixel clouds for a hero sky. Place inside a position:relative, overflow:clip hero.
+// x = left edge in vw (also feeds the drift animation's --x), y = top in px, s = scale,
+// shape a = big 160x48, b = small 96x40, m = also shown on phones.
+export interface Cloud { shape: 'a' | 'b'; x: number; y: number; s: number; dur: number; dl: number; m?: boolean }
+interface Props { clouds: Cloud[] }
+const { clouds } = Astro.props;
+---
+{clouds.map((c) => (
+  c.shape === 'a'
+    ? <svg class:list={['cloud', c.m && 'cloud--m']} style={`left:${c.x}vw;top:${c.y}px;--x:${c.x}vw;--dur:${c.dur}s;--dl:${c.dl}s`} viewBox="0 0 160 48" width={Math.round(160 * c.s)} height={Math.round(48 * c.s)} shape-rendering="crispEdges" aria-hidden="true"><rect x="48" y="0" width="40" height="8" fill="#F6F9FC"/><rect x="104" y="8" width="24" height="8" fill="#F4F8FB"/><rect x="32" y="8" width="72" height="8" fill="#EAF1F7"/><rect x="16" y="16" width="128" height="8" fill="#E6EEF5"/><rect x="0" y="24" width="160" height="8" fill="#E2EBF3"/><rect x="8" y="32" width="144" height="8" fill="#D7E2EC"/><rect x="32" y="40" width="96" height="8" fill="#CFDCE7"/></svg>
+    : <svg class:list={['cloud', c.m && 'cloud--m']} style={`left:${c.x}vw;top:${c.y}px;--x:${c.x}vw;--dur:${c.dur}s;--dl:${c.dl}s`} viewBox="0 0 96 40" width={Math.round(96 * c.s)} height={Math.round(40 * c.s)} shape-rendering="crispEdges" aria-hidden="true"><rect x="32" y="0" width="24" height="8" fill="#F6F9FC"/><rect x="16" y="8" width="56" height="8" fill="#EAF1F7"/><rect x="64" y="8" width="16" height="8" fill="#F4F8FB"/><rect x="8" y="16" width="80" height="8" fill="#E6EEF5"/><rect x="0" y="24" width="96" height="8" fill="#E2EBF3"/><rect x="16" y="32" width="64" height="8" fill="#D7E2EC"/></svg>
+))}
+
+<style>
+  .cloud { position: absolute; z-index: 0; display: none; pointer-events: none; }
+  @media (min-width: 1024px) { .cloud { display: block; } }
+  @media (max-width: 1023px) { .cloud--m { display: block; scale: .6; transform-origin: 0 0; } }
+</style>

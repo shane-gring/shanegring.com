@@ -67,7 +67,7 @@ html.mo .offer-mark { animation: mo-bob 3.6s steps(1, end) infinite; }
 @keyframes mo-bob { 0%, 50% { translate: 0 0; } 50.01%, 100% { translate: 0 -2px; } }
 
 /* ---------- drifting clouds (home hero, /handled sky) ---------- */
-html.mo .home-hero .cloud { animation: mo-drift-vw var(--dur, 100s) steps(220, end) var(--dl, 0s) infinite; }
+html.mo .home-hero .cloud, html.mo .sky-hero .cloud { animation: mo-drift-vw var(--dur, 100s) steps(220, end) var(--dl, 0s) infinite; }
 html.mo .cloud--a { --dur: 110s; --dl: -34s; --x: 4.17vw; }
 html.mo .cloud--b { --dur: 75s;  --dl: -52s; --x: 52.8vw; }
 html.mo .cloud--c { --dur: 95s;  --dl: -8s;  --x: 86.8vw; }
