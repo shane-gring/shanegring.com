@@ -65,7 +65,7 @@ const cases = defineCollection({
     hero: img,
     h1: z.object({ pre: z.string(), u: text, post: z.string() }),
     sub: text,
-    facts: z.array(z.object({ label: text, value: text, logo: img.extend({ w: z.number(), h: z.number() }).optional() })).length(4),
+    facts: z.array(z.object({ label: text, value: text, logo: img.extend({ w: z.number(), h: z.number() }).optional() })).min(3).max(4),
     before: z.object({ heading: text, items: z.array(z.object({ title: text, body: text })).min(2).max(4) }),
     decisions: z.object({ heading: text, items: z.array(z.object({ title: text, weighed: text, body: text })).min(2).max(4) }),
     system: z.object({ heading: text, nodes: z.array(z.object({ kicker: text, title: text, body: text })).min(2).max(5) }),
@@ -83,7 +83,7 @@ const cases = defineCollection({
       source: text,
     }),
     quote: z.object({ text: text, name: text, role: text, photo: z.string().optional() }).optional(),
-    status: text,
+    status: text.optional(),
     next: z.object({ label: text, text: text, href: text }),
   }),
 });

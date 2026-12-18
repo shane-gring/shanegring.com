@@ -6,7 +6,7 @@ Case study · TeamBuildr
 
 TeamBuildr makes strength and conditioning software. Its resources were split between a HubSpot grid, a separate blog and a support site, and most had no page of their own. We built Locker Room, one open library, and Excel Training Designs, a template site that brings in leads every day.
 
-**Since:** May 2026 · **What I built:** Locker Room, Excel Training Designs, design system · **Moved:** 824 posts, 244 help articles, 23 courses · **Status:** Paused, December 2026
+**Since:** May 2026 · **What I built:** Locker Room, Excel Training Designs, design system · **Moved:** 824 posts, 244 help articles, 23 courses
 
 ## Where they were
 
@@ -45,10 +45,6 @@ Template downloads from Excel Training Designs, by month, July to November 2026:
 - **11 → 183** Locker Room pages in Google's index, October 21 to November 10, 2026.
 - **~15 a day** Leads from template downloads, steady from July through November.
 
-Sources: Google Search Console page indexing for lockerroom.teambuildr.com; Google Analytics 4 lead events for exceltrainingdesigns.com. Locker Room traffic and sign-ups weren't measured before the pause.
+Sources: Google Search Console page indexing for lockerroom.teambuildr.com; Google Analytics 4 lead events for exceltrainingdesigns.com. Locker Room traffic and sign-ups weren't measured.
 
-## Where it is now
-
-Paused in December 2026. Locker Room and Excel Training Designs are live, and TeamBuildr's own team runs them.
-
-[Book a 30-minute call](https://cal.com/shane-gring/30min) · [Dream Rentals: one source of truth behind three sites and 78 homes](https://shanegring.com/work/dream-rentals)
+[Book a 30-minute call](https://cal.com/shane-gring/30min) · [Wingspan: a scout's notebook, turned into a database coaches can search](https://shanegring.com/work/wingspan)

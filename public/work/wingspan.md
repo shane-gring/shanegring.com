@@ -51,4 +51,4 @@ Database counts December 16, 2026; intake rate from a November 28, 2026 usage au
 
 Active and shipping daily. The coach portal and the player claim flow are live. The first coach pilots start once written guardian consent is in place.
 
-[Book a 30-minute call](https://cal.com/shane-gring/30min) · [BFS: one clean feed, one store, one magazine library](https://shanegring.com/work/bfs)
+[Book a 30-minute call](https://cal.com/shane-gring/30min) · [WELL: 300,000 people apply the WELL standard on their own](https://shanegring.com/work/iwbi)

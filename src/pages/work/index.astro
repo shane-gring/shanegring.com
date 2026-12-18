@@ -46,6 +46,7 @@ const cards: Card[] = [
   { slug: 'codegreen', logo: L + 'codegreen.png', alt: 'CodeGreen', w: 150, h: 32,
     head: 'Every service, sorted by where the building is in its life.', stat: [['716', ' search clicks in October 2026']] },
 ];
+const shownCards = cards.filter((c) => (workOrder as readonly string[]).includes(c.slug));
 const hero = (slug: string) => studies.find((s) => s.slug === slug)!.hero;
 const clouds = [
   { shape: 'a', x: 5, y: 40, s: 1, dur: 110, dl: -34, m: true },
@@ -56,12 +57,12 @@ const clouds = [
 ---
 <BaseLayout
   title="Work: Different businesses, different answers | Shane Gring"
-  description="Eleven engagements, from a global building standard to a player-scouting service: TeamBuildr, the International WELL Building Institute, Citadel EHS, SEAM, DRVN Golf, Wingspan, Bigger Faster Stronger, Pinchin, CodeGreen and Dream Rentals."
+  description="Case studies from a global building standard to a player-scouting service: Citadel EHS, the International WELL Building Institute, TeamBuildr and Wingspan."
   canonical="https://shanegring.com/work/"
   canvas="sky"
   ogTitle="Different businesses. Different answers."
-  ogDescription="Eleven engagements. None of them started with the answer. Each one ended with a system the team runs."
-  twitterDescription="Eleven engagements. None of them started with the answer. Each one ended with a system the team runs."
+  ogDescription="From a global building standard to a player-scouting service. None of them started with the answer. Each one ended with a system the team runs."
+  twitterDescription="From a global building standard to a player-scouting service. None of them started with the answer. Each one ended with a system the team runs."
   jsonLd={jsonLd}
 >
   <section class="sky-hero">
@@ -69,7 +70,7 @@ const clouds = [
     <div class="wrap sky-hero__col">
       <p class="eyebrow">Work</p>
       <h1 class="h1 sky-hero__h1">Different businesses. Different <u class="hero-u">answers</u>.</h1>
-      <p class="lede sky-hero__lede">Eleven engagements, from a global building standard to a player-scouting service. None of them started with the answer. Each one ended with a system the team runs.</p>
+      <p class="lede sky-hero__lede">From a global building standard to a player-scouting service. None of them started with the answer. Each one ended with a system the team runs.</p>
     </div>
   </section>
 
@@ -84,8 +85,8 @@ const clouds = [
         </span>
       </a>
 
-      <ul class="wk-grid">
-        {cards.map((c) => (
+      <ul class:list={['wk-grid', shownCards.length === 3 && 'wk-grid--3']}>
+        {shownCards.map((c) => (
           <li>
             <a class="wk-card" href={`/work/${c.slug}`}>
               <img class="wk-card__img" src={hero(c.slug).src} alt={hero(c.slug).alt} width="580" height="326" loading="lazy" />
@@ -144,5 +145,6 @@ const clouds = [
     .wk-feat { flex-direction: column; align-items: stretch; gap: 20px; }
     .wk-feat__img { flex-basis: auto; width: 100%; }
   }
+  @media (min-width: 1000px) { .wk-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 72px 32px; } }
   @media (max-width: 719px) { .wk-grid { grid-template-columns: minmax(0, 1fr); gap: 56px; } }
 </style>

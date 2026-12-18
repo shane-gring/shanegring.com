@@ -122,10 +122,12 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
           </div>
         </figure>
       )}
-      <div class:list={['cs-status', !c.quote && 'cs-status--wide']}>
-        <p class="eyebrow">Where it is now</p>
-        <p>{c.status}</p>
-      </div>
+      {c.status && (
+        <div class:list={['cs-status', !c.quote && 'cs-status--wide']}>
+          <p class="eyebrow">Where it is now</p>
+          <p>{c.status}</p>
+        </div>
+      )}
     </div>
   </section>
 

@@ -55,4 +55,4 @@ Sources: Google Search Console weekly site totals; Google Analytics 4 form event
 
 Citadel's team runs the site day to day. I ship improvements each month and send a search report. In December 2026 the services section was rebuilt with 21 new pages, and the site won a 2026 SMPS/LA Marketing Communications Award.
 
-[Book a 30-minute call](https://cal.com/shane-gring/30min) · [Citadel EHS ops platform: site visit to signed report, in one system](https://shanegring.com/work/citadel-ops)
+[Book a 30-minute call](https://cal.com/shane-gring/30min) · [TeamBuildr: every coaching resource in one library Google can find](https://shanegring.com/work/teambuildr)

@@ -33,10 +33,6 @@
     {
       "label": "Moved",
       "value": "824 posts, 244 help articles, 23 courses"
-    },
-    {
-      "label": "Status",
-      "value": "Paused, December 2026"
     }
   ],
   "before": {
@@ -155,12 +151,11 @@
         "label": "Leads from template downloads, steady from July through November."
       }
     ],
-    "source": "Sources: Google Search Console page indexing for lockerroom.teambuildr.com; Google Analytics 4 lead events for exceltrainingdesigns.com. Locker Room traffic and sign-ups weren't measured before the pause."
+    "source": "Sources: Google Search Console page indexing for lockerroom.teambuildr.com; Google Analytics 4 lead events for exceltrainingdesigns.com. Locker Room traffic and sign-ups weren't measured."
   },
-  "status": "Paused in December 2026. Locker Room and Excel Training Designs are live, and TeamBuildr's own team runs them.",
   "next": {
     "label": "Next case study",
-    "text": "Dream Rentals: one source of truth behind three sites and 78 homes →",
-    "href": "/work/dream-rentals"
+    "text": "Wingspan: a scout's notebook, turned into a database coaches can search →",
+    "href": "/work/wingspan"
   }
 }

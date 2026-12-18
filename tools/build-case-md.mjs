@@ -29,7 +29,7 @@ for (const f of readdirSync(dir).filter((n) => n.endsWith('.json'))) {
   for (const s of c.results.stats) L.push(`- **${s.value}** ${s.label}`);
   L.push('', c.results.source, '');
   if (c.quote) L.push(`> “${c.quote.text}”`, '>', `> ${c.quote.name}, ${c.quote.role}`, '');
-  L.push('## Where it is now', '', c.status, '');
+  if (c.status) L.push('## Where it is now', '', c.status, '');
   L.push(`[Book a 30-minute call](https://cal.com/shane-gring/30min) · [${c.next.text.replace(/\s*→$/, '')}](${site}${c.next.href})`, '');
   writeFileSync(join('public/work', `${c.slug}.md`), L.join('\n'));
 }

@@ -19,9 +19,6 @@ const proof = [
   { slug: 'teambuildr', logo: 'teambuildr.svg', alt: 'TeamBuildr', w: 217, h: 35, em: 1.33, va: -0.33,
     problem: 'had outgrown the off-the-shelf tools its sites ran on.',
     result: ['Now it owns them, and its template site brings in ', 'about 15 leads a day', '.'] },
-  { slug: 'dream-rentals', logo: 'dream-rentals.svg', alt: 'Dream Rentals', w: 372, h: 80, em: 1.33, va: -0.33,
-    problem: 'had listings that contradicted each other across 101 homes.',
-    result: ['Now three sites read from one source, and the mobile speed score went from ', '42 to 97', '.'] },
   { slug: 'wingspan', logo: 'wingspan.png', alt: 'Wingspan', w: 479, h: 48, em: 0.67, va: 0,
     problem: 'turned game notes into player reports by hand.',
     result: ['Now AI drafts the player cards, and ', '856 players', ' sit in one searchable database.'] },
@@ -142,6 +139,18 @@ const steps = [
     </div>
   </Section>
 
+  <section class="handled-row" aria-labelledby="handled-row-title">
+    <img class="handled-row__bg" src="/images/handled-hero.png" alt="" width="1680" height="720" loading="lazy" />
+    <div class="wrap handled-row__wrap">
+      <div class="card card--raised handled-row__card">
+        <Eyebrow>Handled · Small business websites</Eyebrow>
+        <h2 id="handled-row-title" class="h2 h2--bold handled-row__title">A website you help build. One step a week.</h2>
+        <p class="body-lg handled-row__body">Each week for 12 weeks I send one step of about 15 minutes: a choice, a few questions, or a draft to approve. You decide, I build. $1,500, hosting included.</p>
+        <a class="btn btn--lg handled-row__btn" href="/handled" data-offer="handled">See how Handled works →</a>
+      </div>
+    </div>
+  </section>
+
   <Section dark>
     <TwoCol wide eyebrow="About" title="Same job, at bigger and bigger scale." bold>
       <p class="body-lg" style="color:rgba(255,255,255,.82)">I started in AmeriCorps at a Habitat for Humanity site in Colorado, building the systems that turn good intentions into finished houses. Then fifteen years of the same job at bigger scale: USGBC, IWBI, and the founder-led businesses I work with now.</p>
@@ -163,6 +172,20 @@ const steps = [
   .home-hero__lede { max-width: 620px; }
   :global(.home-hero__card) { width: min(920px, 100%); margin-top: 36px; }
   .home-hero__col { z-index: 1; }
+
+  /* Handled row: full-bleed sky art; the offer card sits right so the water tower stays in view. */
+  .handled-row { position: relative; overflow: clip; padding-block: clamp(48px, 8vw, 120px); }
+  .handled-row__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 50%; image-rendering: pixelated; }
+  .handled-row__wrap { position: relative; }
+  @media (min-width: 700px) { .handled-row__wrap { display: flex; justify-content: flex-end; } }
+  .handled-row__card { max-width: 560px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+  .handled-row__title { margin: 0; }
+  .handled-row__body { margin: 0; color: #26262c; }
+  .handled-row__btn { margin-top: 8px; }
+  @media (max-width: 699px) {
+    .handled-row { padding-top: 180px; }
+    .handled-row__bg { height: 260px; bottom: auto; object-position: 60% 30%; }
+  }
   .cloud { position: absolute; z-index: 0; display: none; pointer-events: none; }
   @media (min-width: 1024px) { .cloud { display: block; } }
   @media (max-width: 1023px) { .cloud--m { display: block; scale: .6; transform-origin: 0 0; } }
