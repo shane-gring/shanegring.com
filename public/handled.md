@@ -23,7 +23,7 @@ Every Monday you get one email: last week's draft to approve, and this week's st
 
 The pieces that take Google a few days to verify come first. The ones that need search data come later, once people have found you.
 
-**Miss a week and nothing breaks.** I draft the piece from what I have, and it waits for your yes.
+**Busy week? Your site still moves.** I write that week’s piece from what I already know about your business, and nothing goes live until you approve it.
 
 1. **Your first page, live** (Do). Give me access to your domain. A first page with what you do and how to reach you goes live on it.
 2. **Google Business Profile** (Do). Add me as a manager. Your hours, map and reviews go on the site.
@@ -54,7 +54,7 @@ I use AI every day. You're paying for someone who knows what good looks like and
 
 ## Price
 
-One price for the 12 weeks. Care after, if you want it.
+One price for the 12 weeks.
 
 **The 12 weeks: $1,500, paid once.**
 
@@ -64,12 +64,7 @@ One price for the 12 weeks. Care after, if you want it.
 - Hosting, weekly checks and email changes
 - Domain, code and analytics in your name
 
-**After week 12, optional: $200 a month.**
-
-- Hosting and a scan every week
-- A report every month
-- Changes by email, done in a working day
-- One new step a quarter
+After week 12, care is $200 a month if you want me to keep it running. Month to month, and one email stops it.
 
 Month to month. One email stops it, and everything stays yours.
 
@@ -77,20 +72,20 @@ Month to month. One email stops it, and everything stays yours.
 
 | | Build it yourself | Build it with AI | Hire a freelancer | Hire an agency | Handled |
 |---|---|---|---|---|---|
-| To build | $0 | $20–$200 a month in AI tools | $1,500–$5,000 | $5,000–$15,000 | $1,500, with 12 weeks of steps |
-| Each month after | $20–$50 for the builder plan | $20–$200 for AI tools, plus hosting | $75–$200 for upkeep, if they offer it | $125–$500 retainer | $200, optional |
-| First year | $240–$600 | $300–$2,600 | $2,400–$7,400 | $6,500–$21,000 | $1,500–$3,300 |
+| To build | $0 | $110 a month in AI tools | $3,250 | $10,000 | $1,500, with 12 weeks of steps |
+| Each month after | $35 for the builder plan | $110 for AI tools, plus hosting | $140 for upkeep, if they offer it | $300 retainer | $200, optional |
+| First year | $420 | $1,450 | $4,930 | $13,600 | $3,300 |
 | Your time in year one, at $100 an hour | About 60 hours: $6,000 | About 40 hours: $4,000 | About 10 hours: $1,000 | About 20 hours: $2,000 | About 3 hours: $300 |
-| First year, counting your time | $6,240–$6,600 | $4,300–$6,600 | $3,400–$8,400 | $8,500–$23,000 | $1,800–$3,600 |
+| First year, counting your time | $6,420 | $5,450 | $5,930 | $15,600 | $3,600 |
 | Your part | All of it | All of it, plus catching what the AI got wrong | A brief at the start, a review at the end | Meetings with an account manager | One step a week, about 15 minutes |
 
-Typical 2026 US prices from published guides (Squarespace, WPZoom, WebFX, GoDaddy) and AI plan pages (Claude, ChatGPT). Hours are my estimates: building and upkeep for the first two, briefs and reviews for a freelancer, meetings for an agency, 12 steps of about 15 minutes for Handled. Handled's first year is $3,300 with nine months of care.
+Median prices, the midpoint of typical 2026 US ranges from published guides (Squarespace, WPZoom, WebFX, GoDaddy) and AI plan pages (Claude, ChatGPT). Hours are my estimates: building and upkeep for the first two, briefs and reviews for a freelancer, meetings for an agency, 12 steps of about 15 minutes for Handled. Handled's first year is $3,300 with nine months of care.
 
 ## Questions
 
 **I already have a site or a domain.** Your domain stays in your name and I point it at the new site. I carry over the words and images worth keeping.
 
-**What if I miss a week?** Nothing breaks. I draft the piece from what I already have, and it waits for your yes. Week 13 is there to catch up.
+**What if I miss a week?** Your site still moves. I write that week’s piece from what I already know about your business, and nothing goes live until you approve it. Week 13 is there to catch up.
 
 **Is hosting included? Email at my domain?** Hosting is included for the 12 weeks and in care after. Email at your domain is a separate project; ask me about it.
 

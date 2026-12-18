@@ -70,35 +70,31 @@ const programIncludes = [
   'Hosting, weekly checks and email changes',
   'Domain, code and analytics in your name',
 ];
-const careIncludes = [
-  'Hosting and a scan every week',
-  'A report every month',
-  'Changes by email, done in a working day',
-  'One new step a quarter',
-];
-// Typical 2026 US ranges from vendor pricing guides; sources in the vault note "Handled 12-week program".
+// One median price per route: the midpoint of typical 2026 US ranges from vendor pricing guides,
+// rounded (sources in the vault note "Handled 12-week program"). Handled counts nine months of care.
 // Hours are estimates, billed at $100 an hour. Sorted most to least expensive so Handled lands last.
 const RATE = 100;
-const SCALE = 25000;
+const SCALE = 20000;
 const routes = ['Hire an agency', 'Hire a freelancer', 'Build it yourself', 'Build it with AI', 'Handled'];
 const costs = [
-  { route: 'Hire an agency', lo: 6500, hi: 21000, hours: 20 },
-  { route: 'Hire a freelancer', lo: 2400, hi: 7400, hours: 10 },
-  { route: 'Build it yourself', lo: 240, hi: 600, hours: 60 },
-  { route: 'Build it with AI', lo: 300, hi: 2600, hours: 40 },
-  { route: 'Handled', lo: 1500, hi: 3300, hours: 3, us: true },
-].map((c) => ({ ...c, tlo: c.lo + c.hours * RATE, thi: c.hi + c.hours * RATE }));
+  { route: 'Hire an agency', cash: 10000 + 12 * 300, hours: 20 },
+  { route: 'Hire a freelancer', cash: 3250 + 12 * 140, hours: 10 },
+  { route: 'Build it yourself', cash: 12 * 35, hours: 60 },
+  { route: 'Build it with AI', cash: 12 * 110 + 130, hours: 40 },
+  { route: 'Handled', cash: 1500 + 9 * 200, hours: 3, us: true },
+].map((c) => ({ ...c, total: c.cash + c.hours * RATE }))
+  .sort((a, b) => Number(!!a.us) - Number(!!b.us) || b.total - a.total);
 const usd = (n: number) => '$' + n.toLocaleString('en-US');
 const pct = (n: number) => (n / SCALE) * 100;
-const ticks = [0, 5000, 10000, 15000, 20000, 25000];
+const ticks = [0, 5000, 10000, 15000, 20000];
 const compare = [
-  ['To build', ['$5,000–$15,000', '$1,500–$5,000', '$0', '$20–$200 a month in AI tools', '$1,500, with 12 weeks of steps']],
-  ['Each month after', ['$125–$500 retainer', '$75–$200 for upkeep, if they offer it', '$20–$50 for the builder plan', '$20–$200 for AI tools, plus hosting', '$200, optional']],
+  ['To build', ['$10,000', '$3,250', '$0', '$110 a month in AI tools', '$1,500, with 12 weeks of steps']],
+  ['Each month after', ['$300 retainer', '$140 for upkeep, if they offer it', '$35 for the builder plan', '$110 for AI tools, plus hosting', '$200, optional']],
   ['Your part', ['Meetings with an account manager', 'A brief at the start, a review at the end', 'All of it', 'All of it, plus catching what the AI got wrong', 'One step a week, about 15 minutes']],
 ] as const;
 const faqs = [
   ['I already have a site or a domain.', 'Your domain stays in your name and I point it at the new site. I carry over the words and images worth keeping.'],
-  ['What if I miss a week?', "Nothing breaks. I draft the piece from what I already have, and it waits for your yes. Week 13 is there to catch up."],
+  ['What if I miss a week?', "Your site still moves. I write that week’s piece from what I already know about your business, and nothing goes live until you approve it. Week 13 is there to catch up."],
   ['Is hosting included? Email at my domain?', 'Hosting is included for the 12 weeks and in care after. Email at your domain is a separate project; ask me about it.'],
   ['What happens after week 12?', 'You choose. Care is $200 a month, month to month. Or we stop there, and the code, analytics and domain are already in your name.'],
 ];
@@ -166,7 +162,7 @@ const ld = {
           </div>
           <div class="ap-split__body ap-who">
             <p class="body-lg">The pieces that take Google a few days to verify come first. The ones that need search data come later, once people have found you.</p>
-            <p class="body-lg"><b>Miss a week and nothing breaks.</b> I draft the piece from what I have, and it waits for your yes.</p>
+            <p class="body-lg"><b>Busy week? Your site still moves.</b> I write that week’s piece from what I already know about your business, and nothing goes live until you approve it.</p>
           </div>
         </div>
         <div class="hd-steps">
@@ -242,7 +238,7 @@ const ld = {
     <div class="stack" style="gap:56px">
       <div class="stack" style="gap:16px">
         <p class="eyebrow">Price</p>
-        <h2 class="h2">One price for the 12 weeks. Care after, if you want it.</h2>
+        <h2 class="h2">One price for the 12 weeks.</h2>
       </div>
       <div class="hd-plans">
         <div class="hd-plan hd-plan--main">
@@ -254,13 +250,8 @@ const ld = {
             <span class="hd-plan__note">about $125 a week</span>
           </div>
         </div>
-        <div class="hd-plan">
-          <p class="hd-plan__label">After week 12 · optional</p>
-          <p class="hd-plan__price">$200 <small>a month</small></p>
-          <ul class="hd-plan__list">{careIncludes.map((x) => <li>{x}</li>)}</ul>
-          <p class="hd-plan__fine">Month to month. One email stops it, and everything stays yours.</p>
-        </div>
       </div>
+      <p class="hd-plans__care">After week 12, care is $200 a month if you want me to keep it running. Month to month, and one email stops it.</p>
       <div class="stack" style="gap:20px">
         <h3 class="hd-compare__h">What the other routes cost</h3>
         <figure class="hd-cost">
@@ -272,11 +263,11 @@ const ld = {
             {costs.map((c) => (
               <li class:list={['hd-cost__row', c.us && 'is-us']}>
                 <p class="hd-cost__name">{c.route}</p>
-                <div class="hd-cost__track" role="img" aria-label={`${c.route}: ${usd(c.tlo)} to ${usd(c.thi)} in the first year`}>
-                  <span class="hd-cost__lo" style={`width:${pct(c.tlo)}%`}></span>
-                  <span class="hd-cost__hi" style={`left:calc(${pct(c.tlo)}% + 2px);width:max(4px, calc(${pct(c.thi - c.tlo)}% - 2px))`}></span>
+                <div class="hd-cost__track" role="img" aria-label={`${c.route}: about ${usd(c.total)} in the first year, ${usd(c.cash)} plus ${c.hours} hours of your time`}>
+                  <span class="hd-cost__lo" style={`width:${pct(c.cash)}%`}></span>
+                  <span class="hd-cost__hi" style={`left:calc(${pct(c.cash)}% + 2px);width:max(4px, calc(${pct(c.hours * RATE)}% - 2px))`}></span>
                 </div>
-                <p class="hd-cost__val"><b>{usd(c.tlo)}–{usd(c.thi)}</b><span>{usd(c.lo)}–{usd(c.hi)} + {c.hours} hours of yours</span></p>
+                <p class="hd-cost__val"><b>{usd(c.total)}</b><span>{usd(c.cash)} + {c.hours} hours of yours</span></p>
               </li>
             ))}
           </ul>
@@ -294,7 +285,7 @@ const ld = {
             </table>
           </div>
         </details>
-        <p class="hd-compare__src">Typical 2026 US prices from published guides (Squarespace, WPZoom, WebFX, GoDaddy) and AI plan pages (Claude, ChatGPT). Hours are my estimates: building and upkeep for the first two, briefs and reviews for a freelancer, meetings for an agency, 12 steps of about 15 minutes for Handled. Handled's first year is $3,300 with nine months of care.</p>
+        <p class="hd-compare__src">Median prices, the midpoint of typical 2026 US ranges from published guides (Squarespace, WPZoom, WebFX, GoDaddy) and AI plan pages (Claude, ChatGPT). Hours are my estimates: building and upkeep for the first two, briefs and reviews for a freelancer, meetings for an agency, 12 steps of about 15 minutes for Handled. Handled's first year is $3,300 with nine months of care.</p>
       </div>
     </div>
   </Section>
@@ -448,7 +439,11 @@ const ld = {
   .hd-kinds .hd-kinds__t { font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--color-rust); padding-bottom: 6px; }
 
   /* Price: two plans, then the other routes. */
-  .hd-plans { display: flex; gap: 24px; align-items: stretch; }
+  .hd-plans { display: flex; justify-content: center; }
+  .hd-plans .hd-plan--main { flex: 0 1 600px; align-items: center; text-align: center; }
+  .hd-plans .hd-plan__list { align-self: stretch; text-align: left; }
+  .hd-plans .hd-plan__cta { margin-top: 8px; justify-content: center; }
+  .hd-plans__care { margin: -32px auto 0; max-width: 600px; text-align: center; font-size: 15px; line-height: 22px; color: #404040; }
   .hd-plan { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 24px; padding: 40px; border-radius: 20px; background: rgba(255,255,255,.5); border: 1px solid rgba(17,17,17,.06); }
   .hd-plan--main { flex-grow: 1.25; background: #fff; border-color: transparent; box-shadow: 0 1px 2px rgba(17,17,17,.05), 0 16px 40px rgba(17,17,17,.08); }
   .hd-plan__label { margin: 0; font-size: 13px; line-height: 16px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--color-ink-3); }
@@ -472,13 +467,13 @@ const ld = {
   .hd-compare .is-us { background: #fff; font-weight: 600; color: var(--color-ink); }
   .hd-compare thead .is-us { background: var(--color-ink); color: #fff; border-radius: 12px 12px 0 0; }
   .hd-compare tbody tr:last-child .is-us { border-radius: 0 0 12px 12px; }
-  /* Cost chart: one row per route, first-year range on a shared $0–$25k scale. Solid to the low end, lighter to the high end. */
+  /* Cost chart: one row per route, first-year median on a shared $0–$20k scale. Solid is money, lighter is your time. */
   .hd-cost { margin: 0; display: flex; flex-direction: column; gap: 4px; }
   .hd-cost__cap { margin: 0 0 12px; font-size: 15px; line-height: 22px; color: #404040; }
   .hd-cost__rows { list-style: none; margin: 0; padding: 0; }
   .hd-cost__row { display: grid; grid-template-columns: 180px minmax(0, 1fr) 230px; grid-template-areas: "name track val"; column-gap: 24px; align-items: stretch; }
   .hd-cost__name { grid-area: name; margin: 0; padding-block: 14px; font-size: 16px; line-height: 22px; font-weight: 600; color: var(--color-ink); align-self: center; }
-  .hd-cost__track { grid-area: track; position: relative; min-height: 56px; background: repeating-linear-gradient(to right, rgba(17,17,17,.08) 0 1px, transparent 1px 20%); }
+  .hd-cost__track { grid-area: track; position: relative; min-height: 56px; background: repeating-linear-gradient(to right, rgba(17,17,17,.08) 0 1px, transparent 1px 25%); }
   .hd-cost__lo, .hd-cost__hi { position: absolute; top: 50%; height: 14px; margin-top: -7px; }
   .hd-cost__lo { left: 0; background: #8f8f8f; }
   .hd-cost__hi { background: #d2d2d2; border-radius: 0 4px 4px 0; }
