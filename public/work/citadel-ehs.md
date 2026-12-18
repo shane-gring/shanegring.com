@@ -38,7 +38,7 @@ Citadel EHS is an environmental, health and safety consulting firm that had outg
 
 ## What changed
 
-### A dip at launch, then half again as many visits from Google.
+### Half again as many visits from Google.
 
 Weekly clicks from Google search, Jul 18 to Dec 11, 2026: 109, 114, 119, 101, 117, 47, 37, 47, 115, 118, 126, 140, 149, 232, 189, 165, 168, 167, 151, 262, 196.
 
