@@ -12,6 +12,11 @@ const career = [
   ['IWBI', 'Workforce and platform operations across a ten-year engagement. Turned a 400-page standard into a platform serving 300,000 users in 131 countries.'],
   ['Now', "Ops, marketing ops and revenue ops inside founder-led and expert-led businesses that need operating infrastructure they don't have yet."],
 ];
+const logos: Record<string, { src: string; alt: string; w: number; h: number }> = {
+  AmeriCorps: { src: '/images/home/logos/americorps.svg', alt: 'AmeriCorps', w: 82, h: 20 },
+  USGBC: { src: '/images/home/logos/usgbc.png', alt: 'U.S. Green Building Council', w: 28, h: 28 },
+  IWBI: { src: '/images/home/logos/iwbi.svg', alt: 'International WELL Building Institute', w: 44, h: 28 },
+};
 ---
 <BaseLayout
   title="About Shane Gring | Fractional COO in Pittsburgh, Pennsylvania"
@@ -46,7 +51,10 @@ const career = [
     <TwoCol eyebrow="The work" title="Same job, at bigger and bigger scale." flush>
       {career.map(([k, v]) => (
         <div class="row" style="padding-block:28px">
-          <h3 class="item-title row__label row__label--sm" style="line-height:28px">{k}</h3>
+          <div class="row__label row__label--sm career__label">
+            <h3 class="item-title" style="line-height:28px">{k}</h3>
+            {logos[k] && <img class="career__logo" src={logos[k].src} alt={logos[k].alt} width={logos[k].w} height={logos[k].h} loading="lazy" decoding="async" />}
+          </div>
           <p class="body-md row__body">{v}</p>
         </div>
       ))}
@@ -59,6 +67,7 @@ const career = [
       <div class="two-col__body two-col__body--flush" style="gap:20px">
         <p class="body-lg" style="color:#fff">I'm an architecture geek who travels to see buildings, a long-suffering Detroit sports fan, and a Miami University grad. I live in Pittsburgh with four daughters under six.</p>
         <p class="body-lg" style="color:rgba(255,255,255,.75)">a systems challenge in itself</p>
+        <img class="about-family" src="/images/site/family.webp" alt="Shane Gring at home holding his twin baby daughters, with his two older daughters on his shoulders" width="800" height="1200" loading="lazy" decoding="async" />
       </div>
     </div>
   </Section>
@@ -68,6 +77,9 @@ const career = [
   .about-hero { padding-top: clamp(48px, 7.8vw, 112px); }
   .about-hero__row { display: flex; align-items: center; gap: 96px; }
   .about-hero__text { flex: 1 1 0; }
+  .career__label { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+  .career__logo { display: block; }
+  .about-family { display: block; width: min(400px, 100%); height: auto; margin-top: 12px; border-radius: 16px; }
   .about-hero__portrait { flex: 0 0 360px; width: 360px; height: 360px; border-radius: 50%; object-fit: cover; }
   @media (max-width: 1023px) {
     .about-hero__row { flex-direction: column-reverse; align-items: flex-start; gap: 40px; }
