@@ -4,7 +4,7 @@ Case study · Citadel EHS
 
 # An award-winning site that Citadel's own team runs.
 
-Citadel EHS is an environmental, health and safety consulting firm that had outgrown its WordPress site. We moved it to a system the marketing team edits, then built a page for every service in every market they work in.
+Citadel EHS is an environmental, health and safety consulting firm that had outgrown its WordPress site. I worked with Kristina Krissakova, who leads sales and marketing. I designed and built the new site: a system her team edits, with a page for every service in every market they work in.
 
 **Since:** March 2026 · **What I built:** Site, CMS, local pages, reporting · **Recognition:** 2026 Marketing Communications Award · **Status:** Active, monthly improvements
 

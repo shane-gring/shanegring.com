@@ -4,7 +4,7 @@ Case study · TeamBuildr
 
 # Every coaching resource TeamBuildr made, in one library Google can find.
 
-TeamBuildr makes strength and conditioning software. Its resources were split between a HubSpot grid, a separate blog and a support site, and most had no page of their own. We built Locker Room, one open library, and Excel Training Designs, a template site that brings in leads every day.
+TeamBuildr makes strength and conditioning software. I worked with CEO Hewitt Tomlin and with Clayton Young, who runs revenue systems and reviewed every build. Their resources were split across a HubSpot grid, a blog and a support site. We built Locker Room, one open library, and Excel Training Designs, a template site that brings in leads every day.
 
 **Since:** May 2026 · **What I built:** Locker Room, Excel Training Designs, design system · **Moved:** 824 posts, 244 help articles, 23 courses
 
