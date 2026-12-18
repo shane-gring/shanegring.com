@@ -116,42 +116,52 @@
     "eyebrow": "What changed",
     "heading": "Google can find the library, and the templates bring in leads every day.",
     "chart": {
-      "title": "Template downloads from Excel Training Designs, by month, July to November 2026",
+      "title": "Locker Room, before and after the rebuild",
       "showValues": true,
       "bars": [
         {
-          "v": 408,
-          "label": "Jul"
+          "v": 69,
+          "kind": "before",
+          "label": "Resources"
         },
         {
-          "v": 552,
-          "label": "Aug"
+          "v": 1091,
+          "kind": "after",
+          "label": "Resources"
         },
         {
-          "v": 484,
-          "label": "Sep"
+          "v": 8,
+          "kind": "before",
+          "label": "Indexable pages"
         },
         {
-          "v": 398,
-          "label": "Oct"
+          "v": 895,
+          "kind": "after",
+          "label": "Indexable pages"
+        }
+      ],
+      "legend": [
+        {
+          "kind": "before",
+          "label": "Old HubSpot hub"
         },
         {
-          "v": 431,
-          "label": "Nov"
+          "kind": "after",
+          "label": "Locker Room today"
         }
       ]
     },
     "stats": [
       {
-        "value": "11 → 183",
-        "label": "Locker Room pages in Google's index, October 21 to November 10, 2026."
+        "value": "~455 a month",
+        "label": "Average leads from Excel Training Designs template downloads, July to November 2026. About 15 a day."
       },
       {
-        "value": "~15 a day",
-        "label": "Leads from template downloads, steady from July through November."
+        "value": "11 → 183",
+        "label": "Locker Room pages in Google's index, October 21 to November 10, 2026."
       }
     ],
-    "source": "Sources: Google Search Console page indexing for lockerroom.teambuildr.com; Google Analytics 4 lead events for exceltrainingdesigns.com. Locker Room traffic and sign-ups weren't measured."
+    "source": "Sources: the old HubSpot resource grid and the Locker Room library and sitemap; Google Search Console page indexing for lockerroom.teambuildr.com; Google Analytics 4 lead events for exceltrainingdesigns.com. Locker Room traffic and sign-ups weren't measured."
   },
   "next": {
     "label": "Next case study",

@@ -83,10 +83,10 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
         <div class="cs-results">
           <figure class="cs-chart">
             <figcaption>{chart.title}</figcaption>
-            <div class:list={['cs-chart__bars', chart.showValues && 'cs-chart__bars--values']} role="img" aria-label={`${chart.title}: ${chart.bars.map((b) => (b.label ? `${b.label} ${b.v}` : b.v)).join(', ')}`}>
+            <div class:list={['cs-chart__bars', chart.showValues && 'cs-chart__bars--values']} role="img" aria-label={`${chart.title}: ${chart.bars.map((b) => { const k = chart.legend && new Set(chart.bars.map((x) => x.kind ?? 'after')).size > 1 ? chart.legend.find((l) => l.kind === (b.kind ?? 'after'))?.label : undefined; const l = b.label && k ? `${b.label} (${k})` : b.label; return l ? `${l} ${b.v.toLocaleString('en-US')}` : b.v.toLocaleString('en-US'); }).join(', ')}`}>
               {chart.bars.map((b) => (
                 <div class="cs-chart__col">
-                  {chart.showValues && <span class="cs-chart__v">{b.v}</span>}
+                  {chart.showValues && <span class="cs-chart__v">{b.v.toLocaleString('en-US')}</span>}
                   <span class={`cs-chart__bar cs-chart__bar--${b.kind ?? 'after'}`} style={`height:${Math.round((b.v / max) * 100)}%`}></span>
                 </div>
               ))}

@@ -40,11 +40,11 @@ TeamBuildr makes strength and conditioning software. Its resources were split be
 
 ### Google can find the library, and the templates bring in leads every day.
 
-Template downloads from Excel Training Designs, by month, July to November 2026: Jul 408, Aug 552, Sep 484, Oct 398, Nov 431.
+Locker Room, before and after the rebuild: Resources (Old HubSpot hub) 69, Resources (Locker Room today) 1,091, Indexable pages (Old HubSpot hub) 8, Indexable pages (Locker Room today) 895.
 
+- **~455 a month** Average leads from Excel Training Designs template downloads, July to November 2026. About 15 a day.
 - **11 → 183** Locker Room pages in Google's index, October 21 to November 10, 2026.
-- **~15 a day** Leads from template downloads, steady from July through November.
 
-Sources: Google Search Console page indexing for lockerroom.teambuildr.com; Google Analytics 4 lead events for exceltrainingdesigns.com. Locker Room traffic and sign-ups weren't measured.
+Sources: the old HubSpot resource grid and the Locker Room library and sitemap; Google Search Console page indexing for lockerroom.teambuildr.com; Google Analytics 4 lead events for exceltrainingdesigns.com. Locker Room traffic and sign-ups weren't measured.
 
 [Book a 30-minute call](https://cal.com/shane-gring/30min) · [Wingspan: a scout's notebook, turned into a database coaches can search](https://shanegring.com/work/wingspan)

@@ -24,7 +24,9 @@ for (const f of readdirSync(dir).filter((n) => n.endsWith('.json'))) {
   L.push('', `## ${c.results.eyebrow}`, '', `### ${c.results.heading}`, '');
   if (c.results.chart) {
     const ch = c.results.chart;
-    L.push(`${ch.title}: ${ch.bars.map((b) => (b.label ? `${b.label} ${b.v}` : b.v)).join(', ')}.`, '');
+    const kindLabel = (b) => (ch.legend?.find((l) => l.kind === (b.kind ?? 'after'))?.label);
+    const twoKinds = new Set(ch.bars.map((b) => b.kind ?? 'after')).size > 1 && ch.legend;
+    L.push(`${ch.title}: ${ch.bars.map((b) => { const n = b.v.toLocaleString('en-US'); const l = b.label && twoKinds ? `${b.label} (${kindLabel(b)})` : b.label; return l ? `${l} ${n}` : n; }).join(', ')}.`, '');
   }
   for (const s of c.results.stats) L.push(`- **${s.value}** ${s.label}`);
   L.push('', c.results.source, '');
