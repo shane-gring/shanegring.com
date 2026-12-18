@@ -5,7 +5,7 @@
       "@type": "Service",
       "@id": "https://shanegring.com/handled#service",
       "name": "Handled",
-      "serviceType": "Website build and ongoing management",
+      "serviceType": "Website build program and ongoing care",
       "provider": {
         "@id": "https://shanegring.com/#person"
       },
@@ -15,20 +15,20 @@
       },
       "audience": {
         "@type": "BusinessAudience",
-        "name": "Founders and independent professionals"
+        "name": "Small business owners who want a say in their website"
       },
-      "description": "A clean, single-page website built to the client's specs, then scanned every week, reported on every month, and improved as it goes. Changes are made by email, with no dashboard, tickets, or portal. Includes Google Analytics and Search Console set up, and the client owns the code, the design files, the analytics and Search Console accounts, and the domain, which is registered in their name. The domain is bought for them up to $15. $300 to build and $200 per month to keep it handled, hosting included, month to month with no minimum, no notice period and no exit fee. Each month the client gets one prompt, about 30 minutes of questions or steps, and the answer is built into the site: a Google Business Profile, an About page, a lean CMS, a first post, reviews, a services page, buyer questions, a newsletter, a client story, listings beyond Google, a reworked contact path and a year report. All of it is inside the monthly fee. Work outside that list starts with a conversation.",
+      "description": "A 12-week website program. The site is built and live before week 1, then each week the owner gets one step of about 15 minutes (a choice, a few questions, a draft to approve, or a task like claiming a Google profile), and the answer is built into the site: a Google Business Profile, an About page, a services page, buyer questions, reviews, an editor, a first post, a client story, listings beyond Google, a newsletter, a reworked contact path and a 90-day report. Nothing goes live without the owner's yes. $1,500 for the 12 weeks, hosting included. After week 12, optional care is $200 a month, month to month: a weekly scan, a monthly report, changes by email within a working day and one new step a quarter. The owner holds the domain, code and analytics.",
       "offers": [
         {
           "@type": "Offer",
-          "name": "Site build",
-          "price": "300",
+          "name": "The 12-week program",
+          "price": "1500",
           "priceCurrency": "USD",
           "url": "https://shanegring.com/handled"
         },
         {
           "@type": "Offer",
-          "name": "Monthly handling",
+          "name": "Care after week 12",
           "price": "200",
           "priceCurrency": "USD",
           "url": "https://shanegring.com/handled",
