@@ -25,23 +25,15 @@ The pieces that take Google a few days to verify come first. The ones that need 
 
 **Miss a week and nothing breaks.** I draft the piece from what I have, and it waits for your yes.
 
-### Weeks 1–4: Say what you do
-
-1. **Google Business Profile** (Do). Add me as a manager. Your hours, map and reviews go on the site.
-2. **An About page** (Tell me). Six questions and one photo. I write it in your words.
-3. **A services page** (Tell me). Who your main offer is for, what it costs, what happens in week one.
-4. **Buyer questions** (Tell me). The five things people always ask, answered where search and AI tools can read them.
-
-### Weeks 5–8: Show your work
-
-5. **Reviews** (Do). Send a review link to your happiest customers. The best replies go on the site.
-6. **A way to publish** (Decide). Posts, projects or listings, in an editor you can use yourself.
-7. **Your first post** (Decide). Pick a topic from what people searched to find you, then talk it through.
-8. **A client story** (Tell me). One job: what was wrong, what you did, how it ended.
-
-### Weeks 9–12: Reach more people
-
-9. **Listings beyond Google** (Approve). Bing, Apple Maps and a trade directory, all matching your site.
+1. **Your first page, live** (Do). Give me access to your domain. A first page with what you do and how to reach you goes live on it.
+2. **Google Business Profile** (Do). Add me as a manager. Your hours, map and reviews go on the site.
+3. **An About page** (Tell me). Six questions and one photo. I write it in your words.
+4. **A services page** (Tell me). Who your main offer is for, what it costs, what happens in week one.
+5. **Buyer questions** (Tell me). The five things people always ask, answered where search and AI tools can read them.
+6. **Reviews** (Do). Send a review link to your happiest customers. The best replies go on the site.
+7. **A way to publish** (Decide). Posts, projects or listings, in an editor you can use yourself.
+8. **Your first post** (Decide). Pick a topic from what people searched to find you, then talk it through.
+9. **A client story** (Tell me). One job: what was wrong, what you did, how it ended.
 10. **A newsletter** (Approve). A signup form and your first send. The list is yours.
 11. **The contact path** (Tell me). Which inquiries became work. I rework the form around your answers.
 12. **The 90-day report** (Decide). What we built, what's moving, and whether you want care from here.
@@ -66,7 +58,7 @@ One price for the 12 weeks. Care after, if you want it.
 
 **The 12 weeks: $1,500, paid once.**
 
-- Your site, built and live before week 1
+- Your first page live on your domain in week 1
 - 12 weekly steps, each built into the site
 - Nothing goes live without your yes
 - Hosting, weekly checks and email changes
