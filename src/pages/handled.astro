@@ -36,11 +36,6 @@ const weeks = [
   ['The contact path', 'Tell me', 'Which inquiries became work. I rework the form around your answers.'],
   ['The 90-day report', 'Decide', "What we built, what's moving, and whether you want care from here."],
 ];
-const phases = [
-  ['Weeks 1–4', 'Say what you do'],
-  ['Weeks 5–8', 'Show your work'],
-  ['Weeks 9–12', 'Reach more people'],
-];
 // Every live site I built and still run. Image paths are under /images/handled/.
 const shots = [
   ['imaginethat.webp', 'https://www.imaginethattherapy.com', 'Imagine That Therapy', 'ABA therapy for kids, Alexandria, VA'],
@@ -175,35 +170,31 @@ const ld = {
           </div>
         </div>
         <div class="hd-steps">
-          <div class="hd-steps__list">
-            {phases.map(([when, name], p) => (
-              <div class="hd-steps__phase">
-                <p class="hd-steps__when">{when} <span>{name}</span></p>
-                <ol start={p * 4 + 1}>
-                  {weeks.slice(p * 4, p * 4 + 4).map(([t, k, b], i) => {
-                    const n = p * 4 + i + 1;
-                    return (
-                      <li class:list={['hd-step', n === 1 && 'is-active']}>
-                        <button type="button" class="hd-step__btn" aria-controls="hd-frame" aria-current={n === 1 ? 'step' : undefined}>
-                          <span class="hd-step__n">{n}</span>
-                          <span class="hd-step__t">{t}</span>
-                          <span class="hd-months__k">{k}</span>
-                        </button>
-                        <div class="hd-step__more"><p class="hd-step__b">{b}</p></div>
-                      </li>
-                    );
-                  })}
-                </ol>
-              </div>
+          <ol class="hd-steps__list">
+            {weeks.map(([t], i) => (
+              <li class:list={['hd-step', i === 0 && 'is-active']}>
+                <button type="button" class="hd-step__btn" aria-controls="hd-frame" aria-current={i === 0 ? 'step' : undefined}>
+                  <span class="hd-step__n">{i + 1}</span>
+                  <span class="hd-step__t">{t}</span>
+                </button>
+              </li>
             ))}
-          </div>
+          </ol>
           <div class="hd-steps__stage">
             <div class="hd-stage__frame" id="hd-frame">
               {weeks.map(([t], i) => <img class:list={[i === 0 && 'is-on']} src={`/images/handled/weeks/week-${String(i + 1).padStart(2, '0')}.webp`} alt={`Week ${i + 1}: ${t}`} width="640" height="420" loading="eager" fetchpriority={i === 0 ? 'auto' : 'low'} decoding="async" />)}
             </div>
-            <div class="hd-stage__meta">
-              <p class="hd-stage__count" aria-live="polite">Week <b>1</b> of 12</p>
-              <ol class="hd-stage__ticks" aria-hidden="true">{weeks.map((_, i) => <li class:list={[i === 0 && 'is-on']}></li>)}</ol>
+            <ol class="hd-stage__ticks" aria-hidden="true">{weeks.map((_, i) => <li class:list={[i === 0 && 'is-on']}></li>)}</ol>
+            <div class="hd-stage__foot">
+              <div class="hd-sums" aria-live="polite">
+                {weeks.map(([t, k, b], i) => (
+                  <div class:list={['hd-sum', i === 0 && 'is-on']}>
+                    <p class="hd-sum__n">Week {i + 1} of 12 <span class="hd-months__k">{k}</span></p>
+                    <h3 class="hd-sum__t">{t}</h3>
+                    <p class="hd-sum__b">{b}</p>
+                  </div>
+                ))}
+              </div>
               <div class="hd-stage__nav">
                 <button type="button" class="hd-stage__btn" data-step="-1" aria-label="Previous week"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
                 <button type="button" class="hd-stage__btn hd-stage__btn--next" data-step="1" aria-label="Next week"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M7.5 4.5 13 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -331,7 +322,7 @@ const ld = {
 <script is:inline>
 (function () {
   'use strict';
-  /* The 12 weeks: one row. Picking a step swaps the graphic on the right;
+  /* The 12 weeks: a list of steps beside one graphic and its summary. Picking a step swaps both;
      earlier weeks exit upward and later ones come from below, so the motion
      follows the list. Auto-advances while in view until the visitor picks a
      step; never auto-advances under reduced motion. */
@@ -340,7 +331,7 @@ const ld = {
   var steps = Array.prototype.slice.call(root.querySelectorAll('.hd-step'));
   var imgs = root.querySelectorAll('.hd-stage__frame img');
   var ticks = root.querySelectorAll('.hd-stage__ticks li');
-  var count = root.querySelector('.hd-stage__count b');
+  var sums = root.querySelectorAll('.hd-sum');
   var DWELL = 4800, cur = 0, timer = null, inView = false, stopped = false, paused = false;
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function set(i) {
@@ -356,7 +347,7 @@ const ld = {
       t.classList.remove('is-on'); void t.offsetWidth; /* restart the fill */
       t.classList.toggle('is-on', j === cur);
     });
-    if (count) count.textContent = cur + 1;
+    Array.prototype.forEach.call(sums, function (m, j) { m.classList.toggle('is-on', j === cur); });
   }
   function tick() {
     clearTimeout(timer);
@@ -513,32 +504,30 @@ const ld = {
 
   /* The 12 weeks as one row: the step list on the left, one graphic on the right. */
   .hd-steps { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
-  .hd-steps__list { display: flex; flex-direction: column; gap: 28px; }
-  .hd-steps__phase ol { list-style: none; margin: 0; padding: 0; }
-  .hd-steps__when { margin: 0 0 6px; font-size: 13px; line-height: 16px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--color-rust); }
-  .hd-steps__when span { margin-left: 8px; letter-spacing: 0; text-transform: none; color: var(--color-ink-3); font-weight: 500; font-size: 14px; }
+  .hd-steps__list { list-style: none; margin: 0; padding: 0; }
   .hd-step { border-bottom: 1px solid rgba(17,17,17,.08); }
+  .hd-step:first-child { border-top: 1px solid rgba(17,17,17,.08); }
   .hd-step__btn { all: unset; box-sizing: border-box; width: 100%; display: flex; align-items: center; gap: 12px; padding: 11px 0; cursor: pointer; color: #707070; transition: color .3s ease; }
   .hd-step__btn:hover, .hd-step.is-active .hd-step__btn { color: var(--color-ink); }
   .hd-step__btn:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; border-radius: 6px; }
   .hd-step__n { flex: 0 0 26px; font-family: var(--font-hand); font-size: 24px; line-height: 24px; color: inherit; transition: color .3s ease; }
   .hd-step.is-active .hd-step__n { color: var(--color-rust); }
   .hd-step__t { flex: 1; font-size: 17px; line-height: 24px; font-weight: 600; letter-spacing: -.015em; }
-  .hd-step .hd-months__k { opacity: 0; transition: opacity .3s ease; }
-  .hd-step.is-active .hd-months__k, .hd-step__btn:hover .hd-months__k { opacity: 1; }
-  .hd-step__more { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .5s cubic-bezier(.2,.7,.1,1); }
-  .hd-steps:not([data-ready]) .hd-step__more, .hd-step.is-active .hd-step__more { grid-template-rows: 1fr; }
-  .hd-step__b { overflow: hidden; margin: 0; padding-left: 38px; font-size: 16px; line-height: 24px; color: #404040; }
-  .hd-step.is-active .hd-step__b, .hd-steps:not([data-ready]) .hd-step__b { padding-bottom: 14px; }
   .hd-steps__stage { position: sticky; top: 96px; display: flex; flex-direction: column; gap: 20px; }
   .hd-stage__frame { position: relative; aspect-ratio: 640 / 420; border-radius: 16px; overflow: hidden; background: #f8ece3; box-shadow: 0 1px 2px rgba(17,17,17,.05), 0 18px 48px rgba(17,17,17,.10); }
   .hd-stage__frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: translateY(36px) scale(.97); filter: blur(10px); transition: opacity .7s cubic-bezier(.2,.7,.1,1), transform 1s cubic-bezier(.2,.7,.1,1), filter .7s cubic-bezier(.2,.7,.1,1); }
   .hd-stage__frame img.is-past { transform: translateY(-36px) scale(.97); }
   .hd-stage__frame img.is-on { opacity: 1; transform: none; filter: none; transition-delay: .08s; }
-  .hd-stage__meta { display: flex; align-items: center; gap: 20px; }
-  .hd-stage__count { margin: 0; flex-shrink: 0; font-size: 13px; line-height: 16px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--color-ink-3); font-variant-numeric: tabular-nums; }
-  .hd-stage__count b { color: var(--color-rust); font-weight: 600; }
-  .hd-stage__ticks { list-style: none; margin: 0; padding: 0; flex: 1; display: flex; gap: 4px; }
+  .hd-stage__foot { display: flex; align-items: flex-start; gap: 24px; }
+  .hd-sums { flex: 1; min-width: 0; display: grid; }
+  .hd-sum { grid-area: 1 / 1; display: flex; flex-direction: column; gap: 6px; opacity: 0; transform: translateY(8px); visibility: hidden; transition: opacity .5s ease, transform .6s cubic-bezier(.2,.7,.1,1), visibility 0s .5s; }
+  .hd-sum.is-on { opacity: 1; transform: none; visibility: visible; transition-delay: .12s, .12s, 0s; }
+  .hd-sum p, .hd-sum h3 { margin: 0; }
+  .hd-sum__n { font-size: 13px; line-height: 22px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--color-rust); }
+  .hd-sum__n .hd-months__k { margin-left: 8px; text-transform: none; }
+  .hd-sum__t { font-size: 24px; line-height: 30px; font-weight: 600; letter-spacing: -.025em; color: var(--color-ink); }
+  .hd-sum__b { font-size: 17px; line-height: 26px; color: #404040; max-width: 520px; }
+  .hd-stage__ticks { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; }
   .hd-stage__ticks li { position: relative; flex: 1; height: 3px; border-radius: 2px; overflow: hidden; background: rgba(17,17,17,.1); }
   .hd-stage__ticks li.is-done { background: rgba(17,17,17,.45); }
   .hd-stage__ticks li.is-on { background: rgba(176,67,59,.25); }
@@ -554,7 +543,7 @@ const ld = {
   @keyframes hd-fill { from { transform: translateX(-100%); } to { transform: none; } }
   @media (prefers-reduced-motion: reduce) {
     .hd-stage__frame img, .hd-stage__frame img.is-past { transform: none; filter: none; transition: opacity .25s linear; }
-    .hd-step__more { transition: none; }
+    .hd-sum { transform: none; }
   }
 
   @media (max-width: 1023px) {
@@ -571,7 +560,6 @@ const ld = {
     .hd-shots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; }
   }
   @media (max-width: 599px) {
-    .hd-stage__ticks { visibility: hidden; }
     .hd-kinds { grid-template-columns: minmax(0, 1fr); }
           .hd-plan { padding: 28px 24px; }
     /* Comparison: one block per row, each route labelled, Handled last and highlighted. */
