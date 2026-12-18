@@ -108,12 +108,12 @@
   },
   "screens": [
     {
-      "src": "/images/work/wingspan/slide-1.webp",
-      "alt": "Home (wingspanscouting.com)"
+      "src": "/images/work/wingspan/screen-home.webp",
+      "alt": "The Wingspan Scouting home page (wingspanscouting.com)"
     },
     {
-      "src": "/images/work/wingspan/slide-4.webp",
-      "alt": "Subscription (wingspanscouting.com/subscription)"
+      "src": "/images/work/wingspan/screen-app.webp",
+      "alt": "Wingspan player search, filtered to centers born in 2010, with height, wingspan and per-game stats (demo players)"
     }
   ],
   "results": {
