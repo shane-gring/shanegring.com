@@ -5,8 +5,11 @@ import Button from './Button.astro';
 interface Props { c: CollectionEntry<'cases'>['data'] }
 const { c } = Astro.props;
 const BOOK = 'https://cal.com/shane-gring/30min';
-const chart = c.results.chart;
-const max = chart ? Math.max(...chart.bars.map((b) => b.v)) : 1;
+type Chart = NonNullable<typeof c.results.chart>;
+// Results rows: the first chart + stats, then any extra rows (results.more).
+const rows = [{ chart: c.results.chart, stats: c.results.stats }, ...(c.results.more ?? [])];
+const maxOf = (ch: Chart) => Math.max(...ch.bars.map((b) => b.v));
+const aria = (ch: Chart) => `${ch.title}: ${ch.bars.map((b) => { const k = ch.legend && new Set(ch.bars.map((x) => x.kind ?? 'after')).size > 1 ? ch.legend.find((l) => l.kind === (b.kind ?? 'after'))?.label : undefined; const l = b.label && k ? `${b.label} (${k})` : b.label; return l ? `${l} ${b.v.toLocaleString('en-US')}` : b.v.toLocaleString('en-US'); }).join(', ')}`;
 const pad = (n: number) => String(n + 1).padStart(2, '0');
 ---
 <article class="cs">
@@ -79,15 +82,15 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
   <section class="section cs-sec">
     <div class="wrap">
       <div class="cs-head"><p class="eyebrow">{c.results.eyebrow}</p><h2 class="h2">{c.results.heading}</h2></div>
-      {chart ? (
+      {rows.map(({ chart, stats }) => chart ? (
         <div class="cs-results">
           <figure class="cs-chart">
             <figcaption>{chart.title}</figcaption>
-            <div class:list={['cs-chart__bars', chart.showValues && 'cs-chart__bars--values']} role="img" aria-label={`${chart.title}: ${chart.bars.map((b) => { const k = chart.legend && new Set(chart.bars.map((x) => x.kind ?? 'after')).size > 1 ? chart.legend.find((l) => l.kind === (b.kind ?? 'after'))?.label : undefined; const l = b.label && k ? `${b.label} (${k})` : b.label; return l ? `${l} ${b.v.toLocaleString('en-US')}` : b.v.toLocaleString('en-US'); }).join(', ')}`}>
+            <div class:list={['cs-chart__bars', chart.showValues && 'cs-chart__bars--values']} role="img" aria-label={aria(chart)}>
               {chart.bars.map((b) => (
                 <div class="cs-chart__col">
                   {chart.showValues && <span class="cs-chart__v">{b.v.toLocaleString('en-US')}</span>}
-                  <span class={`cs-chart__bar cs-chart__bar--${b.kind ?? 'after'}`} style={`height:${Math.round((b.v / max) * 100)}%`}></span>
+                  <span class={`cs-chart__bar cs-chart__bar--${b.kind ?? 'after'}`} style={`height:${Math.round((b.v / maxOf(chart)) * 100)}%`}></span>
                 </div>
               ))}
             </div>
@@ -99,14 +102,14 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
             )}
           </figure>
           <div class="cs-stats cs-stats--side">
-            {c.results.stats.map((s) => <div><p class="cs-stats__v">{s.value}</p><p>{s.label}</p></div>)}
+            {stats.map((s) => <div><p class="cs-stats__v">{s.value}</p><p>{s.label}</p></div>)}
           </div>
         </div>
       ) : (
         <div class="cs-stats cs-stats--row">
-          {c.results.stats.map((s) => <div><p class="cs-stats__v">{s.value}</p><p>{s.label}</p></div>)}
+          {stats.map((s) => <div><p class="cs-stats__v">{s.value}</p><p>{s.label}</p></div>)}
         </div>
-      )}
+      ))}
       <p class="cs-source">{c.results.source}</p>
     </div>
   </section>
@@ -189,6 +192,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
   .cs-screens img { flex: 1 1 0; min-width: 0; height: auto; aspect-ratio: 580 / 340; object-fit: cover; object-position: top center; border-radius: 14px; border: 1px solid rgba(17,17,17,.12); }
 
   .cs-results { display: flex; gap: 64px; align-items: flex-start; }
+  .cs-results + .cs-results { margin-top: 72px; }
   .cs-chart { flex: 1 1 0; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
   .cs-chart figcaption { font-size: 15px; line-height: 22px; font-weight: 600; color: var(--color-ink); }
   .cs-chart__bars { display: flex; align-items: flex-end; gap: 6px; height: 210px; border-bottom: 1px solid rgba(17,17,17,.3); }

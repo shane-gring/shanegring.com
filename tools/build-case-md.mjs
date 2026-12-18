@@ -22,14 +22,17 @@ for (const f of readdirSync(dir).filter((n) => n.endsWith('.json'))) {
   L.push('', '## What we built', '', `### ${c.system.heading}`, '');
   for (const s of c.system.nodes) L.push(`- **${s.title}** (${s.kicker.toLowerCase()}): ${s.body}`);
   L.push('', `## ${c.results.eyebrow}`, '', `### ${c.results.heading}`, '');
-  if (c.results.chart) {
-    const ch = c.results.chart;
-    const kindLabel = (b) => (ch.legend?.find((l) => l.kind === (b.kind ?? 'after'))?.label);
-    const twoKinds = new Set(ch.bars.map((b) => b.kind ?? 'after')).size > 1 && ch.legend;
-    L.push(`${ch.title}: ${ch.bars.map((b) => { const n = b.v.toLocaleString('en-US'); const l = b.label && twoKinds ? `${b.label} (${kindLabel(b)})` : b.label; return l ? `${l} ${n}` : n; }).join(', ')}.`, '');
+  for (const row of [{ chart: c.results.chart, stats: c.results.stats }, ...(c.results.more ?? [])]) {
+    const ch = row.chart;
+    if (ch) {
+      const kindLabel = (b) => (ch.legend?.find((l) => l.kind === (b.kind ?? 'after'))?.label);
+      const twoKinds = new Set(ch.bars.map((b) => b.kind ?? 'after')).size > 1 && ch.legend;
+      L.push(`${ch.title}: ${ch.bars.map((b) => { const n = b.v.toLocaleString('en-US'); const l = b.label && twoKinds ? `${b.label} (${kindLabel(b)})` : b.label; return l ? `${l} ${n}` : n; }).join(', ')}.`, '');
+    }
+    for (const s of row.stats) L.push(`- **${s.value}** ${s.label}`);
+    L.push('');
   }
-  for (const s of c.results.stats) L.push(`- **${s.value}** ${s.label}`);
-  L.push('', c.results.source, '');
+  L.push(c.results.source, '');
   if (c.quote) L.push(`> “${c.quote.text}”`, '>', `> ${c.quote.name}, ${c.quote.role}`, '');
   if (c.status) L.push('## Where it is now', '', c.status, '');
   L.push(`[Book a 30-minute call](https://cal.com/shane-gring/30min) · [${c.next.text.replace(/\s*→$/, '')}](${site}${c.next.href})`, '');

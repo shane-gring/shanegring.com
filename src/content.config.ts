@@ -2,6 +2,12 @@ import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
 const text = z.string().min(1);
+const chart = z.object({
+  title: text,
+  bars: z.array(z.object({ v: z.number(), label: z.string().optional(), kind: z.enum(['before', 'gap', 'after']).optional() })),
+  showValues: z.boolean().optional(),
+  legend: z.array(z.object({ kind: z.enum(['before', 'gap', 'after']), label: text })).optional(),
+});
 
 const caseStudies = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/content/case-studies' }),
@@ -73,13 +79,10 @@ const cases = defineCollection({
     results: z.object({
       eyebrow: text,
       heading: text,
-      chart: z.object({
-        title: text,
-        bars: z.array(z.object({ v: z.number(), label: z.string().optional(), kind: z.enum(['before', 'gap', 'after']).optional() })),
-        showValues: z.boolean().optional(),
-        legend: z.array(z.object({ kind: z.enum(['before', 'gap', 'after']), label: text })).optional(),
-      }).optional(),
+      chart: chart.optional(),
       stats: z.array(z.object({ value: text, label: text })).min(1).max(4),
+      // Extra chart + stats rows under the first (e.g. one row per site).
+      more: z.array(z.object({ chart, stats: z.array(z.object({ value: text, label: text })).min(1).max(4) })).optional(),
       source: text,
     }),
     quote: z.object({ text: text, name: text, role: text, photo: z.string().optional() }).optional(),
