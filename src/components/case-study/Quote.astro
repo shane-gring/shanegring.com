@@ -1,15 +1,18 @@
 ---
 // Placeholder quotes render grey and carry data-placeholder so they are easy to find.
-interface Props { text: string; name: string; role: string; placeholder: boolean; }
-const { text, name, role, placeholder } = Astro.props;
+interface Props { text: string; name: string; role: string; placeholder: boolean; photo?: string; }
+const { text, name, role, placeholder, photo } = Astro.props;
 ---
 <section class="section">
   <div class="wrap">
     <figure class:list={['card', 'card--strong', 'cs-quote', placeholder && 'cs-quote--placeholder']} data-placeholder={placeholder ? '' : undefined}>
       {placeholder ? <p class="cs-quote__text">{text}</p> : <blockquote class="cs-quote__text">{text}</blockquote>}
       <figcaption>
-        <span class="cs-quote__name">{name}</span>
-        <span class="cs-quote__role">{role}</span>
+        {photo && <img class="cs-quote__photo" src={photo} alt="" width="56" height="56" loading="lazy" />}
+        <span class="cs-quote__who">
+          <span class="cs-quote__name">{name}</span>
+          <span class="cs-quote__role">{role}</span>
+        </span>
       </figcaption>
     </figure>
   </div>
@@ -19,7 +22,9 @@ const { text, name, role, placeholder } = Astro.props;
   .cs-quote { margin: 0; max-width: 1000px; display: flex; flex-direction: column; gap: 28px; }
   .cs-quote__text { margin: 0; font-size: clamp(22px, 2.6vw, 32px); line-height: 1.44; letter-spacing: -.01em; color: var(--color-ink); }
   .cs-quote--placeholder .cs-quote__text { color: var(--color-placeholder); }
-  figcaption { display: flex; flex-direction: column; gap: 4px; }
+  figcaption { display: flex; align-items: center; gap: 16px; }
+  .cs-quote__photo { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+  .cs-quote__who { display: flex; flex-direction: column; gap: 4px; }
   .cs-quote__name { font-size: 16px; line-height: 20px; font-weight: 600; color: var(--color-ink); }
   .cs-quote__role { font-size: 15px; line-height: 18px; color: var(--color-ink-2); }
 </style>

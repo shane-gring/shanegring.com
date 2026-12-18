@@ -44,6 +44,7 @@ const caseStudies = defineCollection({
       name: z.string(),
       role: z.string(),
       placeholder: z.boolean(),
+      photo: z.string().optional(),
     }),
     // Shown on /work/ and the homepage; filled in after extraction.
     list: z.object({ tag: text, summary: text }).optional(),
