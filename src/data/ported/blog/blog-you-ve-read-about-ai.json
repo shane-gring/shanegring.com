@@ -8,7 +8,7 @@
  "twitterCard": "summary_large_image",
  "twitterTitle": "You've read about AI",
  "twitterDescription": "But the setup is still waiting.",
- "ogImage": "https://shanegring.com/og-social.png",
+ "ogImage": "https://shanegring.com/og-card.png",
  "keywords": null,
  "noindex": false,
  "extraHead": [
@@ -33,7 +33,7 @@
      "datePublished": "2026-10-13",
      "dateModified": "2026-10-13",
      "mainEntityOfPage": "https://shanegring.com/blog/you-ve-read-about-ai",
-     "image": "https://shanegring.com/og-social.png",
+     "image": "https://shanegring.com/og-card.png",
      "isPartOf": {
       "@type": "Blog",
       "@id": "https://shanegring.com/blog/#blog",

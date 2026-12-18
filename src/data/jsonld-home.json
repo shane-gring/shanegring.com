@@ -188,7 +188,7 @@
     "about": {
      "@id": "https://shanegring.com/#person"
     },
-    "primaryImageOfPage": "https://shanegring.com/og-social.png",
+    "primaryImageOfPage": "https://shanegring.com/og-card.png",
     "inLanguage": "en-US",
     "speakable": {
      "@type": "SpeakableSpecification",

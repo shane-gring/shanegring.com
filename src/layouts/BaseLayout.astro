@@ -32,7 +32,7 @@ interface Props {
 const {
   title, description, canonical, canvas = 'home', ogType = 'website',
   ogTitle = title, ogDescription = description, twitterTitle = ogTitle, twitterDescription = ogDescription,
-  twitterCard = 'summary_large_image', ogImage = 'https://shanegring.com/og-social.png', keywords,
+  twitterCard = 'summary_large_image', ogImage = 'https://shanegring.com/og-card.png', keywords,
   noindex = false, robots, ogImageAlt = 'Shane Gring: Operations for growing businesses, without hiring a COO or CMO', jsonLd,
 } = Astro.props;
 const robotsContent = robots ?? (noindex ? 'noindex, follow' : 'index, follow');
