@@ -141,10 +141,20 @@ const steps = [
   </Section>
 
   <Section>
-    <TwoCol wide eyebrow="Handled · Small business websites" title="A website you help build. One step a week." bold>
-      <p class="body-xl" style="color:#26262c">Each week for 12 weeks I send one step of about 15 minutes: a choice, a few questions, or a draft to approve. You decide, I build. $1,500, hosting included.</p>
-      <div style="margin-top:32px"><Button href="/handled" large>See how Handled works →</Button></div>
-    </TwoCol>
+    <div class="card card--raised hd-card">
+      <div class="hd-card__head">
+        <p class="hd-card__tag">Special offer</p>
+        <Eyebrow>Handled · Small business websites</Eyebrow>
+        <h2 class="h2 h2--bold">A website you help build. One step a week.</h2>
+      </div>
+      <div class="hd-card__body">
+        <p class="body-lg" style="color:#26262c;margin:0">Each week for 12 weeks I send one step of about 15 minutes: a choice, a few questions, or a draft to approve. You decide, I build.</p>
+        <div class="hd-card__cta">
+          <Button href="/handled" large>See how Handled works →</Button>
+          <p class="hd-card__price"><b>$1,500</b> for 12 weeks, hosting included</p>
+        </div>
+      </div>
+    </div>
   </Section>
 
   <Section dark>
@@ -168,6 +178,19 @@ const steps = [
   .home-hero__lede { max-width: 620px; }
   :global(.home-hero__card) { width: min(920px, 100%); margin-top: 36px; }
   .home-hero__col { z-index: 1; }
+
+  /* Handled: the one offer on the page, so it sits in a raised card. */
+  .hd-card { display: grid; gap: 28px; padding: clamp(28px, 4.5vw, 56px); }
+  .hd-card__head { display: flex; flex-direction: column; gap: 12px; }
+  .hd-card__head .h2 { margin: 0; }
+  .hd-card__tag { align-self: flex-start; margin: 0 0 4px; padding: 5px 10px; border-radius: 999px; background: var(--color-ink); color: #fff; font-size: 12px; line-height: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+  .hd-card__body { display: flex; flex-direction: column; gap: 28px; }
+  .hd-card__cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
+  .hd-card__price { margin: 0; font-size: 15px; line-height: 20px; color: var(--color-ink-2); }
+  .hd-card__price b { font-size: 22px; line-height: 26px; font-weight: 700; color: var(--color-ink); margin-right: 4px; }
+  @media (min-width: 900px) {
+    .hd-card { grid-template-columns: minmax(0, 420px) minmax(0, 1fr); column-gap: clamp(48px, 7vw, 120px); align-items: center; }
+  }
 
   .cloud { position: absolute; z-index: 0; display: none; pointer-events: none; }
   @media (min-width: 1024px) { .cloud { display: block; } }
