@@ -1,29 +1,30 @@
 ---
-// Booking card from the Paper homepage/contact. The days and times are an illustrative
-// preview (static); every slot links to the live cal.com page.
+// Booking card from the Paper homepage/contact. A client script fills the days and times
+// from Cal.com's public slots API; each time opens cal.com with that slot picked. The static
+// markup below is the no-JS / API-failure fallback, and every fallback slot links to cal.com.
 interface Props { variant?: 'home' | 'contact' | 'strip'; class?: string; }
 const { variant = 'contact', class: cls = '' } = Astro.props;
 const url = 'https://cal.com/shane-gring/30min';
 const days = [['MON', '7'], ['TUE', '8'], ['WED', '9'], ['THU', '10'], ['FRI', '11']];
 const times = ['9:30 am', '11:00 am', '2:00 pm'];
 ---
-<div class:list={['card', 'card--raised', 'bk', `bk--${variant}`, cls]}>
+<div class:list={['card', 'card--raised', 'bk', `bk--${variant}`, cls]} data-bk data-cal-user="shane-gring" data-cal-event="30min">
   <div class="bk__top">
     <p class="eyebrow eyebrow--sm">30-minute call</p>
     <h2 class="bk__title">Tell me what you've outgrown.</h2>
     <div class="bk__meta">
       <span><svg width="14" height="14" viewBox="0 0 14 14" shape-rendering="crispEdges" aria-hidden="true"><rect x="1" y="1" width="12" height="12" fill="none" stroke="#111" stroke-width="1.5"/><rect x="6" y="3" width="2" height="5" fill="#111"/><rect x="6" y="7" width="4" height="2" fill="#111"/></svg>30 min</span>
       <span><svg width="16" height="12" viewBox="0 0 16 12" shape-rendering="crispEdges" aria-hidden="true"><rect x="1" y="1" width="10" height="10" fill="none" stroke="#111" stroke-width="1.5"/><rect x="11" y="4" width="4" height="4" fill="#111"/></svg>Video call</span>
-      <span class="bk__tz">Eastern Time</span>
+      <span class="bk__tz" data-bk-tz>Eastern Time</span>
     </div>
-    <div class="bk__month"><strong>December 2026</strong><span aria-hidden="true">‹ ›</span></div>
+    <div class="bk__month"><strong data-bk-month>December 2026</strong><span class="bk__nav"><button type="button" data-bk-prev aria-label="Earlier days" disabled>‹</button><button type="button" data-bk-next aria-label="Later days" disabled>›</button></span></div>
   </div>
-  <div class="bk__days" aria-hidden="true">
+  <div class="bk__days" data-bk-days aria-hidden="true">
     {days.map(([d, n], i) => (
       <div class:list={['bk__day', i === 1 && 'is-on']}><span>{d}</span><b>{n}</b></div>
     ))}
   </div>
-  <div class="bk__slots">
+  <div class="bk__slots" data-bk-slots>
     {times.map((t) => <a href={url}>{t}</a>)}
   </div>
   <p class="bk__note">Pick a time. Bring what's stuck.</p>
@@ -38,10 +39,14 @@ const times = ['9:30 am', '11:00 am', '2:00 pm'];
   .bk__meta span { display: inline-flex; align-items: center; gap: 6px; }
   .bk__tz { color: var(--color-ink-3); }
   .bk__month { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; font-size: 15px; line-height: 18px; }
-  .bk__month span { color: var(--color-ink-3); }
+  .bk__nav { display: inline-flex; gap: 2px; }
+  .bk__nav button { appearance: none; background: none; border: 0; padding: 0 6px; font: inherit; color: var(--color-ink); cursor: pointer; }
+  .bk__nav button:disabled { color: var(--color-ink-3); opacity: .4; cursor: default; }
   .bk__days { display: flex; justify-content: space-between; padding-block: 14px; }
   .bk--home .bk__days { border-block: 1px solid var(--color-line); }
   .bk__day { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 52px; flex-shrink: 0; padding-block: 0; border-radius: 8px; font-size: 12px; line-height: 16px; color: var(--color-ink-3); }
+  button.bk__day { appearance: none; background: none; border: 0; font: inherit; cursor: pointer; padding-block: 6px; }
+  button.bk__day:not(.is-on):hover b { text-decoration: underline; }
   .bk__day b { font-size: 18px; line-height: 22px; font-weight: 600; color: var(--color-ink); }
   .bk__day.is-on { background: var(--color-ink); padding-block: 6px; color: #bbb; }
   .bk__day.is-on b { color: #fff; }
@@ -69,3 +74,70 @@ const times = ['9:30 am', '11:00 am', '2:00 pm'];
     .bk--strip .bk__days { border-block: 1px solid var(--color-line); }
   }
 </style>
+
+<script>
+  const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  const ymd = (d: Date) => new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
+  const PAGE = 5;
+
+  async function init(card: HTMLElement) {
+    const user = card.dataset.calUser!, event = card.dataset.calEvent!;
+    const base = `https://cal.com/${user}/${event}`;
+    const start = new Date(), end = new Date(start.getTime() + 35 * 864e5);
+    let data: Record<string, { start: string }[]>;
+    try {
+      const q = new URLSearchParams({ username: user, eventTypeSlug: event, start: ymd(start), end: ymd(end), timeZone: tz });
+      const res = await fetch(`https://api.cal.com/v2/slots?${q}`, { headers: { 'cal-api-version': '2024-09-04' } });
+      if (!res.ok) return;
+      data = (await res.json()).data;
+    } catch { return; }
+    const days = Object.keys(data || {}).filter((d) => data[d]?.length).sort();
+    if (!days.length) return;
+
+    const $ = (sel: string) => card.querySelector<HTMLElement>(sel)!;
+    const daysEl = $('[data-bk-days]'), slotsEl = $('[data-bk-slots]'), monthEl = $('[data-bk-month]');
+    const prev = $('[data-bk-prev]') as HTMLButtonElement, next = $('[data-bk-next]') as HTMLButtonElement;
+    const tzName = new Intl.DateTimeFormat('en-US', { timeZone: tz, timeZoneName: 'longGeneric' }).formatToParts(start).find((p) => p.type === 'timeZoneName')?.value;
+    if (tzName) $('[data-bk-tz]').textContent = tzName;
+    const asDate = (d: string) => new Date(`${d}T12:00:00Z`);
+    const fmt = (o: Intl.DateTimeFormatOptions) => (d: string) => new Intl.DateTimeFormat('en-US', { ...o, timeZone: 'UTC' }).format(asDate(d));
+    const dow = fmt({ weekday: 'short' }), dnum = fmt({ day: 'numeric' }), mon = fmt({ month: 'long', year: 'numeric' });
+    const time = new Intl.DateTimeFormat('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit' });
+
+    let page = 0, sel = days[0];
+    daysEl.removeAttribute('aria-hidden');
+    daysEl.setAttribute('role', 'group');
+    daysEl.setAttribute('aria-label', 'Days with open times');
+
+    const pick = (list: { start: string }[]) => list.length <= 3 ? list : [list[0], list[Math.floor(list.length / 2)], list[list.length - 1]];
+
+    function render() {
+      const shown = days.slice(page * PAGE, page * PAGE + PAGE);
+      monthEl.textContent = mon(sel);
+      prev.disabled = page === 0;
+      next.disabled = (page + 1) * PAGE >= days.length;
+      daysEl.replaceChildren(...shown.map((d) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'bk__day' + (d === sel ? ' is-on' : '');
+        b.setAttribute('aria-pressed', String(d === sel));
+        b.setAttribute('aria-label', new Intl.DateTimeFormat('en-US', { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(asDate(d)));
+        b.innerHTML = `<span>${dow(d).toUpperCase()}</span><b>${dnum(d)}</b>`;
+        b.addEventListener('click', () => { sel = d; render(); });
+        return b;
+      }));
+      slotsEl.replaceChildren(...pick(data[sel]).map(({ start: s }) => {
+        const a = document.createElement('a');
+        const q = new URLSearchParams({ date: sel, month: sel.slice(0, 7), slot: new Date(s).toISOString() });
+        a.href = `${base}?${q}`;
+        a.textContent = time.format(new Date(s)).toLowerCase();
+        return a;
+      }));
+    }
+    prev.addEventListener('click', () => { page--; sel = days[page * PAGE]; render(); });
+    next.addEventListener('click', () => { page++; sel = days[page * PAGE]; render(); });
+    render();
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-bk]').forEach(init);
+</script>

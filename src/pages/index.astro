@@ -3,11 +3,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Eyebrow from '../components/Eyebrow.astro';
 import Section from '../components/Section.astro';
 import TwoCol from '../components/TwoCol.astro';
-import Button from '../components/Button.astro';
 import BookingCard from '../components/BookingCard.astro';
 import ld from '../data/jsonld-home.json';
 
-const BOOK = 'https://cal.com/shane-gring/30min';
 
 // Proof lines (Paper D8). The logo stands in for the client's name at the start of the
 // sentence. Logo height and vertical offset are in em so they track the line's font size.
@@ -29,8 +27,8 @@ const proof = [
     result: ['Now AI drafts the player cards, and ', '856 players', ' sit in one searchable database.'] },
 ];
 const quotes = [
-  { text: '“Thank you for helping me bring the design to life, building everything behind it, and still being there as we keep making the site better. I’m really proud of what we built together.”', initials: 'KK', name: 'Kristina Krissakova', role: 'Associate Practice Leader, Sales and Marketing, Citadel EHS' },
-  { text: '“He’d sit in a strategy session and see the org chart we’d need three years out, then walk into the next meeting and ship the thing we needed Friday.”', initials: 'LJ', name: 'Lindsay Jacobs', role: 'CMO, International WELL Building Institute' },
+  { text: '“Thank you for helping me bring the design to life, building everything behind it, and still being there as we keep making the site better. I’m really proud of what we built together.”', initials: 'KK', photo: '/images/people/kristina-krissakova.webp', name: 'Kristina Krissakova', role: 'Associate Practice Leader, Sales and Marketing, Citadel EHS' },
+  { text: '“He’d sit in a strategy session and see the org chart we’d need three years out, then walk into the next meeting and ship the thing we needed Friday.”', initials: 'LJ', photo: '/images/people/lindsay-jacobs.webp', name: 'Lindsay Jacobs', role: 'CMO, International WELL Building Institute' },
 ];
 // Hero sky: pixel clouds. x = left edge in vw (also feeds the drift animation's --x), y = top in px,
 // s = scale, shape a = big 160x48, b = small 96x40. m = also shown on phones.
@@ -84,8 +82,7 @@ const steps = [
         <div><p class="home-hero__name">Shane Gring</p><p class="home-hero__role">Technical operations partner</p></div>
       </div>
       <h1 class="h1 home-hero__h1">Your business grew. The <u class="hero-u">systems</u> under it didn't.</h1>
-      <p class="lede home-hero__lede">Most owners feel the problem before they can name it. I move businesses off the tools and processes they've outgrown and onto systems built for their next stage of growth.</p>
-      <div class="home-hero__cta"><Button href={BOOK} large>Book a 30-minute call →</Button></div>
+      <p class="lede home-hero__lede">I move businesses off the tools and processes they've outgrown and onto systems built for their next stage of growth.</p>
       <BookingCard variant="strip" class="home-hero__card" />
     </div>
   </section>
@@ -117,7 +114,9 @@ const steps = [
         <figure class="quote">
           <blockquote class="quote__text">{q.text}</blockquote>
           <figcaption class="quote__who">
-            <span class="quote__avatar" aria-hidden="true">{q.initials}</span>
+            {q.photo
+              ? <img class="quote__avatar" src={q.photo} alt="" width="44" height="44" loading="lazy" />
+              : <span class="quote__avatar" aria-hidden="true">{q.initials}</span>}
             <span><b class="quote__name">{q.name}</b> <span class="quote__role">{q.role}</span></span>
           </figcaption>
         </figure>
@@ -162,7 +161,6 @@ const steps = [
   .home-hero__h1 { max-width: 1060px; font-size: clamp(36px, 5vw, 68px); line-height: 1.05; }
   @media (min-width: 1024px) { .home-hero__h1 { text-wrap: wrap; } }
   .home-hero__lede { max-width: 620px; }
-  .home-hero__cta { padding-top: 4px; }
   :global(.home-hero__card) { width: min(920px, 100%); margin-top: 36px; }
   .home-hero__col { z-index: 1; }
   .cloud { position: absolute; z-index: 0; display: none; pointer-events: none; }
@@ -187,6 +185,7 @@ const steps = [
   .quote__text { margin: 0; font-size: clamp(19px, 1.8vw, 22px); line-height: 1.45; font-weight: 500; letter-spacing: -.01em; color: var(--color-ink); }
   .quote__who { display: flex; align-items: center; gap: 14px; font-size: 14px; line-height: 20px; }
   .quote__avatar { width: 44px; height: 44px; border-radius: 50%; background: rgba(17,17,17,.07); display: grid; place-items: center; font-size: 13px; font-weight: 600; color: var(--color-ink-3); flex-shrink: 0; }
+  img.quote__avatar { object-fit: cover; }
   .quote__name { font-weight: 600; color: var(--color-ink); }
   .quote__role { color: #555; }
   @media (max-width: 899px) { .quotes { flex-direction: column; gap: 48px; } }
