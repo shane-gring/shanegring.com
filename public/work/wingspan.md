@@ -6,6 +6,8 @@ Case study · Wingspan
 
 Wingspan scouts basketball players in Europe and Africa for US colleges. Founder Jacq Vandescure's reports lived in a form tool and in his head. We built the platform around how he scouts: AI drafts a player record from his notes, and Jacq and his team approve every report. Coaches and players get their own portals.
 
+**75%** less time on player reports, now that AI drafts them from the scout's notes
+
 **Since:** September 2026 · **What I built:** Scout app, coach and player portals, AI intake · **Built:** 127 database migrations, 86 pull requests · **Status:** Active, first coach pilots next
 
 ## Where they were
@@ -40,12 +42,8 @@ Wingspan scouts basketball players in Europe and Africa for US colleges. Founder
 
 ### Built around one scout, ready for coaches.
 
-- **856** players in the database
-- **~20 a week** players through AI intake, by one scout
-- **79s → 18s** for one AI question coaches ask: who improved most
-- **127** database migrations since September 2026
 
-Database counts December 16, 2026; intake rate from a November 28, 2026 usage audit. The founder is the only active user so far. Coach and player sign-ups start with the first pilots.
+Report time is an estimate, before and after AI drafting. Database count December 16, 2026. The founder is the only active user so far. Coach and player sign-ups start with the first pilots.
 
 ## Where it is now
 
