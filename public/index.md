@@ -14,7 +14,7 @@ Most owners feel the problem before they can name it. I move businesses off the 
 
 Growing faster than your systems? So were they.
 
-- [Citadel EHS kept losing buyers who searched for EHS consultants. After the rebuild, average weekly clicks from Google went from **112 to 168**. →](https://shanegring.com/work/citadel-ehs)
+- [Citadel EHS kept losing buyers who searched for EHS consultants. After the rebuild, search visits rose **37%** year over year. →](https://shanegring.com/work/citadel-ehs)
 - [WELL lived in a 400-page document, so every question went to staff. Now **300,000 people** use it through self-service. →](https://shanegring.com/work/iwbi)
 - [TeamBuildr had outgrown the off-the-shelf tools its sites ran on. Now it owns them, and its template site brings in **about 15 leads a day**. →](https://shanegring.com/work/teambuildr)
 - [Dream Rentals had listings that contradicted each other across 101 homes. Now three sites read from one source, and the mobile speed score went from **42 to 97**. →](https://shanegring.com/work/dream-rentals)

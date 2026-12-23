@@ -1,0 +1,135 @@
+---
+// Line chart for case-study results (e.g. this year against last year).
+// SVG draws grid + lines (stretched to the box, strokes kept at 2px); labels, dots and
+// the hover tooltip are HTML so text and markers never distort.
+interface Series { label: string; short?: string; kind: 'before' | 'after'; values: number[] }
+interface Props { chart: { title: string; x: string[]; series: Series[]; unit?: string } }
+const { chart } = Astro.props;
+const n = chart.x.length;
+const max = Math.max(...chart.series.flatMap((s) => s.values));
+const raw = max / 4;
+const mag = 10 ** Math.floor(Math.log10(raw));
+const step = ([1, 2, 2.5, 5, 10].find((m) => m * mag >= raw) ?? 10) * mag;
+const top = Math.ceil(max / step) * step;
+const ticks = Array.from({ length: Math.round(top / step) + 1 }, (_, i) => i * step);
+const px = (i: number) => (n === 1 ? 50 : (i / (n - 1)) * 100);
+const py = (v: number) => (1 - v / top) * 100;
+const fmt = (v: number) => v.toLocaleString('en-US');
+// Direct labels at the line ends, nudged apart so they never overlap (box is 220px tall).
+const H = 220, GAP = 18;
+const ends = chart.series.map((s, k) => ({ k, y: (py(s.values[n - 1]) / 100) * H })).sort((a, b) => a.y - b.y);
+for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < GAP) ends[i].y = ends[i - 1].y + GAP;
+const endY = Object.fromEntries(ends.map((e) => [e.k, e.y]));
+const unit = chart.unit ?? '';
+const aria = `${chart.title}. ` + chart.series.map((s) => `${s.label}: ${s.values.map((v, i) => `${chart.x[i]} ${fmt(v)}`).join(', ')}`).join('. ');
+const data = JSON.stringify({ x: chart.x, unit, series: chart.series.map((s) => ({ label: s.label, kind: s.kind, values: s.values, y: s.values.map(py) })), px: chart.x.map((_, i) => px(i)) });
+---
+<figure class="cs-chart lc">
+  <figcaption>{chart.title}</figcaption>
+  <div class="lc__plot" data-lc={data}>
+    {ticks.map((t) => <span class="lc__ytick" style={`top:${py(t)}%`} aria-hidden="true">{fmt(t)}</span>)}
+    <svg class="lc__svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      {ticks.map((t) => <line class:list={['lc__grid', t === 0 && 'lc__grid--base']} x1="0" x2="100" y1={py(t)} y2={py(t)} />)}
+      {[...chart.series].sort((a, b) => (a.kind === 'before' ? 0 : 1) - (b.kind === 'before' ? 0 : 1)).map((s) => (
+        <polyline class={`lc__line lc__line--${s.kind}`} points={s.values.map((v, i) => `${px(i)},${py(v)}`).join(' ')} />
+      ))}
+    </svg>
+    {chart.series.map((s, k) => (
+      <>
+        <span class={`lc__dot lc__dot--${s.kind} lc__dot--end`} style={`left:${px(n - 1)}%;top:${py(s.values[n - 1])}%`} aria-hidden="true"></span>
+        <span class="lc__end" style={`top:${endY[k]}px`} aria-hidden="true">{s.short ?? s.label}</span>
+      </>
+    ))}
+    <span class="lc__cross" hidden></span>
+    {chart.series.map((s) => <span class={`lc__dot lc__dot--${s.kind} lc__dot--hover`} hidden></span>)}
+    <div class="lc__tip" role="status" hidden></div>
+    <div class="lc__hit" tabindex="0" role="img" aria-label={aria}></div>
+  </div>
+  <div class="lc__x" aria-hidden="true">
+    {chart.x.map((l, i) => <span style={`left:${px(i)}%`}>{l}</span>)}
+  </div>
+  <ul class="lc__legend">
+    {[...chart.series].sort((a, b) => (a.kind === 'after' ? 0 : 1) - (b.kind === 'after' ? 0 : 1)).map((s) => <li><i class={`lc__key lc__key--${s.kind}`}></i>{s.label}</li>)}
+  </ul>
+  <table class="visually-hidden">
+    <caption>{chart.title}</caption>
+    <thead><tr><th scope="col">Week of</th>{chart.series.map((s) => <th scope="col">{s.label}</th>)}</tr></thead>
+    <tbody>{chart.x.map((l, i) => <tr><th scope="row">{l}</th>{chart.series.map((s) => <td>{fmt(s.values[i])}</td>)}</tr>)}</tbody>
+  </table>
+</figure>
+
+<script>
+  type D = { x: string[]; unit: string; px: number[]; series: { label: string; kind: string; values: number[]; y: number[] }[] };
+  document.querySelectorAll<HTMLElement>('[data-lc]').forEach((plot) => {
+    const d: D = JSON.parse(plot.dataset.lc!);
+    const hit = plot.querySelector<HTMLElement>('.lc__hit')!;
+    const cross = plot.querySelector<HTMLElement>('.lc__cross')!;
+    const tip = plot.querySelector<HTMLElement>('.lc__tip')!;
+    const dots = [...plot.querySelectorAll<HTMLElement>('.lc__dot--hover')];
+    const n = d.x.length;
+    let cur = -1;
+    const show = (i: number) => {
+      cur = i;
+      const x = d.px[i];
+      cross.hidden = false; cross.style.left = `${x}%`;
+      dots.forEach((el, k) => { el.hidden = false; el.style.left = `${x}%`; el.style.top = `${d.series[k].y[i]}%`; });
+      const rows = d.series
+        .map((s) => `<div class="lc__tip-row"><i class="lc__key lc__key--${s.kind}"></i><span>${s.label}</span><b>${s.values[i].toLocaleString('en-US')}${d.unit}</b></div>`)
+        .join('');
+      tip.innerHTML = `<p class="lc__tip-h">Week of ${d.x[i]}</p>${rows}`;
+      tip.hidden = false;
+      // Keep the tooltip inside the plot: flip to the left of the crosshair past the midpoint.
+      tip.style.left = x > 50 ? '' : `calc(${x}% + 12px)`;
+      tip.style.right = x > 50 ? `calc(${100 - x}% + 12px)` : '';
+    };
+    const hide = () => { cur = -1; cross.hidden = true; tip.hidden = true; dots.forEach((el) => (el.hidden = true)); };
+    const idx = (e: PointerEvent) => {
+      const r = hit.getBoundingClientRect();
+      return Math.max(0, Math.min(n - 1, Math.round(((e.clientX - r.left) / r.width) * (n - 1))));
+    };
+    hit.addEventListener('pointermove', (e) => { const i = idx(e); if (i !== cur) show(i); });
+    hit.addEventListener('pointerdown', (e) => show(idx(e)));
+    hit.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') hide(); });
+    hit.addEventListener('focus', () => show(cur < 0 ? n - 1 : cur));
+    hit.addEventListener('blur', hide);
+    hit.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); show(Math.min(n - 1, cur + 1)); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); show(Math.max(0, cur - 1)); }
+      else if (e.key === 'Escape') hide();
+    });
+  });
+</script>
+
+<style>
+  .lc { --lc-after: #1d2c41; --lc-before: #7a8390; flex: 1 1 0; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+  .lc figcaption { font-size: 15px; line-height: 22px; font-weight: 600; color: var(--color-ink); }
+  .lc__legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; line-height: 18px; color: #555; }
+  .lc__legend li { display: flex; align-items: center; gap: 8px; }
+  .lc__plot { position: relative; height: 220px; margin: 8px 40px 0 36px; }
+  .lc__svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .lc__grid { stroke: rgba(17,17,17,.1); stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .lc__grid--base { stroke: rgba(17,17,17,.3); }
+  .lc__line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+  .lc__line--after { stroke: var(--lc-after); }
+  .lc__line--before { stroke: var(--lc-before); }
+  .lc__ytick { position: absolute; right: calc(100% + 8px); transform: translateY(-50%); font-size: 12px; line-height: 16px; color: #555; font-variant-numeric: tabular-nums; }
+  .lc__end { position: absolute; left: calc(100% + 8px); transform: translateY(-50%); font-size: 12px; line-height: 16px; font-weight: 600; color: var(--color-ink); white-space: nowrap; }
+  .lc__dot { position: absolute; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; box-shadow: 0 0 0 2px #fff; pointer-events: none; }
+  .lc__dot--after { background: var(--lc-after); }
+  .lc__dot--before { background: var(--lc-before); }
+  .lc__cross { position: absolute; top: 0; bottom: 0; width: 1px; margin-left: -.5px; background: rgba(17,17,17,.35); pointer-events: none; }
+  .lc__hit { position: absolute; inset: -8px 0; cursor: crosshair; outline: none; touch-action: pan-y; }
+  .lc__hit:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 4px; border-radius: 4px; }
+  .lc__tip { position: absolute; top: 0; z-index: 2; min-width: 168px; padding: 10px 12px; border-radius: 10px; background: #fff; box-shadow: 0 1px 2px rgba(17,17,17,.08), 0 8px 24px -8px rgba(17,17,17,.25); pointer-events: none; }
+  .lc__x { position: relative; height: 18px; margin: 0 40px 0 36px; }
+  .lc__x span { position: absolute; transform: translateX(-50%); font-size: 13px; line-height: 18px; color: #555; white-space: nowrap; }
+  .lc :global(.lc__tip-h) { margin: 0 0 6px; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--color-ink); }
+  .lc :global(.lc__tip-row) { display: flex; align-items: center; gap: 8px; font-size: 13px; line-height: 20px; color: #555; }
+  .lc :global(.lc__tip-row b) { margin-left: auto; font-weight: 600; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+  .lc :global(.lc__key) { display: inline-block; flex: none; width: 14px; height: 2px; border-radius: 1px; }
+  .lc :global(.lc__key--after) { background: var(--lc-after); }
+  .lc :global(.lc__key--before) { background: var(--lc-before); }
+  @media (max-width: 520px) {
+    .lc__x span:nth-child(even) { visibility: hidden; }
+  }
+</style>

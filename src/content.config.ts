@@ -8,6 +8,13 @@ const chart = z.object({
   showValues: z.boolean().optional(),
   legend: z.array(z.object({ kind: z.enum(['before', 'gap', 'after']), label: text })).optional(),
 });
+// Line chart: one value per x label per series (e.g. this year against last year).
+const lineChart = z.object({
+  title: text,
+  x: z.array(text).min(2),
+  series: z.array(z.object({ label: text, short: text.optional(), kind: z.enum(['before', 'after']), values: z.array(z.number()) })).min(1).max(4),
+  unit: text.optional(),
+});
 
 const caseStudies = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/content/case-studies' }),
@@ -80,7 +87,7 @@ const cases = defineCollection({
     results: z.object({
       eyebrow: text,
       heading: text,
-      chart: chart.optional(),
+      chart: z.union([chart, lineChart]).optional(),
       stats: z.array(z.object({ value: text, label: text })).min(1).max(4),
       // Extra chart + stats rows under the first (e.g. one row per site).
       more: z.array(z.object({ chart, stats: z.array(z.object({ value: text, label: text })).min(1).max(4) })).optional(),

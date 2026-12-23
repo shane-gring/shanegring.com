@@ -2,10 +2,11 @@
 // Case study page (Paper C1 to C7). Data: src/content/cases/<slug>.json.
 import type { CollectionEntry } from 'astro:content';
 import Button from './Button.astro';
+import LineChart from './case-study/LineChart.astro';
 interface Props { c: CollectionEntry<'cases'>['data'] }
 const { c } = Astro.props;
 const BOOK = 'https://cal.com/shane-gring/30min';
-type Chart = NonNullable<typeof c.results.chart>;
+type Chart = Extract<NonNullable<typeof c.results.chart>, { bars: unknown }>;
 // Results rows: the first chart + stats, then any extra rows (results.more).
 const rows = [{ chart: c.results.chart, stats: c.results.stats }, ...(c.results.more ?? [])];
 const maxOf = (ch: Chart) => Math.max(...ch.bars.map((b) => b.v));
@@ -84,6 +85,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
       <div class="cs-head"><p class="eyebrow">{c.results.eyebrow}</p><h2 class="h2">{c.results.heading}</h2></div>
       {rows.map(({ chart, stats }) => chart ? (
         <div class="cs-results">
+          {'series' in chart ? <LineChart chart={chart} /> : (
           <figure class="cs-chart">
             <figcaption>{chart.title}</figcaption>
             <div class:list={['cs-chart__bars', chart.showValues && 'cs-chart__bars--values']} role="img" aria-label={aria(chart)}>
@@ -101,6 +103,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
               <ul class="cs-chart__legend">{chart.legend.map((l) => <li><i class={`cs-chart__bar--${l.kind}`}></i>{l.label}</li>)}</ul>
             )}
           </figure>
+          )}
           <div class="cs-stats cs-stats--side">
             {stats.map((s) => <div><p class="cs-stats__v">{s.value}</p><p>{s.label}</p></div>)}
           </div>

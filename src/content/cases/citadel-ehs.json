@@ -3,7 +3,7 @@
   "client": "Citadel EHS",
   "seo": {
     "title": "Citadel EHS: an award-winning site the team runs | Shane Gring",
-    "description": "How Citadel EHS moved off WordPress to a site its marketing team runs: 709 URLs, a page for every service in every market, and average weekly Google clicks up from 112 to 168."
+    "description": "How Citadel EHS moved off WordPress to a site its marketing team runs: 709 URLs, a page for every service in every market, and search visits up 37% year over year."
   },
   "logo": {
     "src": "/images/home/logos/citadel-ehs.png",
@@ -124,121 +124,60 @@
   ],
   "results": {
     "eyebrow": "What changed",
-    "heading": "Half again as many visits from Google.",
+    "heading": "37% more visits from search than a year before.",
     "chart": {
-      "title": "Weekly clicks from Google search, Jul 18 to Dec 11, 2026",
-      "bars": [
-        {
-          "v": 109,
-          "kind": "before"
-        },
-        {
-          "v": 114,
-          "kind": "before"
-        },
-        {
-          "v": 119,
-          "kind": "before"
-        },
-        {
-          "v": 101,
-          "kind": "before"
-        },
-        {
-          "v": 117,
-          "kind": "before"
-        },
-        {
-          "v": 47,
-          "kind": "gap"
-        },
-        {
-          "v": 37,
-          "kind": "gap"
-        },
-        {
-          "v": 47,
-          "kind": "gap"
-        },
-        {
-          "v": 115,
-          "kind": "after"
-        },
-        {
-          "v": 118,
-          "kind": "after"
-        },
-        {
-          "v": 126,
-          "kind": "after"
-        },
-        {
-          "v": 140,
-          "kind": "after"
-        },
-        {
-          "v": 149,
-          "kind": "after"
-        },
-        {
-          "v": 232,
-          "kind": "after"
-        },
-        {
-          "v": 189,
-          "kind": "after"
-        },
-        {
-          "v": 165,
-          "kind": "after"
-        },
-        {
-          "v": 168,
-          "kind": "after"
-        },
-        {
-          "v": 167,
-          "kind": "after"
-        },
-        {
-          "v": 151,
-          "kind": "after"
-        },
-        {
-          "v": 262,
-          "kind": "after"
-        },
-        {
-          "v": 196,
-          "kind": "after"
-        }
+      "title": "Weekly visits from search, 2026 against the same weeks of 2025",
+      "x": [
+        "Nov 2",
+        "Nov 9",
+        "Nov 16",
+        "Nov 23",
+        "Nov 30",
+        "Dec 7",
+        "Dec 14"
       ],
-      "legend": [
+      "series": [
         {
-          "kind": "before",
-          "label": "Old WordPress site"
-        },
-        {
-          "kind": "gap",
-          "label": "Three-week cutover"
-        },
-        {
+          "label": "2026, new site",
           "kind": "after",
-          "label": "New site"
+          "values": [
+            219,
+            230,
+            286,
+            223,
+            344,
+            299,
+            252
+          ],
+          "short": "2026"
+        },
+        {
+          "label": "2025, old site",
+          "kind": "before",
+          "values": [
+            226,
+            215,
+            219,
+            123,
+            214,
+            191,
+            196
+          ],
+          "short": "2025"
         }
       ]
     },
     "stats": [
       {
-        "value": "112 → 168",
-        "label": "Average weekly clicks from Google: 5 weeks before launch against 13 weeks after."
+        "value": "+37%",
+        "label": "Visits from search, Nov 1 to Dec 22, 2026, against the same weeks of 2025 on the old site."
       },
       {
         "value": "29",
         "label": "Website inquiries in November 2026. 12 came from Google search, and 5 of those started on a location page."
       }
     ],
-    "source": "Sources: Google Search Console weekly site totals; Google Analytics 4 form events and the November 2026 report to Citadel. Averages exclude the cutover weeks, which are shown in the chart."
+    "source": "Sources: Google Analytics 4 search visits (Organic Search sessions) from the old and new site properties, weeks starting Monday; Google Analytics 4 form events and the November 2026 report to Citadel."
   },
   "quote": {
     "text": "Thank you for helping me bring the design to life, building everything behind it, and still being there as we keep making the site better. I’m really proud of what we built together.",

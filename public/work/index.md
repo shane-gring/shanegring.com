@@ -8,7 +8,7 @@ Eleven engagements, from a global building standard to a player-scouting service
 
 ## Featured
 
-[Citadel EHS (2026 SMPS/LA award): An award-winning site Citadel's own team runs. 112 → 168 average weekly clicks from Google after launch. →](https://shanegring.com/work/citadel-ehs)
+[Citadel EHS (2026 SMPS/LA award): An award-winning site Citadel's own team runs. +37% search visits, year over year. →](https://shanegring.com/work/citadel-ehs)
 
 ## Case studies
 
