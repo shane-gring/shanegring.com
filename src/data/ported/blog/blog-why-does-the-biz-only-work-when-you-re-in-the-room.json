@@ -8,7 +8,7 @@
  "twitterCard": "summary_large_image",
  "twitterTitle": "Why does the biz only work when you're in the room?",
  "twitterDescription": "Why does the biz only work when you're in the room?",
- "ogImage": "https://shanegring.com/og-card.png",
+ "ogImage": "https://shanegring.com/og-social.png",
  "keywords": null,
  "noindex": false,
  "extraHead": [
@@ -33,7 +33,7 @@
      "datePublished": "2026-08-20",
      "dateModified": "2026-08-20",
      "mainEntityOfPage": "https://shanegring.com/blog/why-does-the-biz-only-work-when-you-re-in-the-room",
-     "image": "https://shanegring.com/og-card.png",
+     "image": "https://shanegring.com/og-social.png",
      "isPartOf": {
       "@type": "Blog",
       "@id": "https://shanegring.com/blog/#blog",
