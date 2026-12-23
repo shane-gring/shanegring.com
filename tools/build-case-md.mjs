@@ -24,7 +24,10 @@ for (const f of readdirSync(dir).filter((n) => n.endsWith('.json'))) {
   L.push('', `## ${c.results.eyebrow}`, '', `### ${c.results.heading}`, '');
   for (const row of [{ chart: c.results.chart, stats: c.results.stats }, ...(c.results.more ?? [])]) {
     const ch = row.chart;
-    if (ch) {
+    if (ch?.series) {
+      const fmt = (v) => v.toLocaleString('en-US');
+      L.push(`${ch.title} (${ch.x[0]} to ${ch.x[ch.x.length - 1]}): ${ch.series.map((s) => `${s.label} ${s.values.map(fmt).join(', ')}`).join('; ')}.`, '');
+    } else if (ch) {
       const kindLabel = (b) => (ch.legend?.find((l) => l.kind === (b.kind ?? 'after'))?.label);
       const twoKinds = new Set(ch.bars.map((b) => b.kind ?? 'after')).size > 1 && ch.legend;
       L.push(`${ch.title}: ${ch.bars.map((b) => { const n = b.v.toLocaleString('en-US'); const l = b.label && twoKinds ? `${b.label} (${kindLabel(b)})` : b.label; return l ? `${l} ${n}` : n; }).join(', ')}.`, '');

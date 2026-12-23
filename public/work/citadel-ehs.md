@@ -40,7 +40,7 @@ Citadel EHS is an environmental, health and safety consulting firm that had outg
 
 ### 37% more visits from search than a year before.
 
-Weekly visits from search, weeks starting Nov 2 to Dec 14: 2026 (new site) 219, 230, 286, 223, 344, 299, 252; same weeks of 2025 (old site) 226, 215, 219, 123, 214, 191, 196.
+Weekly visits from search, 2026 against the same weeks of 2025 (Nov 2 to Dec 14): 2026, new site 219, 230, 286, 223, 344, 299, 252; 2025, old site 226, 215, 219, 123, 214, 191, 196.
 
 - **+37%** Visits from search, Nov 1 to Dec 22, 2026, against the same weeks of 2025 on the old site.
 - **29** Website inquiries in November 2026. 12 came from Google search, and 5 of those started on a location page.
