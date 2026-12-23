@@ -25,7 +25,7 @@ A consulting firm stuck on WordPress, a building standard locked in a 400-page d
 
 ## What are you trying to figure out?
 
-Thirty minutes. Bring what's stuck. [Book a 30-minute call →](https://cal.com/shane-gring/30min)
+[Book a 30-minute call →](https://cal.com/shane-gring/30min)
 
 ---
 

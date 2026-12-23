@@ -8,7 +8,7 @@ Tell me what's getting in the way. The fastest way in is thirty minutes on my ca
 
 [shane@shanegring.com](mailto:shane@shanegring.com)
 
-30-minute call: Tell me what you've outgrown. 30 min, video call, Eastern Time. Pick a time. Bring what's stuck.
+30-minute call: Tell me what you've outgrown. 30 min, video call, Eastern Time.
 
 [Book a call →](https://cal.com/shane-gring/30min)
 

@@ -8,7 +8,7 @@ Most owners feel the problem before they can name it. I move businesses off the 
 
 [Book a 30-minute call →](https://cal.com/shane-gring/30min)
 
-30-minute call: Tell me what you've outgrown. 30 min, video call, Eastern Time. Pick a time. Bring what's stuck.
+30-minute call: Tell me what you've outgrown. 30 min, video call, Eastern Time.
 
 ## Is this you?
 
