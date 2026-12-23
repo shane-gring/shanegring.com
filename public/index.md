@@ -14,11 +14,11 @@ Most owners feel the problem before they can name it. I move businesses off the 
 
 Growing faster than your systems? So were they.
 
-- [Citadel EHS kept losing buyers who searched for EHS consultants. After the rebuild, search visits rose **37%** year over year. →](https://shanegring.com/work/citadel-ehs)
-- [WELL lived in a 400-page document, so every question went to staff. Now **300,000 people** use it through self-service. →](https://shanegring.com/work/iwbi)
-- [TeamBuildr had outgrown the off-the-shelf tools its sites ran on. Now it owns them, and its template site brings in **about 455 leads a month**. →](https://shanegring.com/work/teambuildr)
+- [Citadel EHS: buyers searching for EHS consultants couldn’t find them. **+37%** search visits, year over year. →](https://shanegring.com/work/citadel-ehs)
+- [WELL: the standard lived in a 400-page document, so every question went to staff. **300,000** people now use it on their own. →](https://shanegring.com/work/iwbi)
+- [TeamBuildr: its sites ran on off-the-shelf tools it had outgrown. **~455** leads a month from its template site. →](https://shanegring.com/work/teambuildr)
 - [Dream Rentals had listings that contradicted each other across 101 homes. Now three sites read from one source, and the mobile speed score went from **42 to 97**. →](https://shanegring.com/work/dream-rentals)
-- [Wingspan turned game notes into player reports by hand. Now AI drafts them from his notes, so Jacq spends **75% less time** on reports and more on scouting. →](https://shanegring.com/work/wingspan)
+- [Wingspan: the scout wrote every player report by hand. **75%** less time on reports. →](https://shanegring.com/work/wingspan)
 
 ## What clients say
 
@@ -37,6 +37,8 @@ Sometimes there isn't a clean one, and you don't know it yet either. I'll tell y
 3. **Make the call.** Weigh the options on their merits and decide, so the work doesn't stall.
 4. **Build it and move it.** Your site, your internal tools and the data between them.
 5. **Hand it over.** Your team runs it from here, and I step out.
+
+[See my approach →](https://shanegring.com/approach)
 
 ## About
 

@@ -11,18 +11,14 @@ import ld from '../data/jsonld-home.json';
 // Proof lines (Paper D8). The logo stands in for the client's name at the start of the
 // sentence. Logo height and vertical offset are in em so they track the line's font size.
 const proof = [
-  { slug: 'citadel-ehs', logo: 'citadel-ehs.png', alt: 'Citadel EHS', w: 664, h: 88, em: 0.92, va: -0.06,
-    problem: 'kept losing buyers who searched for EHS consultants.',
-    result: ['After the rebuild, search visits rose ', '37%', ' year over year.'] },
-  { slug: 'iwbi', logo: 'well.svg', alt: 'WELL', w: 64, h: 16, em: 0.62, va: 0,
-    problem: 'lived in a 400-page document, so every question went to staff.',
-    result: ['Now ', '300,000 people', ' use it through self-service.'] },
-  { slug: 'teambuildr', logo: 'teambuildr.svg', alt: 'TeamBuildr', w: 217, h: 35, em: 1.33, va: -0.33,
-    problem: 'had outgrown the off-the-shelf tools its sites ran on.',
-    result: ['Now it owns them, and its template site brings in ', 'about 455 leads a month', '.'] },
-  { slug: 'wingspan', logo: 'wingspan.png', alt: 'Wingspan', w: 479, h: 48, em: 0.67, va: 0,
-    problem: 'turned game notes into player reports by hand.',
-    result: ['Now AI drafts them from his notes, so Jacq spends ', '75% less time', ' on reports and more on scouting.'] },
+  { slug: 'citadel-ehs', logo: 'citadel-ehs.png', alt: 'Citadel EHS', w: 664, h: 88, lh: 24,
+    problem: 'Buyers searching for EHS consultants couldn’t find them.', value: '+37%', label: 'search visits, year over year' },
+  { slug: 'iwbi', logo: 'well.svg', alt: 'WELL', w: 64, h: 16, lh: 16,
+    problem: 'The standard lived in a 400-page document, so every question went to staff.', value: '300,000', label: 'people now use it on their own' },
+  { slug: 'teambuildr', logo: 'teambuildr.svg', alt: 'TeamBuildr', w: 217, h: 35, lh: 30,
+    problem: 'Its sites ran on off-the-shelf tools it had outgrown.', value: '~455', label: 'leads a month from its template site' },
+  { slug: 'wingspan', logo: 'wingspan.png', alt: 'Wingspan', w: 479, h: 48, lh: 17,
+    problem: 'The scout wrote every player report by hand.', value: '75%', label: 'less time on reports' },
 ];
 const quotes = [
   { text: '“Thank you for helping me bring the design to life, building everything behind it, and still being there as we keep making the site better. I’m really proud of what we built together.”', initials: 'KK', photo: '/images/people/kristina-krissakova.webp', name: 'Kristina Krissakova', role: 'Associate Practice Leader, Sales and Marketing, Citadel EHS' },
@@ -86,10 +82,11 @@ const steps = [
       <ul class="proof">
         {proof.map((p) => (
           <li>
-            <a class="proof__line" href={`/work/${p.slug}`}>
-              <img class="proof__logo" src={`/images/home/logos/${p.logo}`} alt={p.alt} width={p.w} height={p.h} style={`height:${p.em}em;vertical-align:${p.va}em`} loading="lazy" />
-              <strong class="proof__problem">{p.problem}</strong>{' '}
-              <span class="proof__result">{p.result[0]}<b>{p.result[1]}</b>{p.result[2]}<span class="proof__arrow" aria-hidden="true">&nbsp;→</span></span>
+            <a class="proof__row" href={`/work/${p.slug}`}>
+              <span class="proof__logo"><img src={`/images/home/logos/${p.logo}`} alt={p.alt} width={p.w} height={p.h} style={`height:${p.lh}px`} loading="lazy" /></span>
+              <span class="proof__problem">{p.problem}</span>
+              <span class="proof__num"><b>{p.value}</b><span>{p.label}</span></span>
+              <span class="proof__arrow" aria-hidden="true">→</span>
             </a>
           </li>
         ))}
@@ -129,6 +126,7 @@ const steps = [
           </li>
         ))}
       </ol>
+      <div><Button href="/approach" large>See my approach →</Button></div>
     </div>
   </Section>
 
@@ -190,17 +188,24 @@ const steps = [
 
   /* Proof: logo-led sentences that wrap around the logo; the whole line links to the case study. */
   .proof-head { display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center; }
-  .proof { list-style: none; margin: 0 auto; padding: 0; max-width: 1140px; display: flex; flex-direction: column; gap: 56px; }
-  .proof__line { display: block; font-size: clamp(19px, 1.65vw, 24px); line-height: 1.34; letter-spacing: -.01em; color: var(--color-ink); text-decoration: none; }
-  .proof__logo { display: inline; width: auto; margin-right: .5em; }
-  .proof__problem { font-weight: 600; }
-  .proof__result { color: #555; }
-  @media (min-width: 900px) { .proof__result { display: block; margin-top: 4px; } }
-  @media (min-width: 1200px) { .proof__problem, .proof__result { white-space: nowrap; } }
-  .proof__result b { font-weight: 600; color: var(--color-ink); }
-  .proof__arrow { color: var(--color-ink); font-weight: 500; transition: margin-left .15s ease; }
-  .proof__line:hover .proof__problem { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
-  .proof__line:hover .proof__arrow { margin-left: 4px; }
+  /* Proof rows: logo | what was wrong | the one number | arrow. Columns line up so the numbers scan. */
+  .proof { list-style: none; margin: 0 auto; padding: 0; max-width: 1140px; display: flex; flex-direction: column; gap: 8px; }
+  .proof__row { display: grid; grid-template-columns: 200px minmax(0, 1fr) 280px 24px; align-items: center; gap: 40px; padding: 24px 28px; border-radius: 14px; color: var(--color-ink); text-decoration: none; transition: background-color .15s ease; }
+  .proof__row:hover { background: rgba(255,255,255,.72); box-shadow: 0 1px 2px rgba(17,17,17,.04), 0 8px 24px -12px rgba(17,17,17,.18); }
+  .proof__logo { display: flex; align-items: center; }
+  .proof__logo img { width: auto; max-width: 100%; }
+  .proof__problem { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.4; font-weight: 500; letter-spacing: -.01em; }
+  .proof__num { display: flex; flex-direction: column; gap: 2px; }
+  .proof__num b { font-size: clamp(34px, 3.2vw, 44px); line-height: 1.05; font-weight: 600; letter-spacing: -.025em; }
+  .proof__num span { font-size: 15px; line-height: 21px; color: #555; }
+  .proof__arrow { font-size: 20px; font-weight: 500; transition: translate .15s ease; }
+  .proof__row:hover .proof__arrow { translate: 4px 0; }
+  @media (max-width: 899px) {
+    .proof { gap: 40px; }
+    .proof__row { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'logo arrow' 'problem problem' 'num num'; gap: 12px; padding: 0; }
+    .proof__row:hover { background: none; box-shadow: none; }
+    .proof__logo { grid-area: logo; } .proof__problem { grid-area: problem; } .proof__num { grid-area: num; } .proof__arrow { grid-area: arrow; }
+  }
 
   /* Quotes: two real quotes on the sky, no cards. */
   .quotes { display: flex; gap: 96px; }
