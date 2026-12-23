@@ -5,9 +5,9 @@ import Section from '../components/Section.astro';
 import SkyClouds from '../components/SkyClouds.astro';
 import baseLd from '../data/jsonld-handled.json';
 
-// The $1,500 Stripe link doesn't exist yet, so "Get started" books a call until it does.
-// The old $300 + $200/month link (…4gM14ma9J3ZSarIcaDfbq08) no longer matches the price.
-const START = 'https://cal.com/shane-gring/30min';
+// Stripe Payment Link "Groundwork", $1,500 one-time (plink_1Upug4AE4jOSazQMJ73wTcn5, created 2026-12-23).
+// After payment Stripe returns to /groundwork?checkout=success.
+const START = 'https://checkout.shanegring.com/b/8x27sK1Dd2VOeHY1vZfbq0a';
 
 const clouds = [
   { shape: 'a', x: 5, y: 40, s: 1, dur: 110, dl: -34, m: true },
@@ -383,11 +383,11 @@ const ld = {
   }
 
   /* LinkedIn "Handled - checkout click" (31047730), matched on the Groundwork
-     build link. A plain left-click waits 250ms so the request goes out before
+     payment link. A plain left-click waits 250ms so the request goes out before
      the page leaves; modified and middle clicks are left alone. */
   document.addEventListener('click', function (e) {
     if (!window.lintrk) return;
-    var a = e.target && e.target.closest && e.target.closest('a[href*="4gM14ma9J3ZSarIcaDfbq08"]');
+    var a = e.target && e.target.closest && e.target.closest('a[href*="8x27sK1Dd2VOeHY1vZfbq0a"]');
     if (!a) return;
     window.lintrk('track', { conversion_id: 31047730 });
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;

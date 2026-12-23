@@ -6,7 +6,7 @@ Groundwork
 
 For owners who want a say in their website without making it a second job. Each week I send one small step: a choice, a few questions, or a draft to approve. You decide, I build.
 
-[Get started →](https://cal.com/shane-gring/30min)
+[Get started →](https://checkout.shanegring.com/b/8x27sK1Dd2VOeHY1vZfbq0a)
 
 **$1,500 for 12 weeks.** Then $200 a month if you want me to keep it running.
 
@@ -91,4 +91,4 @@ Median prices, the midpoint of typical 2026 US ranges from published guides (Squ
 
 **What happens after week 12?** You choose. Care is $200 a month, month to month. Or we stop there, and the code, analytics and domain are already in your name.
 
-[Get started →](https://cal.com/shane-gring/30min)
+[Get started →](https://checkout.shanegring.com/b/8x27sK1Dd2VOeHY1vZfbq0a)
