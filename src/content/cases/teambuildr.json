@@ -2,7 +2,7 @@
   "slug": "teambuildr",
   "client": "TeamBuildr",
   "seo": {
-    "title": "TeamBuildr: one library Google can find | Shane Gring",
+    "title": "TeamBuildr: every coaching resource in one open library | Shane Gring",
     "description": "Locker Room put 824 posts, 244 help articles and 23 courses in one open library. Excel Training Designs brings in about 455 leads a month."
   },
   "logo": {
@@ -17,8 +17,8 @@
   },
   "h1": {
     "pre": "Every coaching resource TeamBuildr made, in ",
-    "u": "one library",
-    "post": " Google can find."
+    "u": "one open library",
+    "post": "."
   },
   "sub": "TeamBuildr makes strength and conditioning software. I worked with CEO Hewitt Tomlin and with Clayton Young, Director of Revenue, Systems and Standards. Their resources were split across a HubSpot grid, a blog and a support site. We built Locker Room, one open library, and Excel Training Designs, a template site that brings in leads every day.",
   "stat": {
@@ -44,7 +44,7 @@
     "items": [
       {
         "title": "Most resources had no page.",
-        "body": "The resource hub was one HubSpot grid of 69 items. 61 of them had no address Google could index."
+        "body": "The resource hub was one HubSpot grid of 69 items. 61 of them had no page of their own."
       },
       {
         "title": "The content lived in three places.",
@@ -70,9 +70,9 @@
         "body": "The form came off at launch. Coaches read freely, and leads come from the newsletter and the free-trial sign-up instead."
       },
       {
-        "title": "Get the right pages indexed first.",
-        "weighed": "submit all 895 pages and wait.",
-        "body": "We asked Google to index programs, courses, guides and hubs first, by hand, and left out help articles that duplicate the support site."
+        "title": "Cut the homepage to three sections.",
+        "weighed": "keep all six sections from the first build.",
+        "body": "Testers found the first homepage overwhelming, so it went from six sections to three."
       },
       {
         "title": "Give the templates their own site.",
@@ -92,12 +92,12 @@
       {
         "kicker": "Library",
         "title": "Locker Room",
-        "body": "lockerroom.teambuildr.com: 895 pages and search across every resource. The homepage went from six sections to three after testing, and customers arriving from the app skip the forms."
+        "body": "lockerroom.teambuildr.com: 895 pages and search across every resource. Customers arriving from the app skip the forms."
       },
       {
         "kicker": "Discovery",
-        "title": "Search and indexing",
-        "body": "Sitemap, Search Console and IndexNow, plus about 237 priority pages submitted to Google by hand."
+        "title": "Search setup",
+        "body": "Sitemap, Search Console and IndexNow, so search engines pick up new resources as they are published."
       },
       {
         "kicker": "Leads",

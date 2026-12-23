@@ -14,7 +14,7 @@ A consulting firm stuck on WordPress, a building standard locked in a 400-page d
 
 - [WELL: 300,000 people apply the WELL standard on their own. 300,000 people on the WELL platform. →](https://shanegring.com/work/iwbi)
 - [Citadel EHS ops platform: Site visit to signed report, in one system. 5 apps: Field, Report, Schedule, Ops and Portal. →](https://shanegring.com/work/citadel-ops)
-- [TeamBuildr: Every coaching resource in one library Google can find. ~455 leads a month from template downloads. →](https://shanegring.com/work/teambuildr)
+- [TeamBuildr: Every coaching resource in one open library. ~455 leads a month from template downloads. →](https://shanegring.com/work/teambuildr)
 - [Bigger Faster Stronger: A store, a catalog and a magazine, cleaned up and rebuilt. 3,794 old offers removed from Google. →](https://shanegring.com/work/bfs)
 - [DRVN Golf: A golf method, with a platform to certify and teach it. 3 apps in one codebase: site, Studios, directory. →](https://shanegring.com/work/drvn-golf)
 - [SEAM: From idea-phase nonprofit to a working business in three months. 330 pages digitized into a searchable tool. →](https://shanegring.com/work/seam)
