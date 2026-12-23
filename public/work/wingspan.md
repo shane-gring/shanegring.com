@@ -8,7 +8,7 @@ Wingspan scouts basketball players in Europe and Africa for US colleges. Founder
 
 **75%** less time on player reports, now that AI drafts them from the scout's notes
 
-**Since:** September 2026 · **What I built:** Scout app, coach and player portals, AI intake · **Built:** 127 database migrations, 86 pull requests · **Status:** Active, first coach pilots next
+**Since:** September 2026 · **What I built:** Scout app, coach and player portals, AI intake · **Players:** 856, with 551 scouting reports · **Status:** Active, first coach pilots next
 
 ## Where they were
 
@@ -33,20 +33,21 @@ Wingspan scouts basketball players in Europe and Africa for US colleges. Founder
 
 ### One database behind a scout app and two portals.
 
-- **Drop** (intake): Paste notes or a screenshot; AI drafts a player card for the scout to approve.
+- **Drop** (intake): Paste notes or a screenshot; AI drafts a player card for the scout to approve. About 20 players a week go through it.
 - **Player database** (records): 856 players with team seasons, scouting reports and notes, in one Postgres database.
 - **Coach portal** (coaches): Search, AI questions, shortlists, side-by-side comparisons and event showcases.
-- **Player portal** (players): Players claim a profile and add video links and stats, with a guardian on every minor's account.
+- **Player portal** (players): Players claim a profile and add video links and stats, with a guardian on every minor's account. Coaches see whether each detail came from the player or was verified by Wingspan.
 
-## By the numbers
+## What changed
 
 ### Built around one scout, ready for coaches.
 
+- **75%** less time on player reports, now that AI drafts them from the scout's notes
 
-Report time is an estimate, before and after AI drafting. Database count December 16, 2026. The founder is the only active user so far. Coach and player sign-ups start with the first pilots.
+Report time is an estimate, before and after AI drafting. Database counts December 2026; intake rate from a November 28, 2026 usage check. The founder is the only active user so far. Coach and player sign-ups start with the first pilots.
 
 ## Where it is now
 
-Active and shipping daily. The coach portal and the player claim flow are live. The first coach pilots start once written guardian consent is in place.
+Active and shipping daily. The marketing site relaunched on December 8, 2026, and the coach portal went live on December 15. The first coach pilots start once written guardian consent is in place.
 
 [Book a 30-minute call](https://cal.com/shane-gring/30min) · [WELL: 300,000 people apply the WELL standard on their own](https://shanegring.com/work/iwbi)

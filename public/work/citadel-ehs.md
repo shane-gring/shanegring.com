@@ -33,7 +33,7 @@ Citadel EHS is an environmental, health and safety consulting firm that had outg
 
 ### One source of content, one site, and a monthly read on what it brings in.
 
-- **Sanity CMS** (content): Services, 17 location hubs, 288 local service pages and job openings, edited by Citadel's team.
+- **Sanity CMS** (content): Services, 17 location hubs (7 states, 9 metro areas and the Pacific Northwest), 288 local service pages and job openings, edited by Citadel's team.
 - **citadelehs.com** (site): 92 page templates, 709 URLs in Google's sitemap, site search across services and locations.
 - **Forms and tracking** (leads): HubSpot forms, plus seven tracked actions in Google Analytics: inquiries, calls, emails, job applications.
 - **Monthly search report** (reporting): Search Console, Analytics and Bing in one read, sent to the marketing team every month.
@@ -54,6 +54,6 @@ Source: Google Analytics 4 search visits (Organic Search sessions), Nov 1 to Dec
 
 ## Where it is now
 
-Citadel's team runs the site day to day. I ship improvements each month and send a search report. In December 2026 the services section was rebuilt with 21 new pages, and the site won a 2026 SMPS/LA Marketing Communications Award.
+Citadel's team runs the site day to day, and I ship improvements each month with a search report. In December 2026 I rebuilt the services section: clearer service names with redirects from the old ones, 21 new service pages, and pages cut from 2.6 MB to about 0.35 MB so they load faster. Aurora Industrial Hygiene, which Citadel acquired in May 2026, is off WordPress on its own site too.
 
 [Book a 30-minute call](https://cal.com/shane-gring/30min) · [TeamBuildr: every coaching resource in one library Google can find](https://shanegring.com/work/teambuildr)

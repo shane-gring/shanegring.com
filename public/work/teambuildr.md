@@ -4,7 +4,7 @@ Case study · TeamBuildr
 
 # Every coaching resource TeamBuildr made, in one library Google can find.
 
-TeamBuildr makes strength and conditioning software. I worked with CEO Hewitt Tomlin and with Clayton Young, who runs revenue systems and reviewed every build. Their resources were split across a HubSpot grid, a blog and a support site. We built Locker Room, one open library, and Excel Training Designs, a template site that brings in leads every day.
+TeamBuildr makes strength and conditioning software. I worked with CEO Hewitt Tomlin and with Clayton Young, Director of Revenue, Systems and Standards. Their resources were split across a HubSpot grid, a blog and a support site. We built Locker Room, one open library, and Excel Training Designs, a template site that brings in leads every day.
 
 **~455** leads a month from Excel Training Designs template downloads, July to November 2026
 
@@ -33,18 +33,22 @@ TeamBuildr makes strength and conditioning software. I worked with CEO Hewitt To
 
 ### Content moved once, then published to one library and one lead path.
 
-- **Sanity CMS** (content): 824 posts, 244 help articles and 23 courses, moved from three sources into one place.
-- **Locker Room** (library): lockerroom.teambuildr.com: 895 pages, search across every resource, open to every coach.
+- **Sanity CMS** (content): Every post, help article and course, moved from three sources into one studio the team edits.
+- **Locker Room** (library): lockerroom.teambuildr.com: 895 pages and search across every resource. The homepage went from six sections to three after testing, and customers arriving from the app skip the forms.
 - **Search and indexing** (discovery): Sitemap, Search Console and IndexNow, plus about 237 priority pages submitted to Google by hand.
 - **Trials and templates** (leads): Free-trial sign-up and newsletter from the library; template downloads from Excel Training Designs.
 
 ## What changed
 
-### Google can find the library, and the templates bring in leads every day.
+### The template site brings in leads every month.
 
-Template downloads from Excel Training Designs, by month, July to November 2026: Jul 408, Aug 552, Sep 484, Oct 398, Nov 431.
+Leads from Excel Training Designs template downloads, by month, July to November 2026: Jul 408, Aug 552, Sep 484, Oct 398, Nov 431.
 
 
 Source: Google Analytics 4 lead events for exceltrainingdesigns.com.
+
+## Where it is now
+
+Locker Room went live on October 9, 2026. Google indexed 183 of its pages by November 10, up from 11 on October 21. Excel Training Designs has brought in leads every month since July.
 
 [Book a 30-minute call](https://cal.com/shane-gring/30min) · [Wingspan: a scout's notebook, turned into a database coaches can search](https://shanegring.com/work/wingspan)
