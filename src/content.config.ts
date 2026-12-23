@@ -32,7 +32,7 @@ const caseStudies = defineCollection({
       filter: z.string().optional(), // CSS filter from Paper, e.g. "brightness(0)"
     }),
     hero: z.object({ src: text, alt: z.string() }),
-    numbers: z.array(z.object({ value: text, label: text })).length(3),
+    numbers: z.array(z.object({ value: text, label: text })).min(1).max(3),
     beforeAfter: z.object({
       eyebrow: text,
       heading: text,

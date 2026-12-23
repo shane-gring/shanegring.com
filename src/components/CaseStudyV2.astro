@@ -111,7 +111,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
           </div>
           )}
         </div>
-      ) : (
+      ) : stats.length > 0 && (
         <div class="cs-stats cs-stats--row">
           {stats.map((s) => <div><p class="cs-stats__v">{s.value}</p><p>{s.label}</p></div>)}
         </div>

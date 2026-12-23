@@ -21,6 +21,10 @@
     "post": " coaches can search."
   },
   "sub": "Wingspan scouts basketball players in Europe and Africa for US colleges. Founder Jacq Vandescure's reports lived in a form tool and in his head. We built the platform around how he scouts: AI drafts a player record from his notes, and Jacq and his team approve every report. Coaches and players get their own portals.",
+  "stat": {
+    "value": "75%",
+    "label": "less time on player reports, now that AI drafts them from the scout's notes"
+  },
   "facts": [
     {
       "label": "Since",
@@ -119,25 +123,8 @@
   "results": {
     "eyebrow": "By the numbers",
     "heading": "Built around one scout, ready for coaches.",
-    "stats": [
-      {
-        "value": "856",
-        "label": "players in the database"
-      },
-      {
-        "value": "~20 a week",
-        "label": "players through AI intake, by one scout"
-      },
-      {
-        "value": "79s → 18s",
-        "label": "for one AI question coaches ask: who improved most"
-      },
-      {
-        "value": "127",
-        "label": "database migrations since September 2026"
-      }
-    ],
-    "source": "Database counts December 16, 2026; intake rate from a November 28, 2026 usage audit. The founder is the only active user so far. Coach and player sign-ups start with the first pilots."
+    "stats": [],
+    "source": "Report time is an estimate, before and after AI drafting. Database count December 16, 2026. The founder is the only active user so far. Coach and player sign-ups start with the first pilots."
   },
   "status": "Active and shipping daily. The coach portal and the player claim flow are live. The first coach pilots start once written guardian consent is in place.",
   "next": {

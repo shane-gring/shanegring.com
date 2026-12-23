@@ -6,7 +6,7 @@ Case study · IWBI
 
 A decade inside IWBI, turning the 400-page WELL Building Standard into a global system.
 
-5.1B square feet in WELL programs | 26,000+ projects across 131 countries | 20,000+ credentialed WELL APs
+300,000+ people on the WELL platform
 
 ## The starting point
 

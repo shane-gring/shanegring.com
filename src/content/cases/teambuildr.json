@@ -3,7 +3,7 @@
   "client": "TeamBuildr",
   "seo": {
     "title": "TeamBuildr: one library Google can find | Shane Gring",
-    "description": "Locker Room put 824 posts, 244 help articles and 23 courses in one open library; Google went from 11 to 183 indexed pages in three weeks. Excel Training Designs brings in about 15 leads a day."
+    "description": "Locker Room put 824 posts, 244 help articles and 23 courses in one open library. Excel Training Designs brings in about 455 leads a month."
   },
   "logo": {
     "src": "/images/home/logos/teambuildr.svg",
@@ -21,6 +21,10 @@
     "post": " Google can find."
   },
   "sub": "TeamBuildr makes strength and conditioning software. I worked with CEO Hewitt Tomlin and with Clayton Young, who runs revenue systems and reviewed every build. Their resources were split across a HubSpot grid, a blog and a support site. We built Locker Room, one open library, and Excel Training Designs, a template site that brings in leads every day.",
+  "stat": {
+    "value": "~455",
+    "label": "leads a month from Excel Training Designs template downloads, July to November 2026"
+  },
   "facts": [
     {
       "label": "Since",
@@ -116,84 +120,33 @@
     "eyebrow": "What changed",
     "heading": "Google can find the library, and the templates bring in leads every day.",
     "chart": {
-      "title": "Locker Room, before and after the rebuild",
+      "title": "Template downloads from Excel Training Designs, by month, July to November 2026",
       "showValues": true,
       "bars": [
         {
-          "v": 69,
-          "kind": "before",
-          "label": "Resources"
+          "v": 408,
+          "label": "Jul"
         },
         {
-          "v": 1091,
-          "kind": "after",
-          "label": "Resources"
+          "v": 552,
+          "label": "Aug"
         },
         {
-          "v": 8,
-          "kind": "before",
-          "label": "Indexable pages"
+          "v": 484,
+          "label": "Sep"
         },
         {
-          "v": 895,
-          "kind": "after",
-          "label": "Indexable pages"
-        }
-      ],
-      "legend": [
-        {
-          "kind": "before",
-          "label": "Old HubSpot hub"
+          "v": 398,
+          "label": "Oct"
         },
         {
-          "kind": "after",
-          "label": "Locker Room today"
+          "v": 431,
+          "label": "Nov"
         }
       ]
     },
-    "stats": [
-      {
-        "value": "11 → 183",
-        "label": "Locker Room pages in Google's index, October 21 to November 10, 2026."
-      }
-    ],
-    "source": "Sources: the old HubSpot resource grid and the Locker Room library and sitemap; Google Search Console page indexing for lockerroom.teambuildr.com; Google Analytics 4 lead events for exceltrainingdesigns.com. Locker Room traffic and sign-ups weren't measured.",
-    "more": [
-      {
-        "chart": {
-          "title": "Template downloads from Excel Training Designs, by month, July to November 2026",
-          "showValues": true,
-          "bars": [
-            {
-              "v": 408,
-              "label": "Jul"
-            },
-            {
-              "v": 552,
-              "label": "Aug"
-            },
-            {
-              "v": 484,
-              "label": "Sep"
-            },
-            {
-              "v": 398,
-              "label": "Oct"
-            },
-            {
-              "v": 431,
-              "label": "Nov"
-            }
-          ]
-        },
-        "stats": [
-          {
-            "value": "~455 a month",
-            "label": "Average leads from Excel Training Designs template downloads, July to November 2026. About 15 a day."
-          }
-        ]
-      }
-    ]
+    "stats": [],
+    "source": "Source: Google Analytics 4 lead events for exceltrainingdesigns.com."
   },
   "next": {
     "label": "Next case study",
