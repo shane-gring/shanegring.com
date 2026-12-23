@@ -2,7 +2,7 @@
 
 Case study · TeamBuildr
 
-# Every coaching resource TeamBuildr made, in one library Google can find.
+# Every coaching resource TeamBuildr made, in one open library.
 
 TeamBuildr makes strength and conditioning software. I worked with CEO Hewitt Tomlin and with Clayton Young, Director of Revenue, Systems and Standards. Their resources were split across a HubSpot grid, a blog and a support site. We built Locker Room, one open library, and Excel Training Designs, a template site that brings in leads every day.
 
@@ -14,7 +14,7 @@ TeamBuildr makes strength and conditioning software. I worked with CEO Hewitt To
 
 ### A library nobody could search.
 
-**Most resources had no page.** The resource hub was one HubSpot grid of 69 items. 61 of them had no address Google could index.
+**Most resources had no page.** The resource hub was one HubSpot grid of 69 items. 61 of them had no page of their own.
 
 **The content lived in three places.** The blog sat on its own domain, help articles on the support site, and courses and webinars somewhere else again.
 
@@ -26,7 +26,7 @@ TeamBuildr makes strength and conditioning software. I worked with CEO Hewitt To
 
 1. **One library on its own subdomain.** Weighed: fix the HubSpot grid, or add a section to teambuildr.com. Locker Room is its own app: blog, help articles, podcast and courses in one library, with a real page for every item.
 2. **Open the library.** Weighed: keep the unlock form in front of the resources. The form came off at launch. Coaches read freely, and leads come from the newsletter and the free-trial sign-up instead.
-3. **Get the right pages indexed first.** Weighed: submit all 895 pages and wait. We asked Google to index programs, courses, guides and hubs first, by hand, and left out help articles that duplicate the support site.
+3. **Cut the homepage to three sections.** Weighed: keep all six sections from the first build. Testers found the first homepage overwhelming, so it went from six sections to three.
 4. **Give the templates their own site.** Weighed: a downloads page inside teambuildr.com. Excel Training Designs is a standalone template library. Every download creates a lead in HubSpot and Google Analytics.
 
 ## What we built
@@ -34,8 +34,8 @@ TeamBuildr makes strength and conditioning software. I worked with CEO Hewitt To
 ### Content moved once, then published to one library and one lead path.
 
 - **Sanity CMS** (content): Every post, help article and course, moved from three sources into one studio the team edits.
-- **Locker Room** (library): lockerroom.teambuildr.com: 895 pages and search across every resource. The homepage went from six sections to three after testing, and customers arriving from the app skip the forms.
-- **Search and indexing** (discovery): Sitemap, Search Console and IndexNow, plus about 237 priority pages submitted to Google by hand.
+- **Locker Room** (library): lockerroom.teambuildr.com: 895 pages and search across every resource. Customers arriving from the app skip the forms.
+- **Search setup** (discovery): Sitemap, Search Console and IndexNow, so search engines pick up new resources as they are published.
 - **Trials and templates** (leads): Free-trial sign-up and newsletter from the library; template downloads from Excel Training Designs.
 
 ## What changed

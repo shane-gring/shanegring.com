@@ -51,4 +51,4 @@ Counts from the code history as of December 17, 2026. These describe the build. 
 
 Active. Four field investigators and a reviewer send feedback in batches, and changes ship every week. Next on the list is a native field app for iOS and Android.
 
-[Book a 30-minute call](https://cal.com/shane-gring/30min) · [TeamBuildr: every coaching resource in one library Google can find](https://shanegring.com/work/teambuildr)
+[Book a 30-minute call](https://cal.com/shane-gring/30min) · [TeamBuildr: every coaching resource in one open library](https://shanegring.com/work/teambuildr)
