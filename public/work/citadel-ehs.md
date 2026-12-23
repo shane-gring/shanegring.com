@@ -54,6 +54,6 @@ Source: Google Analytics 4 search visits (Organic Search sessions), Nov 1 to Dec
 
 ## Where it is now
 
-Citadel's team runs the site day to day, and I ship improvements each month with a search report. In December 2026 I rebuilt the services section: clearer service names with redirects from the old ones, 21 new service pages, and pages cut from 2.6 MB to about 0.35 MB so they load faster. Aurora Industrial Hygiene, which Citadel acquired in May 2026, is off WordPress on its own site too.
+Citadel's team runs the site day to day. I still ship improvements and send a search report each month, and I moved Aurora Industrial Hygiene, a firm Citadel acquired, onto its own site.
 
 [Book a 30-minute call](https://cal.com/shane-gring/30min) · [TeamBuildr: every coaching resource in one library Google can find](https://shanegring.com/work/teambuildr)

@@ -48,6 +48,6 @@ Report time is an estimate, before and after AI drafting. Database counts Decemb
 
 ## Where it is now
 
-Active and shipping daily. The marketing site relaunched on December 8, 2026, and the coach portal went live on December 15. The first coach pilots start once written guardian consent is in place.
+The coach portal and player sign-up are live. The first coach pilots start once written guardian consent is in place.
 
 [Book a 30-minute call](https://cal.com/shane-gring/30min) · [WELL: 300,000 people apply the WELL standard on their own](https://shanegring.com/work/iwbi)

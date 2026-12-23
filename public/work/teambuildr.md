@@ -47,8 +47,4 @@ Leads from Excel Training Designs template downloads, by month, July to November
 
 Source: Google Analytics 4 lead events for exceltrainingdesigns.com.
 
-## Where it is now
-
-Locker Room went live on October 9, 2026. Google indexed 183 of its pages by November 10, up from 11 on October 21. Excel Training Designs has brought in leads every month since July.
-
 [Book a 30-minute call](https://cal.com/shane-gring/30min) · [Wingspan: a scout's notebook, turned into a database coaches can search](https://shanegring.com/work/wingspan)
