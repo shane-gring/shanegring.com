@@ -129,3 +129,13 @@ test('every page key in the manifest resolves to a generated .md', () => {
     assert.ok(ctx.known.has(md), `missing md asset for ${pagePath}`);
   }
 });
+
+test('a _redirects splat source passes everything under its prefix through to the 301', () => {
+  const c = prepare({ pages: {}, assets: [], redirects: ['/handled/*', '/handled'] });
+  const dd = (path) => decide({ method: 'GET', accept: '*/*', path }, c);
+  assert.notEqual(dd('/handled/fixes').action, 'not-found');
+  assert.notEqual(dd('/handled/first-pass/handled').action, 'not-found');
+  assert.notEqual(dd('/handled').action, 'not-found');
+  assert.equal(dd('/handledx').action, 'not-found');
+  assert.equal(dd('/other/fixes').action, 'not-found');
+});

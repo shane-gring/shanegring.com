@@ -16,7 +16,9 @@ export function prepare(manifest) {
     ...Object.keys(pages),
     ...Object.values(pages),
   ]);
-  return { pages, known };
+  // _redirects splat sources ("/old/*") cover every path under their prefix.
+  const prefixes = [...known].filter((p) => p.endsWith('/*')).map((p) => p.slice(0, -1));
+  return { pages, known, prefixes };
 }
 
 // Decide what to do with a GET/HEAD-able request.
@@ -28,7 +30,7 @@ export function prepare(manifest) {
 //   { action: 'not-acceptable' }                   406
 //   { action: 'not-found', pref }                  real 404 (pref: 'markdown'|'html')
 export function decide({ path, method = 'GET', accept = '' }, ctx) {
-  const { pages, known } = ctx;
+  const { pages, known, prefixes = [] } = ctx;
 
   if (path.startsWith('/api/') || (method !== 'GET' && method !== 'HEAD')) {
     return { action: 'passthrough' };
@@ -36,7 +38,7 @@ export function decide({ path, method = 'GET', accept = '' }, ctx) {
 
   const mdPath = pageMarkdown(path, pages);
   const isPage = mdPath !== null;
-  const isKnown = isPage || known.has(path) || known.has(stripSlash(path));
+  const isKnown = isPage || known.has(path) || known.has(stripSlash(path)) || prefixes.some((pre) => path.startsWith(pre));
 
   if (path.endsWith('.md') && isKnown) {
     return { action: 'md-asset' };
