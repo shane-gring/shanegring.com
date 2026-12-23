@@ -164,11 +164,11 @@ function notifyShanePaid_(d) {
   var manual = d.source === 'manual';
   var who = d.name || d.email || 'Someone';
   var subject = manual
-    ? 'Handled: ' + who + ' (off-Stripe) — send them their intake link'
-    : 'Handled: ' + who + ' paid — send them their intake link';
+    ? 'Groundwork: ' + who + ' (off-Stripe) — send them their intake link'
+    : 'Groundwork: ' + who + ' paid — send them their intake link';
 
   var body =
-    who + (manual ? ' is in (off-Stripe)' : ' just bought Handled' + (d.amount ? ' (' + d.amount + ')' : '')) + '.\n\n' +
+    who + (manual ? ' is in (off-Stripe)' : ' just bought Groundwork' + (d.amount ? ' (' + d.amount + ')' : '')) + '.\n\n' +
     'Send them this link. It is the only copy — the token is stored hashed, so\n' +
     'it cannot be recovered if it is lost. Re-issue instead.\n\n' +
     d.url + '\n\n' +
@@ -207,14 +207,16 @@ function emailBuyerLink_(d) {
     'It takes about fifteen minutes and it saves as you go, so you can stop and\n' +
     'come back on your phone. Once it is in, your first draft follows within\n' +
     '24 hours.\n\n' +
+    'To see invoices, change your card or cancel your plan:\n' +
+    'shanegring.com/billing\n\n' +
     'Anything at all, just reply to this.\n\n' +
     'Shane\n' +
-    'shanegring.com/handled\n';
+    'shanegring.com/groundwork\n';
 
   try {
     MailApp.sendEmail({
       to: d.email,
-      subject: 'Your Handled intake link — save this email',
+      subject: 'Your Groundwork intake link — save this email',
       body: body,
       name: 'Shane Gring',
       replyTo: SHANE,
@@ -299,12 +301,12 @@ function emailRequesterLink_(d) {
     'and the site is yours. If you do not, you owe me nothing.\n\n' +
     'Anything at all, just reply to this.\n\n' +
     'Shane\n' +
-    'shanegring.com/handled\n';
+    'shanegring.com/groundwork\n';
 
   try {
     MailApp.sendEmail({
       to: d.email,
-      subject: 'Your Handled intake link — save this email',
+      subject: 'Your Groundwork intake link — save this email',
       body: body,
       name: 'Shane Gring',
       replyTo: SHANE,
@@ -317,14 +319,14 @@ function emailRequesterLink_(d) {
 // ---------- Shane's brief ----------
 
 function notifyShane_(d) {
-  var subject = 'Handled intake: ' + (d.business || d.email || 'new client') +
+  var subject = 'Groundwork intake: ' + (d.business || d.email || 'new client') +
     (d.source === 'request' ? ' (not paid)' : '');
 
   // The summary already contains everything, formatted. All this adds is a
   // line at the top saying what to do next, because an email that opens with
   // an action is easier to act on than one that opens with a heading.
   var body =
-    'A Handled client has finished their intake. Everything you need to build ' +
+    'A Groundwork client has finished their intake. Everything you need to build ' +
     'their page is below — the files are links, and the recording has been ' +
     'transcribed.\n\n' +
     '────────────────────────────────\n\n' +
@@ -334,7 +336,7 @@ function notifyShane_(d) {
     to: SHANE,
     subject: subject,
     body: body,
-    name: 'Handled intake',
+    name: 'Groundwork intake',
     replyTo: d.email || SHANE,   // replying goes straight to the client
   });
 }
@@ -355,7 +357,7 @@ function confirmClient_(d) {
     'After that, changing anything is as easy as replying to that email.\n\n' +
     'Shane\n' +
     SHANE + '\n' +
-    'https://shanegring.com/handled\n';
+    'https://shanegring.com/groundwork\n';
 
   MailApp.sendEmail({
     to: d.email,
