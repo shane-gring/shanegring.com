@@ -6,6 +6,8 @@ Case study · Citadel EHS
 
 Citadel EHS is an environmental, health and safety consulting firm that had outgrown its WordPress site. I worked with Kristina Krissakova, who leads sales and marketing. I designed and built the new site: a system her team edits, with a page for every service in every market they work in.
 
+**+37%** search visits, Nov 1 to Dec 22, 2026, against the same weeks of 2025 on the old site
+
 **Since:** March 2026 · **What I built:** Site, CMS, local pages, reporting · **Recognition:** 2026 Marketing Communications Award · **Status:** Active, monthly improvements
 
 ## Where they were
@@ -38,14 +40,12 @@ Citadel EHS is an environmental, health and safety consulting firm that had outg
 
 ## What changed
 
-### 37% more visits from search than a year before.
+### November against the November before.
 
-Weekly visits from search, 2026 against the same weeks of 2025 (Nov 2 to Dec 14): 2026, new site 219, 230, 286, 223, 344, 299, 252; 2025, old site 226, 215, 219, 123, 214, 191, 196.
+Visits from search in November, running total (Nov 1 to Nov 30): 2026, new site 9, 62, 102, 146, 181, 214, 221, 228, 258, 302, 342, 397, 440, 447, 458, 508, 550, 607, 656, 707, 726, 745, 820, 876, 913, 924, 940, 955, 968, 1,031; 2025, old site 13, 22, 59, 102, 148, 199, 230, 238, 248, 294, 327, 388, 421, 446, 455, 463, 502, 550, 588, 649, 671, 679, 682, 714, 743, 771, 778, 787, 794, 805.
 
-- **+37%** Visits from search, Nov 1 to Dec 22, 2026, against the same weeks of 2025 on the old site.
-- **29** Website inquiries in November 2026. 12 came from Google search, and 5 of those started on a location page.
 
-Sources: Google Analytics 4 search visits (Organic Search sessions) from the old and new site properties, weeks starting Monday; Google Analytics 4 form events and the November 2026 report to Citadel.
+Source: Google Analytics 4 search visits (Organic Search sessions) from the old and new site properties.
 
 > “Thank you for helping me bring the design to life, building everything behind it, and still being there as we keep making the site better. I’m really proud of what we built together.”
 >
