@@ -40,12 +40,13 @@ Citadel EHS is an environmental, health and safety consulting firm that had outg
 
 ## What changed
 
-### November against the November before.
+### The same weeks, a year apart.
 
-Visits from search in November, running total (Nov 1 to Nov 30): 2026, new site 9, 62, 102, 146, 181, 214, 221, 228, 258, 302, 342, 397, 440, 447, 458, 508, 550, 607, 656, 707, 726, 745, 820, 876, 913, 924, 940, 955, 968, 1,031; 2025, old site 13, 22, 59, 102, 148, 199, 230, 238, 248, 294, 327, 388, 421, 446, 455, 463, 502, 550, 588, 649, 671, 679, 682, 714, 743, 771, 778, 787, 794, 805.
+Visits from search, Nov 1 to Dec 22: 2025, old site 1,424, 2026, new site 1,950.
 
+- **+37%** more visits from search than the same weeks a year before
 
-Source: Google Analytics 4 search visits (Organic Search sessions) from the old and new site properties.
+Source: Google Analytics 4 search visits (Organic Search sessions), Nov 1 to Dec 22 in each year, from the old and new site properties.
 
 > “Thank you for helping me bring the design to life, building everything behind it, and still being there as we keep making the site better. I’m really proud of what we built together.”
 >
