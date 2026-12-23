@@ -14,6 +14,7 @@ for (const f of readdirSync(dir).filter((n) => n.endsWith('.json'))) {
   const L = [];
   L.push(`[← All work](${site}/work/)`, '', `Case study · ${c.client}${c.tag ? ` · ${c.tag}` : ''}`, '');
   L.push(`# ${c.h1.pre}${c.h1.u}${c.h1.post}`, '', c.sub, '');
+  if (c.stat) L.push(`**${c.stat.value}** ${c.stat.label}`, '');
   L.push(c.facts.map((x) => `**${x.label}:** ${x.value}`).join(' · '), '');
   L.push('## Where they were', '', `### ${c.before.heading}`, '');
   for (const i of c.before.items) L.push(`**${i.title}** ${i.body}`, '');
@@ -32,7 +33,7 @@ for (const f of readdirSync(dir).filter((n) => n.endsWith('.json'))) {
       const twoKinds = new Set(ch.bars.map((b) => b.kind ?? 'after')).size > 1 && ch.legend;
       L.push(`${ch.title}: ${ch.bars.map((b) => { const n = b.v.toLocaleString('en-US'); const l = b.label && twoKinds ? `${b.label} (${kindLabel(b)})` : b.label; return l ? `${l} ${n}` : n; }).join(', ')}.`, '');
     }
-    for (const s of row.stats) L.push(`- **${s.value}** ${s.label}`);
+    for (const s of row.stats ?? []) L.push(`- **${s.value}** ${s.label}`);
     L.push('');
   }
   L.push(c.results.source, '');

@@ -14,6 +14,8 @@ const lineChart = z.object({
   x: z.array(text).min(2),
   series: z.array(z.object({ label: text, short: text.optional(), kind: z.enum(['before', 'after']), values: z.array(z.number()) })).min(1).max(4),
   unit: text.optional(),
+  xEvery: z.number().int().positive().optional(), // label every Nth x value (plus the last)
+  xName: text.optional(), // table header for the x column
 });
 
 const caseStudies = defineCollection({
@@ -79,6 +81,7 @@ const cases = defineCollection({
     hero: img,
     h1: z.object({ pre: z.string(), u: text, post: z.string() }),
     sub: text,
+    stat: z.object({ value: text, label: text }).optional(), // the case study's one number, shown in the hero
     facts: z.array(z.object({ label: text, value: text, logo: img.extend({ w: z.number(), h: z.number() }).optional() })).min(3).max(4),
     before: z.object({ heading: text, items: z.array(z.object({ title: text, body: text })).min(2).max(4) }),
     decisions: z.object({ heading: text, items: z.array(z.object({ title: text, weighed: text, body: text })).min(2).max(4) }),
@@ -88,7 +91,7 @@ const cases = defineCollection({
       eyebrow: text,
       heading: text,
       chart: z.union([chart, lineChart]).optional(),
-      stats: z.array(z.object({ value: text, label: text })).min(1).max(4),
+      stats: z.array(z.object({ value: text, label: text })).max(4).default([]),
       // Extra chart + stats rows under the first (e.g. one row per site).
       more: z.array(z.object({ chart, stats: z.array(z.object({ value: text, label: text })).min(1).max(4) })).optional(),
       source: text,

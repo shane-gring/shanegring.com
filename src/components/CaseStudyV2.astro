@@ -21,6 +21,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
         <img class="cs-hero__logo" src={c.logo.src} alt={c.logo.alt} width={c.logo.w} height={c.logo.h} style={c.logo.filter ? 'filter:brightness(0)' : undefined} />
         <h1 class="h1 cs-hero__h1">{c.h1.pre}<u class="hero-u">{c.h1.u}</u>{c.h1.post}</h1>
         <p class="lede">{c.sub}</p>
+        {c.stat && <p class="cs-hero__stat"><b>{c.stat.value}</b><span>{c.stat.label}</span></p>}
       </div>
       <img class="cs-hero__art" src={c.hero.src} alt={c.hero.alt} width="520" height="400" />
     </div>
@@ -104,9 +105,11 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
             )}
           </figure>
           )}
+          {stats.length > 0 && (
           <div class="cs-stats cs-stats--side">
             {stats.map((s) => <div><p class="cs-stats__v">{s.value}</p><p>{s.label}</p></div>)}
           </div>
+          )}
         </div>
       ) : (
         <div class="cs-stats cs-stats--row">
@@ -158,6 +161,9 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
   .cs-hero__text .eyebrow a:hover { text-decoration: underline; }
   .cs-hero__logo { width: auto; max-width: 220px; height: auto; max-height: 40px; object-fit: contain; object-position: left center; align-self: flex-start; }
   .cs-hero__h1 { font-size: clamp(36px, 4.2vw, 56px); line-height: 1.1; }
+  .cs-hero__stat { margin: 0; display: flex; align-items: baseline; gap: 14px; }
+  .cs-hero__stat b { flex: none; font-size: clamp(40px, 4vw, 52px); line-height: 1; font-weight: 600; letter-spacing: -.025em; color: var(--color-ink); }
+  .cs-hero__stat span { font-size: 15px; line-height: 21px; color: #555; max-width: 30ch; }
   .cs-hero__art { flex: 0 0 520px; width: 520px; height: auto; aspect-ratio: 520 / 400; object-fit: cover; mix-blend-mode: multiply; }
 
   .cs-facts { display: flex; margin: 0; border-block: 1px solid rgba(17,17,17,.14); }

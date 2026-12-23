@@ -21,6 +21,10 @@
     "post": "."
   },
   "sub": "Citadel EHS is an environmental, health and safety consulting firm that had outgrown its WordPress site. I worked with Kristina Krissakova, who leads sales and marketing. I designed and built the new site: a system her team edits, with a page for every service in every market they work in.",
+  "stat": {
+    "value": "+37%",
+    "label": "search visits, Nov 1 to Dec 22, 2026, against the same weeks of 2025 on the old site"
+  },
   "facts": [
     {
       "label": "Since",
@@ -124,60 +128,122 @@
   ],
   "results": {
     "eyebrow": "What changed",
-    "heading": "37% more visits from search than a year before.",
+    "heading": "November against the November before.",
     "chart": {
-      "title": "Weekly visits from search, 2026 against the same weeks of 2025",
+      "title": "Visits from search in November, running total",
       "x": [
+        "Nov 1",
         "Nov 2",
+        "Nov 3",
+        "Nov 4",
+        "Nov 5",
+        "Nov 6",
+        "Nov 7",
+        "Nov 8",
         "Nov 9",
+        "Nov 10",
+        "Nov 11",
+        "Nov 12",
+        "Nov 13",
+        "Nov 14",
+        "Nov 15",
         "Nov 16",
+        "Nov 17",
+        "Nov 18",
+        "Nov 19",
+        "Nov 20",
+        "Nov 21",
+        "Nov 22",
         "Nov 23",
-        "Nov 30",
-        "Dec 7",
-        "Dec 14"
+        "Nov 24",
+        "Nov 25",
+        "Nov 26",
+        "Nov 27",
+        "Nov 28",
+        "Nov 29",
+        "Nov 30"
       ],
+      "xEvery": 7,
+      "xName": "Day",
       "series": [
         {
           "label": "2026, new site",
+          "short": "2026",
           "kind": "after",
           "values": [
-            219,
-            230,
-            286,
-            223,
-            344,
-            299,
-            252
-          ],
-          "short": "2026"
+            9,
+            62,
+            102,
+            146,
+            181,
+            214,
+            221,
+            228,
+            258,
+            302,
+            342,
+            397,
+            440,
+            447,
+            458,
+            508,
+            550,
+            607,
+            656,
+            707,
+            726,
+            745,
+            820,
+            876,
+            913,
+            924,
+            940,
+            955,
+            968,
+            1031
+          ]
         },
         {
           "label": "2025, old site",
+          "short": "2025",
           "kind": "before",
           "values": [
-            226,
-            215,
-            219,
-            123,
-            214,
-            191,
-            196
-          ],
-          "short": "2025"
+            13,
+            22,
+            59,
+            102,
+            148,
+            199,
+            230,
+            238,
+            248,
+            294,
+            327,
+            388,
+            421,
+            446,
+            455,
+            463,
+            502,
+            550,
+            588,
+            649,
+            671,
+            679,
+            682,
+            714,
+            743,
+            771,
+            778,
+            787,
+            794,
+            805
+          ]
         }
       ]
     },
-    "stats": [
-      {
-        "value": "+37%",
-        "label": "Visits from search, Nov 1 to Dec 22, 2026, against the same weeks of 2025 on the old site."
-      },
-      {
-        "value": "29",
-        "label": "Website inquiries in November 2026. 12 came from Google search, and 5 of those started on a location page."
-      }
-    ],
-    "source": "Sources: Google Analytics 4 search visits (Organic Search sessions) from the old and new site properties, weeks starting Monday; Google Analytics 4 form events and the November 2026 report to Citadel."
+    "stats": [],
+    "source": "Source: Google Analytics 4 search visits (Organic Search sessions) from the old and new site properties."
   },
   "quote": {
     "text": "Thank you for helping me bring the design to life, building everything behind it, and still being there as we keep making the site better. I’m really proud of what we built together.",

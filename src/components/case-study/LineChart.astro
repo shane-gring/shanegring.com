@@ -3,11 +3,11 @@
 // SVG draws grid + lines (stretched to the box, strokes kept at 2px); labels, dots and
 // the hover tooltip are HTML so text and markers never distort.
 interface Series { label: string; short?: string; kind: 'before' | 'after'; values: number[] }
-interface Props { chart: { title: string; x: string[]; series: Series[]; unit?: string } }
+interface Props { chart: { title: string; x: string[]; series: Series[]; unit?: string; xEvery?: number; xName?: string } }
 const { chart } = Astro.props;
 const n = chart.x.length;
 const max = Math.max(...chart.series.flatMap((s) => s.values));
-const raw = max / 4;
+const raw = max / 5;
 const mag = 10 ** Math.floor(Math.log10(raw));
 const step = ([1, 2, 2.5, 5, 10].find((m) => m * mag >= raw) ?? 10) * mag;
 const top = Math.ceil(max / step) * step;
@@ -21,8 +21,10 @@ const ends = chart.series.map((s, k) => ({ k, y: (py(s.values[n - 1]) / 100) * H
 for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < GAP) ends[i].y = ends[i - 1].y + GAP;
 const endY = Object.fromEntries(ends.map((e) => [e.k, e.y]));
 const unit = chart.unit ?? '';
+const every = chart.xEvery ?? 1;
+const xShown = chart.x.map((l, i) => ({ l, i })).filter(({ i }) => i % every === 0 || i === n - 1);
 const aria = `${chart.title}. ` + chart.series.map((s) => `${s.label}: ${s.values.map((v, i) => `${chart.x[i]} ${fmt(v)}`).join(', ')}`).join('. ');
-const data = JSON.stringify({ x: chart.x, unit, series: chart.series.map((s) => ({ label: s.label, kind: s.kind, values: s.values, y: s.values.map(py) })), px: chart.x.map((_, i) => px(i)) });
+const data = JSON.stringify({ x: chart.x, xName: chart.xName ? '' : 'Week of ', unit, series: chart.series.map((s) => ({ label: s.label, kind: s.kind, values: s.values, y: s.values.map(py) })), px: chart.x.map((_, i) => px(i)) });
 ---
 <figure class="cs-chart lc">
   <figcaption>{chart.title}</figcaption>
@@ -45,21 +47,21 @@ const data = JSON.stringify({ x: chart.x, unit, series: chart.series.map((s) => 
     <div class="lc__tip" role="status" hidden></div>
     <div class="lc__hit" tabindex="0" role="img" aria-label={aria}></div>
   </div>
-  <div class="lc__x" aria-hidden="true">
-    {chart.x.map((l, i) => <span style={`left:${px(i)}%`}>{l}</span>)}
+  <div class:list={['lc__x', xShown.length > 6 && 'lc__x--dense']} aria-hidden="true">
+    {xShown.map(({ l, i }) => <span style={`left:${px(i)}%`}>{l}</span>)}
   </div>
   <ul class="lc__legend">
     {[...chart.series].sort((a, b) => (a.kind === 'after' ? 0 : 1) - (b.kind === 'after' ? 0 : 1)).map((s) => <li><i class={`lc__key lc__key--${s.kind}`}></i>{s.label}</li>)}
   </ul>
   <table class="visually-hidden">
     <caption>{chart.title}</caption>
-    <thead><tr><th scope="col">Week of</th>{chart.series.map((s) => <th scope="col">{s.label}</th>)}</tr></thead>
+    <thead><tr><th scope="col">{chart.xName ?? 'Week of'}</th>{chart.series.map((s) => <th scope="col">{s.label}</th>)}</tr></thead>
     <tbody>{chart.x.map((l, i) => <tr><th scope="row">{l}</th>{chart.series.map((s) => <td>{fmt(s.values[i])}</td>)}</tr>)}</tbody>
   </table>
 </figure>
 
 <script>
-  type D = { x: string[]; unit: string; px: number[]; series: { label: string; kind: string; values: number[]; y: number[] }[] };
+  type D = { x: string[]; xName: string; unit: string; px: number[]; series: { label: string; kind: string; values: number[]; y: number[] }[] };
   document.querySelectorAll<HTMLElement>('[data-lc]').forEach((plot) => {
     const d: D = JSON.parse(plot.dataset.lc!);
     const hit = plot.querySelector<HTMLElement>('.lc__hit')!;
@@ -76,7 +78,7 @@ const data = JSON.stringify({ x: chart.x, unit, series: chart.series.map((s) => 
       const rows = d.series
         .map((s) => `<div class="lc__tip-row"><i class="lc__key lc__key--${s.kind}"></i><span>${s.label}</span><b>${s.values[i].toLocaleString('en-US')}${d.unit}</b></div>`)
         .join('');
-      tip.innerHTML = `<p class="lc__tip-h">Week of ${d.x[i]}</p>${rows}`;
+      tip.innerHTML = `<p class="lc__tip-h">${d.xName}${d.x[i]}</p>${rows}`;
       tip.hidden = false;
       // Keep the tooltip inside the plot: flip to the left of the crosshair past the midpoint.
       tip.style.left = x > 50 ? '' : `calc(${x}% + 12px)`;
@@ -130,6 +132,6 @@ const data = JSON.stringify({ x: chart.x, unit, series: chart.series.map((s) => 
   .lc :global(.lc__key--after) { background: var(--lc-after); }
   .lc :global(.lc__key--before) { background: var(--lc-before); }
   @media (max-width: 520px) {
-    .lc__x span:nth-child(even) { visibility: hidden; }
+    .lc__x--dense span:nth-child(even) { visibility: hidden; }
   }
 </style>
