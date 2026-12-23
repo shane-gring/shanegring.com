@@ -47,8 +47,4 @@ Dream Rentals manages vacation homes in Chicago and beyond. Its WordPress site h
 
 Speed scores are Google Lighthouse lab runs, December 16, 2026. Quote check December 10, 2026. Bookings and traffic will be measured after the guest site launches.
 
-## Where it is now
-
-Active. The owner site and the Plymouth site are live. The guest site is built, with checkout working on all 78 homes, and launches once Dream signs off on hosting and payments.
-
 [Book a 30-minute call](https://cal.com/shane-gring/30min) · [Wingspan: a scout's notebook, turned into a database coaches can search](https://shanegring.com/work/wingspan)

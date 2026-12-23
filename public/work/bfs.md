@@ -47,8 +47,4 @@ Bigger Faster Stronger sells strength-training equipment and publishes a magazin
 
 Google Search Console site totals, September 12 to October 9 against November 20 to December 11, 2026. Merchant Center as of August 24, 2026. Price updates August 5 to 7, 2026.
 
-## Where it is now
-
-Paused in December 2026. The store, feed and magazine are live, and BFS runs them. The biggest open lever is adding manufacturer barcodes to the feed.
-
 [Book a 30-minute call](https://cal.com/shane-gring/30min) · [DRVN Golf: a golf method with a platform to certify and teach it](https://shanegring.com/work/drvn-golf)

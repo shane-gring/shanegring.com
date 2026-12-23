@@ -47,8 +47,4 @@ Citadel EHS investigators worked across paper forms, spreadsheets and Word templ
 
 Counts from the code history as of December 17, 2026. These describe the build. Turnaround and adoption haven't been measured yet.
 
-## Where it is now
-
-Active. Four field investigators and a reviewer send feedback in batches, and changes ship every week. Next on the list is a native field app for iOS and Android.
-
 [Book a 30-minute call](https://cal.com/shane-gring/30min) · [TeamBuildr: every coaching resource in one open library](https://shanegring.com/work/teambuildr)

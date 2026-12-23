@@ -52,8 +52,4 @@ Source: Google Analytics 4 search visits (Organic Search sessions), Nov 1 to Dec
 >
 > Kristina Krissakova, Associate Practice Leader, Sales and Marketing, Citadel EHS
 
-## Where it is now
-
-Citadel's team runs the site day to day. I still ship improvements and send a search report each month, and I moved Aurora Industrial Hygiene, a firm Citadel acquired, onto its own site.
-
 [Book a 30-minute call](https://cal.com/shane-gring/30min) · [TeamBuildr: every coaching resource in one open library](https://shanegring.com/work/teambuildr)

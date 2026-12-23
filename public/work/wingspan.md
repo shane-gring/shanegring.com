@@ -46,8 +46,4 @@ Wingspan scouts basketball players in Europe and Africa for US colleges. Founder
 
 Report time is an estimate, before and after AI drafting. Database counts December 2026; intake rate from a November 28, 2026 usage check. The founder is the only active user so far. Coach and player sign-ups start with the first pilots.
 
-## Where it is now
-
-The coach portal and player sign-up are live. The first coach pilots start once written guardian consent is in place.
-
 [Book a 30-minute call](https://cal.com/shane-gring/30min) · [WELL: 300,000 people apply the WELL standard on their own](https://shanegring.com/work/iwbi)

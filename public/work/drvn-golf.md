@@ -47,8 +47,4 @@ DRVN Golf certifies golf professionals in its training method and sells membersh
 
 Code counts as of August 17, 2026. Search position is the Google Search Console average for June 1 to December 10, 2026. Studios opened to members in early access on November 9, 2026.
 
-## Where it is now
-
-Active. Studios opened in early access in November 2026, and search reports go to DRVN every week.
-
 [Book a 30-minute call](https://cal.com/shane-gring/30min) · [See all case studies](https://shanegring.com/work/)
