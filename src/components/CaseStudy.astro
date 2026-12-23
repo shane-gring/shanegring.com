@@ -15,4 +15,4 @@ const { study: s } = Astro.props;
 <BeforeAfter {...s.beforeAfter} />
 <WorkRows {...s.work} />
 <Slideshow slides={s.slides} />
-<Quote {...s.quote} />
+{!s.quote.placeholder && <Quote {...s.quote} />}

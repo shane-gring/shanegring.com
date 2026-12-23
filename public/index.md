@@ -1,4 +1,4 @@
-# Shane Gring: Operations for growing businesses, without hiring a COO or CMO
+# Shane Gring: Technical operations partner for growing businesses
 
 Technical operations partner
 
