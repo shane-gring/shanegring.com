@@ -89,7 +89,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
           {'series' in chart ? <LineChart chart={chart} /> : (
           <figure class="cs-chart">
             <figcaption>{chart.title}</figcaption>
-            <div class:list={['cs-chart__bars', chart.showValues && 'cs-chart__bars--values']} role="img" aria-label={aria(chart)}>
+            <div class:list={['cs-chart__bars', chart.showValues && 'cs-chart__bars--values', chart.bars.length <= 3 && 'cs-chart__bars--few']} style={`--n:${chart.bars.length}`} role="img" aria-label={aria(chart)}>
               {chart.bars.map((b) => (
                 <div class="cs-chart__col">
                   {chart.showValues && <span class="cs-chart__v">{b.v.toLocaleString('en-US')}</span>}
@@ -98,7 +98,7 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
               ))}
             </div>
             {chart.bars.some((b) => b.label) && (
-              <div class="cs-chart__labels" aria-hidden="true">{chart.bars.map((b) => <span>{b.label}</span>)}</div>
+              <div class:list={['cs-chart__labels', chart.bars.length <= 3 && 'cs-chart__labels--few']} style={`--n:${chart.bars.length}`} aria-hidden="true">{chart.bars.map((b) => <span>{b.label}</span>)}</div>
             )}
             {chart.legend && (
               <ul class="cs-chart__legend">{chart.legend.map((l) => <li><i class={`cs-chart__bar--${l.kind}`}></i>{l.label}</li>)}</ul>
@@ -213,6 +213,9 @@ const pad = (n: number) => String(n + 1).padStart(2, '0');
   .cs-chart__bar--gap { background: #d9cfcc; }
   .cs-chart__bar--after { background: #1d2c41; }
   .cs-chart__labels { display: flex; gap: 20px; }
+  .cs-chart__bars.cs-chart__bars--few, .cs-chart__labels.cs-chart__labels--few { gap: 32px; width: min(100%, calc(var(--n) * 200px + (var(--n) - 1) * 32px)); }
+  .cs-chart__bars.cs-chart__bars--few { height: 300px; }
+  .cs-chart__bars--few .cs-chart__v { font-size: 18px; line-height: 22px; }
   .cs-chart__labels span { flex: 1 1 0; text-align: center; font-size: 13px; line-height: 18px; color: #555; }
   .cs-chart__legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; line-height: 18px; color: #555; }
   .cs-chart__legend li { display: flex; align-items: center; gap: 6px; }
