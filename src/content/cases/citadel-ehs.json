@@ -97,7 +97,7 @@
       {
         "kicker": "Content",
         "title": "Sanity CMS",
-        "body": "Services, 17 location hubs, 288 local service pages and job openings, edited by Citadel's team."
+        "body": "Services, 17 location hubs (7 states, 9 metro areas and the Pacific Northwest), 288 local service pages and job openings, edited by Citadel's team."
       },
       {
         "kicker": "Site",
@@ -159,7 +159,7 @@
     "role": "Associate Practice Leader, Sales and Marketing, Citadel EHS",
     "photo": "/images/people/kristina-krissakova.webp"
   },
-  "status": "Citadel's team runs the site day to day. I ship improvements each month and send a search report. In December 2026 the services section was rebuilt with 21 new pages, and the site won a 2026 SMPS/LA Marketing Communications Award.",
+  "status": "Citadel's team runs the site day to day, and I ship improvements each month with a search report. In December 2026 I rebuilt the services section: clearer service names with redirects from the old ones, 21 new service pages, and pages cut from 2.6 MB to about 0.35 MB so they load faster. Aurora Industrial Hygiene, which Citadel acquired in May 2026, is off WordPress on its own site too.",
   "next": {
     "label": "Next case study",
     "text": "TeamBuildr: every coaching resource in one library Google can find →",

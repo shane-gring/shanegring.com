@@ -20,7 +20,7 @@
     "u": "one library",
     "post": " Google can find."
   },
-  "sub": "TeamBuildr makes strength and conditioning software. I worked with CEO Hewitt Tomlin and with Clayton Young, who runs revenue systems and reviewed every build. Their resources were split across a HubSpot grid, a blog and a support site. We built Locker Room, one open library, and Excel Training Designs, a template site that brings in leads every day.",
+  "sub": "TeamBuildr makes strength and conditioning software. I worked with CEO Hewitt Tomlin and with Clayton Young, Director of Revenue, Systems and Standards. Their resources were split across a HubSpot grid, a blog and a support site. We built Locker Room, one open library, and Excel Training Designs, a template site that brings in leads every day.",
   "stat": {
     "value": "~455",
     "label": "leads a month from Excel Training Designs template downloads, July to November 2026"
@@ -87,12 +87,12 @@
       {
         "kicker": "Content",
         "title": "Sanity CMS",
-        "body": "824 posts, 244 help articles and 23 courses, moved from three sources into one place."
+        "body": "Every post, help article and course, moved from three sources into one studio the team edits."
       },
       {
         "kicker": "Library",
         "title": "Locker Room",
-        "body": "lockerroom.teambuildr.com: 895 pages, search across every resource, open to every coach."
+        "body": "lockerroom.teambuildr.com: 895 pages and search across every resource. The homepage went from six sections to three after testing, and customers arriving from the app skip the forms."
       },
       {
         "kicker": "Discovery",
@@ -118,9 +118,9 @@
   ],
   "results": {
     "eyebrow": "What changed",
-    "heading": "Google can find the library, and the templates bring in leads every day.",
+    "heading": "The template site brings in leads every month.",
     "chart": {
-      "title": "Template downloads from Excel Training Designs, by month, July to November 2026",
+      "title": "Leads from Excel Training Designs template downloads, by month, July to November 2026",
       "showValues": true,
       "bars": [
         {
@@ -148,6 +148,7 @@
     "stats": [],
     "source": "Source: Google Analytics 4 lead events for exceltrainingdesigns.com."
   },
+  "status": "Locker Room went live on October 9, 2026. Google indexed 183 of its pages by November 10, up from 11 on October 21. Excel Training Designs has brought in leads every month since July.",
   "next": {
     "label": "Next case study",
     "text": "Wingspan: a scout's notebook, turned into a database coaches can search →",

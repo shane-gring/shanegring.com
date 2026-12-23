@@ -35,8 +35,8 @@
       "value": "Scout app, coach and player portals, AI intake"
     },
     {
-      "label": "Built",
-      "value": "127 database migrations, 86 pull requests"
+      "label": "Players",
+      "value": "856, with 551 scouting reports"
     },
     {
       "label": "Status",
@@ -91,7 +91,7 @@
       {
         "kicker": "Intake",
         "title": "Drop",
-        "body": "Paste notes or a screenshot; AI drafts a player card for the scout to approve."
+        "body": "Paste notes or a screenshot; AI drafts a player card for the scout to approve. About 20 players a week go through it."
       },
       {
         "kicker": "Records",
@@ -106,7 +106,7 @@
       {
         "kicker": "Players",
         "title": "Player portal",
-        "body": "Players claim a profile and add video links and stats, with a guardian on every minor's account."
+        "body": "Players claim a profile and add video links and stats, with a guardian on every minor's account. Coaches see whether each detail came from the player or was verified by Wingspan."
       }
     ]
   },
@@ -121,12 +121,17 @@
     }
   ],
   "results": {
-    "eyebrow": "By the numbers",
+    "eyebrow": "What changed",
     "heading": "Built around one scout, ready for coaches.",
-    "stats": [],
-    "source": "Report time is an estimate, before and after AI drafting. Database count December 16, 2026. The founder is the only active user so far. Coach and player sign-ups start with the first pilots."
+    "stats": [
+      {
+        "value": "75%",
+        "label": "less time on player reports, now that AI drafts them from the scout's notes"
+      }
+    ],
+    "source": "Report time is an estimate, before and after AI drafting. Database counts December 2026; intake rate from a November 28, 2026 usage check. The founder is the only active user so far. Coach and player sign-ups start with the first pilots."
   },
-  "status": "Active and shipping daily. The coach portal and the player claim flow are live. The first coach pilots start once written guardian consent is in place.",
+  "status": "Active and shipping daily. The marketing site relaunched on December 8, 2026, and the coach portal went live on December 15. The first coach pilots start once written guardian consent is in place.",
   "next": {
     "label": "Next case study",
     "text": "WELL: 300,000 people apply the WELL standard on their own →",

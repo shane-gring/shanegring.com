@@ -2,9 +2,9 @@
 
 Work
 
-# Different businesses. Different answers.
+# Where I stepped in, and what changed.
 
-Eleven engagements, from a global building standard to a player-scouting service. None of them started with the answer. Each one ended with a system the team runs.
+A consulting firm stuck on WordPress, a building standard locked in a 400-page document, a software company that outgrew its tools, a scout writing every report by hand. Here's what I found in each and the calls I made.
 
 ## Featured
 
