@@ -152,7 +152,7 @@ I already have a website. Why pay for a build?
 
 Because most of the reason your site fell behind is how it was set
 up. Your domain stays in your name and I point it at the new site. The
-$300 build rebuilds it the Handled way, carrying over the words and
+$300 build rebuilds it the Groundwork way, carrying over the words and
 images worth keeping, on a setup where any change can be made from
 one email.
 
@@ -184,7 +184,7 @@ accounts and the domain. Anything I'm administering, I transfer
 wherever you want it, at no charge.
 
 Want every detail, including what gets added to your site each month?
-[It's all on the Handled page.](https://shanegring.com/handled)
+[It's all on the Groundwork page.](https://shanegring.com/groundwork)
 
 Website fixes
 Done
@@ -215,4 +215,4 @@ $300 to build, once
 
 ---
 
-[View this page on shanegring.com](https://shanegring.com/handled/fixes)
+[View this page on shanegring.com](https://shanegring.com/groundwork/fixes)

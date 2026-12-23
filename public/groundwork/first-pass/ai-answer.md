@@ -1,10 +1,10 @@
-# Your business changed. Did your website?
+# When AI recommends someone, is it you?
 
-Updating your website shouldn’t be a hassle. I’ll rebuild it around your business as it is today and make staying up to date as simple as sending an email.
+More buyers now start with an AI assistant. I’ll rebuild your site so AI and search can tell what you do and who you serve. No strings attached, no upfront cost; you pay only if you like it.
 
-I’ll rebuild your site and make staying up to date simple.
+I’ll rebuild your site so AI assistants can tell what you do and who you serve.
 
-New prices, new hours, someone new on the team. Keeping your website current shouldn’t be a project. I’ll rebuild your homepage and send you a link within 24 hours, no strings attached. If you keep it, every update after that is one email.
+More buyers now start with an AI assistant instead of a page of links. If your site isn’t built for that, you’re not in the answer. No strings attached and no upfront cost: you see the rebuild first, and only pay if you like it.
 
 Start your free first pass
 
@@ -14,11 +14,15 @@ Start your free first pass
 
 - Yours in 24 hours
 
-## None of it is hard. It just isn’t anybody’s job.
+## What “built for AI” means here
 
-So the old prices stay up, the hours stay wrong, and the person who left in March is still on the team page. Each change you’ve made to the business is one more thing the site gets wrong.
+- **Your words are in the page.** Not hidden behind code an assistant never runs, so there’s something there for it to read.
 
-The first pass starts from your business as it is today, not as it was when the site went up. And if you keep it, keeping it current is my job from then on: you email the change, it gets made.
+- **Plain answers to plain questions.** What you do, where, for whom and what it costs, written so an assistant can quote it.
+
+- **The details marked up.** Your services, location and hours labelled so search engines and AI read them correctly.
+
+Nobody can promise an AI will pick you. What I can do is make sure it can read you.
 
 ## How it works
 
@@ -98,4 +102,4 @@ Get Started &darr;
 
 ---
 
-[View this page on shanegring.com](https://shanegring.com/handled/first-pass/business-changed)
+[View this page on shanegring.com](https://shanegring.com/groundwork/first-pass/ai-answer)

@@ -61,7 +61,7 @@ Ambient, stepped, quiet. Shared code: `src/styles/motion.css` (all CSS) and `src
 - **Pause off-screen:** `motion.ts` marks watched blocks `.mo-watch` and toggles `.mo-on` through an IntersectionObserver; CSS pauses animations inside any `.mo-watch:not(.mo-on)`.
 - **Reveal + idle float:** art matching `.cs-hero__scene, .om-hero-img, .about-hero__portrait, [data-mo-reveal]` starts hidden behind a Bayer-dither mask, steps to full over 700ms on first view (`.is-in`), then floats 3px over 6s. Add `data-mo-reveal` to any new pixel image. Keep the selector list in `motion.css` and the `REVEAL` constant in `motion.ts` in sync.
 - **Footer skyline:** `src/data/footer-lights.json` holds ~54 window/bridge light points, a red beacon and the river polygon as percentages of the 1584x672 skyline. `Footer.astro` renders them into `.ft-fx`, which is sized to the art (full box on desktop, centred 4:1 box on narrow screens). To re-pick points after changing the image, re-run the PIL analysis and rewrite the JSON.
-- **Clouds:** home hero `.cloud` SVGs drift across the hero (75 to 110s). `/handled` has `.mo-clouds` over the sky (grid area `art`, under the loop video).
+- **Clouds:** home hero `.cloud` SVGs drift across the hero (75 to 110s). `/groundwork` has `.mo-clouds` over the sky (grid area `art`, under the loop video).
 - **Step icons / offer marks:** two-frame 2px bob, staggered; steps lift 3px on hover.
 - **Scan lighthouse:** `.mo-beam` overlay sized like the image, wedge sweeps from the lamp (82.4%, 18.3%) every 8s.
 - **Slideshow:** crossfade kept, plus a 1.01 scale settle on each active slide.

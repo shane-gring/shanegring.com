@@ -1,12 +1,10 @@
-# See it before you pay.
+# See your new website before you pay.
 
-I build you a homepage, no strings attached. If you like it, I get it online and in front of your customers. About 15 minutes from you; a link within 24 hours.
+Tell me about your business and I’ll build your new homepage first, with no upfront cost. You see it within 24 hours. If you like it, it goes live for $300. If not, you owe nothing.
 
-I build you a homepage, no strings attached.
+I’ll build your new homepage first. You only pay if you like it.
 
-Answer a few questions about your business, then send your logo and a few photos. That’s about 15 minutes from you. Within 24 hours, you get a link to your new homepage.
-
-If you like it, I get it online and in front of the customers you’re trying to reach. If you don’t, you owe nothing.
+About 15 minutes from you: a few questions, your logo and a few photos. Within 24 hours, a link to your new site. No strings attached.
 
 Start your free first pass
 
@@ -15,12 +13,6 @@ Start your free first pass
 - About 15 minutes
 
 - Yours in 24 hours
-
-## Why I build it first
-
-Buying a website usually means paying up front for something you’ve only seen in someone else’s portfolio. I’d rather you judge the real thing: your business, your words, your photos, on a page you can click through on your own phone.
-
-If it isn’t right, you’ve spent fifteen minutes. If it is, you already know exactly what you’re buying.
 
 ## How it works
 
@@ -100,4 +92,4 @@ Get Started &darr;
 
 ---
 
-[View this page on shanegring.com](https://shanegring.com/handled/first-pass/see-it-first)
+[View this page on shanegring.com](https://shanegring.com/groundwork/first-pass)

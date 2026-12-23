@@ -1,10 +1,12 @@
-# Your website, handled.
+# See it before you pay.
 
-See your rebuilt site with no commitment. If you keep it, you also get one person whose job is to watch it, change it and improve it for as long as you want.
+I build you a homepage, no strings attached. If you like it, I get it online and in front of your customers. About 15 minutes from you; a link within 24 hours.
 
-A new site, and someone whose job it is to look after it.
+I build you a homepage, no strings attached.
 
-Most small-business websites go stale because looking after them is nobody’s job. Start by seeing your rebuilt homepage, with no commitment. If you keep it, I check it every week, make the changes you email, and keep improving it for as long as you want me to.
+Answer a few questions about your business, then send your logo and a few photos. That’s about 15 minutes from you. Within 24 hours, you get a link to your new homepage.
+
+If you like it, I get it online and in front of the customers you’re trying to reach. If you don’t, you owe nothing.
 
 Start your free first pass
 
@@ -14,17 +16,11 @@ Start your free first pass
 
 - Yours in 24 hours
 
-## Here’s what a change looks like
+## Why I build it first
 
-From: youSubject: Saturday hours
+Buying a website usually means paying up front for something you’ve only seen in someone else’s portfolio. I’d rather you judge the real thing: your business, your words, your photos, on a page you can click through on your own phone.
 
-We’re opening Saturdays, 8 to 1. Can we add that?
-
-From: ShaneRe: Saturday hours
-
-Done. It’s live on the homepage and the contact page.
-
-No dashboard, no ticket, no login. An email to a person, done within one working day and usually the same day. That’s the monthly service, if you want it once you’re live.
+If it isn’t right, you’ve spent fifteen minutes. If it is, you already know exactly what you’re buying.
 
 ## How it works
 
@@ -104,4 +100,4 @@ Get Started &darr;
 
 ---
 
-[View this page on shanegring.com](https://shanegring.com/handled/first-pass/handled)
+[View this page on shanegring.com](https://shanegring.com/groundwork/first-pass/see-it-first)

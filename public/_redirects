@@ -48,23 +48,30 @@
 
 # /managed never existed in this repo, but something out there links or
 # sends people to it: GA4 recorded landing sessions on the 404 for weeks
-# (4 the week of Aug 29, 1 the week of Sep 5). /handled is the service
+# (4 the week of Aug 29, 1 the week of Sep 5). /groundwork is the service
 # page that fits the name, so the trailing traffic goes there.
-/managed              /handled                301
+/managed              /groundwork             301
 
 # A LinkedIn ad went out pointing at /handled/first-pass/business-change
 # (missing the "d"). The ad URL was corrected on 2026-10-19, but the old
 # link still drew 7 landing sessions on the 404 the week of Oct 23 (shares,
 # saved posts, cached previews), so it 301s to the real page.
-/handled/first-pass/business-change   /handled/first-pass/business-changed   301
+/handled/first-pass/business-change   /groundwork/first-pass/business-changed   301
+
+# Handled was renamed Groundwork. LinkedIn ads, backlinks and cached answers
+# still use /handled and everything under it, including the first-pass ad
+# pages and /handled/fixes. These sit after the specific /handled/... rule
+# above so it keeps winning; first match wins.
+/handled              /groundwork             301
+/handled/*            /groundwork/:splat      301
 
 # 2-handled and 3-handled were never real pages: they were accidental
-# duplicate copies of /handled committed in d6d9c75, most likely a shell
+# duplicate copies of /handled (now /groundwork) committed in d6d9c75, most likely a shell
 # mishap. They were served for a week and are older, thinner snapshots of
 # the page (missing five of the example sites), so they are duplicate
 # content pointed at the wrong version. Removed 2026-09-10; these 301s
 # catch anything that indexed or linked them in the meantime.
-/2-handled            /handled                301
-/2-handled.html       /handled                301
-/2-handled.md         /handled                301
-/3-handled.md         /handled                301
+/2-handled            /groundwork             301
+/2-handled.html       /groundwork             301
+/2-handled.md         /groundwork             301
+/3-handled.md         /groundwork             301

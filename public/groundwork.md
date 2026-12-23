@@ -1,6 +1,6 @@
 [← Home](https://shanegring.com/)
 
-Handled
+Groundwork
 
 # A website you help build. One step a week.
 
@@ -70,7 +70,7 @@ Month to month. One email stops it, and everything stays yours.
 
 ### What the other routes cost
 
-| | Build it yourself | Build it with AI | Hire a freelancer | Hire an agency | Handled |
+| | Build it yourself | Build it with AI | Hire a freelancer | Hire an agency | Groundwork |
 |---|---|---|---|---|---|
 | To build | $0 | $110 a month in AI tools | $3,250 | $10,000 | $1,500, with 12 weeks of steps |
 | Each month after | $35 for the builder plan | $110 for AI tools, plus hosting | $140 for upkeep, if they offer it | $300 retainer | $200, optional |
@@ -79,7 +79,7 @@ Month to month. One email stops it, and everything stays yours.
 | First year, counting your time | $6,420 | $5,450 | $5,930 | $15,600 | $3,600 |
 | Your part | All of it | All of it, plus catching what the AI got wrong | A brief at the start, a review at the end | Meetings with an account manager | One step a week, about 15 minutes |
 
-Median prices, the midpoint of typical 2026 US ranges from published guides (Squarespace, WPZoom, WebFX, GoDaddy) and AI plan pages (Claude, ChatGPT). Hours are my estimates: building and upkeep for the first two, briefs and reviews for a freelancer, meetings for an agency, 12 steps of about 15 minutes for Handled. Handled's first year is $3,300 with nine months of care.
+Median prices, the midpoint of typical 2026 US ranges from published guides (Squarespace, WPZoom, WebFX, GoDaddy) and AI plan pages (Claude, ChatGPT). Hours are my estimates: building and upkeep for the first two, briefs and reviews for a freelancer, meetings for an agency, 12 steps of about 15 minutes for Groundwork. Groundwork's first year is $3,300 with nine months of care.
 
 ## Questions
 

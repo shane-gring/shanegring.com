@@ -104,4 +104,4 @@ Get Started &darr;
 
 ---
 
-[View this page on shanegring.com](https://shanegring.com/handled/first-pass/fifteen-minutes)
+[View this page on shanegring.com](https://shanegring.com/groundwork/first-pass/fifteen-minutes)

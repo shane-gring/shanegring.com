@@ -3,8 +3,8 @@
   "@graph": [
     {
       "@type": "Service",
-      "@id": "https://shanegring.com/handled#service",
-      "name": "Handled",
+      "@id": "https://shanegring.com/groundwork#service",
+      "name": "Groundwork",
       "serviceType": "Website build program and ongoing care",
       "provider": {
         "@id": "https://shanegring.com/#person"
@@ -24,14 +24,14 @@
           "name": "The 12-week program",
           "price": "1500",
           "priceCurrency": "USD",
-          "url": "https://shanegring.com/handled"
+          "url": "https://shanegring.com/groundwork"
         },
         {
           "@type": "Offer",
           "name": "Care after week 12",
           "price": "200",
           "priceCurrency": "USD",
-          "url": "https://shanegring.com/handled",
+          "url": "https://shanegring.com/groundwork",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
             "price": "200",
@@ -45,7 +45,7 @@
     },
     {
       "@type": "FAQPage",
-      "@id": "https://shanegring.com/handled#faq",
+      "@id": "https://shanegring.com/groundwork#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -108,7 +108,7 @@
           "name": "I already have a site or a domain. Can you take it over?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Your domain stays in your name and I point it at the new site. An existing site gets rebuilt the Handled way, and I carry over the words and images worth keeping."
+            "text": "Yes. Your domain stays in your name and I point it at the new site. An existing site gets rebuilt the Groundwork way, and I carry over the words and images worth keeping."
           }
         },
         {
@@ -163,8 +163,8 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Handled",
-          "item": "https://shanegring.com/handled"
+          "name": "Groundwork",
+          "item": "https://shanegring.com/groundwork"
         }
       ]
     }

@@ -16,7 +16,7 @@ changed by email, everything in your name.
 
 I'll email you a link to start. No card needed yet.
 
-[See the full Handled page](https://shanegring.com/handled)
+[See the full Groundwork page](https://shanegring.com/groundwork)
 
 ---
 

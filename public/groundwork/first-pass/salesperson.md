@@ -1,10 +1,12 @@
-# When AI recommends someone, is it you?
+# Make your website a 24-hour salesperson.
 
-More buyers now start with an AI assistant. I’ll rebuild your site so AI and search can tell what you do and who you serve. No strings attached, no upfront cost; you pay only if you like it.
+Your website is part of your sales team, and the one member who never sleeps. I’ll rebuild it to help bring in business, not just look nice. See it within 24 hours; pay only if you like it.
 
-I’ll rebuild your site so AI assistants can tell what you do and who you serve.
+I’ll rebuild your site to help bring in business, not just look nice.
 
-More buyers now start with an AI assistant instead of a page of links. If your site isn’t built for that, you’re not in the answer. No strings attached and no upfront cost: you see the rebuild first, and only pay if you like it.
+Your website is the one member of your sales team who never sleeps. At 10pm, someone finds you with a leak, a deadline or a question about your prices. Your site is the only thing there to answer them.
+
+See what I’d build within 24 hours, and only pay if you like it.
 
 Start your free first pass
 
@@ -14,15 +16,15 @@ Start your free first pass
 
 - Yours in 24 hours
 
-## What “built for AI” means here
+## You were asleep. Make sure your website isn’t.
 
-- **Your words are in the page.** Not hidden behind code an assistant never runs, so there’s something there for it to read.
+- **What you do, said plainly.** In the first screen, in the words your customers use.
 
-- **Plain answers to plain questions.** What you do, where, for whom and what it costs, written so an assistant can quote it.
+- **Who it’s for and where.** So the right people know they’re in the right place.
 
-- **The details marked up.** Your services, location and hours labelled so search engines and AI read them correctly.
+- **One clear next step.** Call, book or ask for a quote, without hunting for it on a phone.
 
-Nobody can promise an AI will pick you. What I can do is make sure it can read you.
+So it needs to do what a good salesperson would, at any hour:
 
 ## How it works
 
@@ -102,4 +104,4 @@ Get Started &darr;
 
 ---
 
-[View this page on shanegring.com](https://shanegring.com/handled/first-pass/ai-answer)
+[View this page on shanegring.com](https://shanegring.com/groundwork/first-pass/salesperson)

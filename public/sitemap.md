@@ -52,7 +52,7 @@ Your website rebuilt as an operating surface
 [The Fix](https://shanegring.com/fix)
 I join your business and fix what's broken
 
-[Handled](https://shanegring.com/handled)
+[Groundwork](https://shanegring.com/groundwork)
 Your site built and kept running, $300 then $200 a month
 
 [AI operations](https://shanegring.com/ai-operations)

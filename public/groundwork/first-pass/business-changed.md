@@ -1,12 +1,10 @@
-# Make your website a 24-hour salesperson.
+# Your business changed. Did your website?
 
-Your website is part of your sales team, and the one member who never sleeps. I’ll rebuild it to help bring in business, not just look nice. See it within 24 hours; pay only if you like it.
+Updating your website shouldn’t be a hassle. I’ll rebuild it around your business as it is today and make staying up to date as simple as sending an email.
 
-I’ll rebuild your site to help bring in business, not just look nice.
+I’ll rebuild your site and make staying up to date simple.
 
-Your website is the one member of your sales team who never sleeps. At 10pm, someone finds you with a leak, a deadline or a question about your prices. Your site is the only thing there to answer them.
-
-See what I’d build within 24 hours, and only pay if you like it.
+New prices, new hours, someone new on the team. Keeping your website current shouldn’t be a project. I’ll rebuild your homepage and send you a link within 24 hours, no strings attached. If you keep it, every update after that is one email.
 
 Start your free first pass
 
@@ -16,15 +14,11 @@ Start your free first pass
 
 - Yours in 24 hours
 
-## You were asleep. Make sure your website isn’t.
+## None of it is hard. It just isn’t anybody’s job.
 
-- **What you do, said plainly.** In the first screen, in the words your customers use.
+So the old prices stay up, the hours stay wrong, and the person who left in March is still on the team page. Each change you’ve made to the business is one more thing the site gets wrong.
 
-- **Who it’s for and where.** So the right people know they’re in the right place.
-
-- **One clear next step.** Call, book or ask for a quote, without hunting for it on a phone.
-
-So it needs to do what a good salesperson would, at any hour:
+The first pass starts from your business as it is today, not as it was when the site went up. And if you keep it, keeping it current is my job from then on: you email the change, it gets made.
 
 ## How it works
 
@@ -104,4 +98,4 @@ Get Started &darr;
 
 ---
 
-[View this page on shanegring.com](https://shanegring.com/handled/first-pass/salesperson)
+[View this page on shanegring.com](https://shanegring.com/groundwork/first-pass/business-changed)

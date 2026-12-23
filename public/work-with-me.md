@@ -62,7 +62,7 @@ you need is smaller than that — one good page, live, scanned
 every week, and never your problem again — that is a different
 product at a different price.
 
-[Small business websites Handled I build the site and I keep it running — scanned every week, a report every month, and one prompt a month that adds the next piece. Changes go by email, answered in a day. You own the code and can take it with you. $300 to build $200/month after See how it works →](https://shanegring.com/handled)
+[Small business websites Groundwork I build the site and I keep it running — scanned every week, a report every month, and one prompt a month that adds the next piece. Changes go by email, answered in a day. You own the code and can take it with you. $300 to build $200/month after See how it works →](https://shanegring.com/groundwork)
 
 ## Or just talk to me.
 

@@ -1,5 +1,5 @@
 ---
-// Handled: the 12-week program (Paper, page "Handled — month graphics": W1–W12 and P1 pricing).
+// Groundwork: the 12-week program (Paper, page "Handled — month graphics": W1–W12 and P1 pricing).
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Section from '../components/Section.astro';
 import SkyClouds from '../components/SkyClouds.astro';
@@ -71,17 +71,17 @@ const programIncludes = [
   'Domain, code and analytics in your name',
 ];
 // One median price per route: the midpoint of typical 2026 US ranges from vendor pricing guides,
-// rounded (sources in the vault note "Handled 12-week program"). Handled counts nine months of care.
-// Hours are estimates, billed at $100 an hour. Sorted most to least expensive so Handled lands last.
+// rounded (sources in the vault note "Handled 12-week program"). Groundwork counts nine months of care.
+// Hours are estimates, billed at $100 an hour. Sorted most to least expensive so Groundwork lands last.
 const RATE = 100;
 const SCALE = 20000;
-const routes = ['Hire an agency', 'Hire a freelancer', 'Build it yourself', 'Build it with AI', 'Handled'];
+const routes = ['Hire an agency', 'Hire a freelancer', 'Build it yourself', 'Build it with AI', 'Groundwork'];
 const costs = [
   { route: 'Hire an agency', cash: 10000 + 12 * 300, hours: 20 },
   { route: 'Hire a freelancer', cash: 3250 + 12 * 140, hours: 10 },
   { route: 'Build it yourself', cash: 12 * 35, hours: 60 },
   { route: 'Build it with AI', cash: 12 * 110 + 130, hours: 40 },
-  { route: 'Handled', cash: 1500 + 9 * 200, hours: 3, us: true },
+  { route: 'Groundwork', cash: 1500 + 9 * 200, hours: 3, us: true },
 ].map((c) => ({ ...c, total: c.cash + c.hours * RATE }))
   .sort((a, b) => Number(!!a.us) - Number(!!b.us) || b.total - a.total);
 const usd = (n: number) => '$' + n.toLocaleString('en-US');
@@ -109,18 +109,18 @@ const ld = {
 };
 ---
 <BaseLayout
-  title="Handled: a website you help build, one step a week | $1,500"
+  title="Groundwork: a website you help build, one step a week | $1,500"
   description="A 12-week website program for business owners who want a say: one step a week, about 15 minutes. $1,500, then optional care at $200 a month."
-  canonical="https://shanegring.com/handled"
+  canonical="https://shanegring.com/groundwork"
   canvas="sky"
-  ogTitle="Handled: a website you help build, one step a week"
+  ogTitle="Groundwork: a website you help build, one step a week"
   ogImage="https://shanegring.com/images/handled-hero.png"
   jsonLd={ld}
 >
   <section class="sky-hero">
     <SkyClouds clouds={[...clouds]} />
     <div class="wrap sky-hero__col">
-      <p class="eyebrow">Handled</p>
+      <p class="eyebrow">Groundwork</p>
       <h1 class="h1 sky-hero__h1">A website you <u class="hero-u">help</u> build.<br />One step a week.</h1>
       <p class="lede sky-hero__lede">For owners who want a say in their website without making it a second job. Each week I send one small step: a choice, a few questions, or a draft to approve. You decide, I build.</p>
       <div class="hd-cta">
@@ -285,7 +285,7 @@ const ld = {
             </table>
           </div>
         </details>
-        <p class="hd-compare__src">Median prices, the midpoint of typical 2026 US ranges from published guides (Squarespace, WPZoom, WebFX, GoDaddy) and AI plan pages (Claude, ChatGPT). Hours are my estimates: building and upkeep for the first two, briefs and reviews for a freelancer, meetings for an agency, 12 steps of about 15 minutes for Handled. Handled's first year is $3,300 with nine months of care.</p>
+        <p class="hd-compare__src">Median prices, the midpoint of typical 2026 US ranges from published guides (Squarespace, WPZoom, WebFX, GoDaddy) and AI plan pages (Claude, ChatGPT). Hours are my estimates: building and upkeep for the first two, briefs and reviews for a freelancer, meetings for an agency, 12 steps of about 15 minutes for Groundwork. Groundwork's first year is $3,300 with nine months of care.</p>
       </div>
     </div>
   </Section>
@@ -368,7 +368,7 @@ const ld = {
 <script is:inline>
 (function () {
   'use strict';
-  /* Stripe Payment Links return buyers to /handled?checkout=success. Show a
+  /* Stripe Payment Links return buyers to /groundwork?checkout=success. Show a
      confirmation under the hero CTA, fire the LinkedIn "Handled - purchase"
      conversion (31047722), then clean the URL so a refresh or shared link
      doesn't claim a purchase. lintrk only exists on the production host. */
@@ -382,7 +382,7 @@ const ld = {
     history.replaceState(null, '', location.pathname);
   }
 
-  /* LinkedIn "Handled - checkout click" (31047730), matched on the Handled
+  /* LinkedIn "Handled - checkout click" (31047730), matched on the Groundwork
      build link. A plain left-click waits 250ms so the request goes out before
      the page leaves; modified and middle clicks are left alone. */
   document.addEventListener('click', function (e) {
@@ -557,7 +557,7 @@ const ld = {
   @media (max-width: 599px) {
     .hd-kinds { grid-template-columns: minmax(0, 1fr); }
           .hd-plan { padding: 28px 24px; }
-    /* Comparison: one block per row, each route labelled, Handled last and highlighted. */
+    /* Comparison: one block per row, each route labelled, Groundwork last and highlighted. */
     .hd-cost__row { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name val" "track track"; column-gap: 12px; }
     .hd-cost__name { padding-block: 12px 0; align-self: end; }
     .hd-cost__val { padding-top: 12px; text-align: right; }

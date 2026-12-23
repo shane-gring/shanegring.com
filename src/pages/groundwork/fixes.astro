@@ -4,9 +4,9 @@ import '../../components/ported/products/handled/base.css';
 import '../../components/ported/products/handled/conversion.css';
 ---
 <BaseLayout
-  title="Your business changed. Your website didn't. | Handled"
+  title="Your business changed. Your website didn't. | Groundwork"
   description="New prices, new hours, somebody new on the team, a service you stopped offering. $200 a month buys you the person whose job it is to fix your site. You email the change, it gets made. The build is $300, once."
-  canonical="https://shanegring.com/handled/fixes"
+  canonical="https://shanegring.com/groundwork/fixes"
   canvas="approach"
   ogTitle={"Your business changed. Your website didn't."}
   ogDescription={"$200 a month buys you the person whose job it is. You email the change, it gets made. The build is $300, once."}
@@ -244,7 +244,7 @@ import '../../components/ported/products/handled/conversion.css';
           <summary>I already have a website. Why pay for a build?</summary>
           <p>Because most of the reason your site fell behind is how it was set
           up. Your domain stays in your name and I point it at the new site. The
-          $300 build rebuilds it the Handled way, carrying over the words and
+          $300 build rebuilds it the Groundwork way, carrying over the words and
           images worth keeping, on a setup where any change can be made from
           one email.</p>
         </details>
@@ -279,7 +279,7 @@ import '../../components/ported/products/handled/conversion.css';
 
       <p class="hd-sub hc-more">
         Want every detail, including what gets added to your site each month?
-        <a href="/handled">It's all on the Handled page.</a>
+        <a href="/groundwork">It's all on the Groundwork page.</a>
       </p>
     </div>
   </section>
@@ -326,7 +326,7 @@ import '../../components/ported/products/handled/conversion.css';
 
 <div class="vsl-sticky" id="hd-sticky" aria-hidden="true">
   <div class="vsl-sticky-inner">
-    <span class="vsl-sticky-price">Handled &middot; $200/mo + $300 once</span>
+    <span class="vsl-sticky-price">Groundwork &middot; $200/mo + $300 once</span>
     <a class="btn-primary" data-hd-cta="sticky" href="https://checkout.shanegring.com/b/4gM14ma9J3ZSarIcaDfbq08" tabindex="-1">
       Get it handled <span class="btn-arrow">&rarr;</span>
     </a>
@@ -335,11 +335,11 @@ import '../../components/ported/products/handled/conversion.css';
 
 <script is:inline>
 /* ══════════════════════════════════════════════════════════════════════════
-   /handled/fixes page behaviour. Four jobs. The first is this page's own:
+   /groundwork/fixes page behaviour. Four jobs. The first is this page's own:
    playing the email exchange. The other three are copies of the matching
-   sections on /handled: the mobile buy bar, scroll depth, and carrying ad
+   sections on /groundwork: the mobile buy bar, scroll depth, and carrying ad
    attribution across to Stripe. No checkout confirmation here -- Stripe
-   returns buyers to /handled?checkout=success, which already handles it.
+   returns buyers to /groundwork?checkout=success, which already handles it.
    Everything degrades to a working page with JS off.
    ══════════════════════════════════════════════════════════════════════════ */
 (function () {
@@ -374,7 +374,7 @@ import '../../components/ported/products/handled/conversion.css';
 
   /* ── LINKEDIN: CHECKOUT CLICK ────────────────────────────────────────────
      Conversion "Handled - checkout click" (ID 31047730), the early signal
-     LinkedIn can optimise on before purchases add up. Matched on the Handled
+     LinkedIn can optimise on before purchases add up. Matched on the Groundwork
      build link, so any other Stripe link added later does not count by
      accident. lintrk exists only on the production
      host, so local and preview clicks never count.
@@ -424,7 +424,7 @@ import '../../components/ported/products/handled/conversion.css';
   }
 
   /* ── 2. SCROLL DEPTH ─────────────────────────────────────────────────────
-     Same event name as /handled and /get-the-read, so one GTM trigger
+     Same event name as /groundwork and /get-the-read, so one GTM trigger
      covers all three. */
   var marks = [25, 50, 75, 90];
   var hit = {};
@@ -452,7 +452,7 @@ import '../../components/ported/products/handled/conversion.css';
   }, { passive: true });
 
   /* ── 3. ATTRIBUTION THROUGH TO STRIPE ────────────────────────────────────
-     Done site-wide by /track.js, same as /handled: the first-touch source
+     Done site-wide by /track.js, same as /groundwork: the first-touch source
      goes onto the Payment Link as client_reference_id and utm_*. */
 })();
 </script>

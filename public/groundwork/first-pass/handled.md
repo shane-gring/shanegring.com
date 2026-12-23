@@ -1,10 +1,10 @@
-# See your new website before you pay.
+# Your website, handled.
 
-Tell me about your business and I’ll build your new homepage first, with no upfront cost. You see it within 24 hours. If you like it, it goes live for $300. If not, you owe nothing.
+See your rebuilt site with no commitment. If you keep it, you also get one person whose job is to watch it, change it and improve it for as long as you want.
 
-I’ll build your new homepage first. You only pay if you like it.
+A new site, and someone whose job it is to look after it.
 
-About 15 minutes from you: a few questions, your logo and a few photos. Within 24 hours, a link to your new site. No strings attached.
+Most small-business websites go stale because looking after them is nobody’s job. Start by seeing your rebuilt homepage, with no commitment. If you keep it, I check it every week, make the changes you email, and keep improving it for as long as you want me to.
 
 Start your free first pass
 
@@ -13,6 +13,18 @@ Start your free first pass
 - About 15 minutes
 
 - Yours in 24 hours
+
+## Here’s what a change looks like
+
+From: youSubject: Saturday hours
+
+We’re opening Saturdays, 8 to 1. Can we add that?
+
+From: ShaneRe: Saturday hours
+
+Done. It’s live on the homepage and the contact page.
+
+No dashboard, no ticket, no login. An email to a person, done within one working day and usually the same day. That’s the monthly service, if you want it once you’re live.
 
 ## How it works
 
@@ -92,4 +104,4 @@ Get Started &darr;
 
 ---
 
-[View this page on shanegring.com](https://shanegring.com/handled/first-pass)
+[View this page on shanegring.com](https://shanegring.com/groundwork/first-pass/handled)
