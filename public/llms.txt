@@ -60,7 +60,7 @@ Four sizes, smallest to largest, by the scope of the thing that needs a person: 
 
 For a buyer who does not have an operation to systematize and just needs a site that exists and stays good. Not part of the Modern Operations Path and it credits nowhere.
 
-- **[Groundwork](https://shanegring.com/groundwork)** — $300 to build, then $200/month to keep it running, hosting included, month to month with no minimum, no notice period and no exit fee. A clean single-page site built to the client's specs: their domain, design direction, copy and images, live in days. Then scanned every week (an internal check Shane reads and acts on) and reported to the client once a month: how the site is doing and what he would improve. Any change — a headline, a photo, a rewritten line — is sent by email and done; no dashboard, tickets or portal. Google Analytics and Search Console set up. Everything is in the client's name from day one: the code, the design files, the Google Analytics and Search Console accounts, and the domain, which Shane buys for them up to $15 and registers to them. On cancellation he transfers anything he administers at no charge. Checkout is open. The site grows by one prompt a month, all inside the $200: Shane sends about 30 minutes of questions or steps, the client answers, and he builds the answer in. Year one, in order: Google Business Profile, an About page, a lean CMS, a first post from the client's own search terms, reviews, a services page, buyer questions with FAQ markup, a newsletter, a client story, listings beyond Google, a reworked contact path, and a year report. There are no priced add-ons; work outside that list starts with a conversation.
+- **[Groundwork](https://shanegring.com/groundwork)** — $1,500 for a 12-week program, build included. One step a week: the owner decides, answers or approves, and Shane builds; nothing goes live without the owner's yes. After week 12, optional care at $200/month, month to month.
 
 Reference page, not an offer — **[Fractional COO rates](https://shanegring.com/fractional-coo-rates)**: what fractional COO engagements cost ($3,000-$15,000/mo retainer or $150-$350/hr, against $200K-$400K+ all-in for a full-time COO), what moves the number, why there is no fractional COO salary, and Shane's own published prices. Written because the market leaders gate their pricing.
 
@@ -158,13 +158,13 @@ Businesses where one or more of the following are true:
 
 Eleven case studies, listed at https://shanegring.com/work/.
 
-- [TeamBuildr](https://shanegring.com/work/teambuildr): Marketing work stuck for months is shipping again.
+- [TeamBuildr](https://shanegring.com/work/teambuildr): every coaching resource in one open library, and a template site that brings in about 455 leads a month.
 - [IWBI](https://shanegring.com/work/iwbi): 300,000 people apply the WELL standard on their own.
-- [Citadel EHS](https://shanegring.com/work/citadel-ehs): 50 quality leads a month from search, three months after launch.
+- [Citadel EHS](https://shanegring.com/work/citadel-ehs): an award-winning site Citadel's marketing team runs; search visits up 37% year over year (Nov 1 to Dec 22, 2026).
 - [SEAM](https://shanegring.com/work/seam): From idea-phase nonprofit to a working business in three months.
 - [DRVN Golf](https://shanegring.com/work/drvn-golf): A founder's method, now taught by 20 certified Pros.
 - [Citadel EHS operations platform](https://shanegring.com/work/citadel-ops): Site visit to signed report, in one system.
-- [Wingspan](https://shanegring.com/work/wingspan): 20 player reports a week, straight from game notes.
+- [Wingspan](https://shanegring.com/work/wingspan): AI drafts player reports from the scout's notes, cutting his time on reports by about 75%.
 - [Bigger Faster Stronger](https://shanegring.com/work/bfs): 1,316 products back on Google Shopping from one clean feed.
 - [Pinchin](https://shanegring.com/work/pinchin): A US site for 19 offices, cut from 294 pages to 188.
 - [CodeGreen](https://shanegring.com/work/codegreen): Every service, sorted by where the building is in its life.
