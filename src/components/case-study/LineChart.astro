@@ -22,7 +22,7 @@ for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < GAP) ends[
 const endY = Object.fromEntries(ends.map((e) => [e.k, e.y]));
 const unit = chart.unit ?? '';
 const every = chart.xEvery ?? 1;
-const xShown = chart.x.map((l, i) => ({ l, i })).filter(({ i }) => i % every === 0 || i === n - 1);
+const xShown = chart.x.map((l, i) => ({ l, i })).filter(({ i }) => (i % every === 0 && n - 1 - i >= every / 2) || i === n - 1);
 const aria = `${chart.title}. ` + chart.series.map((s) => `${s.label}: ${s.values.map((v, i) => `${chart.x[i]} ${fmt(v)}`).join(', ')}`).join('. ');
 const data = JSON.stringify({ x: chart.x, xName: chart.xName ? '' : 'Week of ', unit, series: chart.series.map((s) => ({ label: s.label, kind: s.kind, values: s.values, y: s.values.map(py) })), px: chart.x.map((_, i) => px(i)) });
 ---
@@ -107,7 +107,7 @@ const data = JSON.stringify({ x: chart.x, xName: chart.xName ? '' : 'Week of ', 
   .lc figcaption { font-size: 15px; line-height: 22px; font-weight: 600; color: var(--color-ink); }
   .lc__legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; line-height: 18px; color: #555; }
   .lc__legend li { display: flex; align-items: center; gap: 8px; }
-  .lc__plot { position: relative; height: 220px; margin: 8px 40px 0 36px; }
+  .lc__plot { position: relative; height: 220px; margin: 8px 40px 0 44px; }
   .lc__svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
   .lc__grid { stroke: rgba(17,17,17,.1); stroke-width: 1; vector-effect: non-scaling-stroke; }
   .lc__grid--base { stroke: rgba(17,17,17,.3); }
@@ -123,10 +123,10 @@ const data = JSON.stringify({ x: chart.x, xName: chart.xName ? '' : 'Week of ', 
   .lc__hit { position: absolute; inset: -8px 0; cursor: crosshair; outline: none; touch-action: pan-y; }
   .lc__hit:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 4px; border-radius: 4px; }
   .lc__tip { position: absolute; top: 0; z-index: 2; min-width: 168px; padding: 10px 12px; border-radius: 10px; background: #fff; box-shadow: 0 1px 2px rgba(17,17,17,.08), 0 8px 24px -8px rgba(17,17,17,.25); pointer-events: none; }
-  .lc__x { position: relative; height: 18px; margin: 0 40px 0 36px; }
+  .lc__x { position: relative; height: 18px; margin: 0 40px 0 44px; }
   .lc__x span { position: absolute; transform: translateX(-50%); font-size: 13px; line-height: 18px; color: #555; white-space: nowrap; }
   .lc :global(.lc__tip-h) { margin: 0 0 6px; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--color-ink); }
-  .lc :global(.lc__tip-row) { display: flex; align-items: center; gap: 8px; font-size: 13px; line-height: 20px; color: #555; }
+  .lc :global(.lc__tip-row) { display: flex; align-items: center; gap: 8px; white-space: nowrap; font-size: 13px; line-height: 20px; color: #555; }
   .lc :global(.lc__tip-row b) { margin-left: auto; font-weight: 600; color: var(--color-ink); font-variant-numeric: tabular-nums; }
   .lc :global(.lc__key) { display: inline-block; flex: none; width: 14px; height: 2px; border-radius: 1px; }
   .lc :global(.lc__key--after) { background: var(--lc-after); }
